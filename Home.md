@@ -4,6 +4,9 @@ Alamat: [Pondok Pesantren Kali Opak Piyungan Yogyakarta](https://maps.app.goo.gl
 
 Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
-***
+Sumber Daya:
 
-Model kajian dan pendidikan kami menggunakan [[Sistem Bahtsul Masail ala MHS]] dengan rincian yang terumus dalam [[SSOT MHS]] dan [[Simulasi Bahtsul Masail ala MHS]].
+* [[Sistem Bahtsul Masail ala MHS]]
+* [[Simulasi Bahtsul Masail ala MHS]]
+* [[SSOT MHS]]
+* [[Referensi Mata Kuliah]]
