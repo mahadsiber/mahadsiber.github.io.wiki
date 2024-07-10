@@ -6,4 +6,4 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 ***
 
-Model kajian dan pendidikan kami menggunakan [Bahtsul Masail ala MHS](https://github.com/ekajogja/mhs/wiki/Sistem-Bahtsul-Masail-ala-MHS) dengan rincian yang terumus dalam [SSOT MHS](https://github.com/ekajogja/mhs/wiki/SSOT-MHS) dan [Simulasi Bahtsul Masail](https://github.com/ekajogja/mhs/wiki/Simulasi-Bahtsul-Masail-ala-MHS).
+Model kajian dan pendidikan kami menggunakan [[Sistem Bahtsul Masail ala MHS]] dengan rincian yang terumus dalam [[SSOT MHS]] dan [[Simulasi Bahtsul Masail ala MHS]].
