@@ -1,18 +1,8 @@
 oleh: Sabrang Mowo Damar Panuluh
 
 
-## Daftar Isi
-* [[Pendahuluan | #1-pendahuluan]]
-* [[Tujuan dan Sasaran | #2-tujuan-dan-sasaran]]
-* [[Prinsip-Prinsip Utama | #3-prinsip-prinsip-utama]]
-* [[Aturan dan Prosedur Terperinci | #4-aturan-dan-prosedur-terperinci]]
-* [[Panduan Implementasi | #5-panduan-implementasi]]
-* [[Potensi Risiko dan Strategi Mitigasi | #6-potensi-risiko-dan-strategi-mitigasi]]
-* [[Manfaat dan Hasil yang Diharapkan | #7-manfaat-dan-hasil-yang-diharapkan]]
-* [[Batasan dan Pertimbangan | #8-batasan-dan-pertimbangan]]
-* [[Studi Kasus dan Contoh | #9-studi-kasus-dan-contoh]]
-* [[Proses Perbaikan Berkelanjutan | #10-proses-perbaikan-berkelanjutan]]
-* [[Kesimpulan | #11-kesimpulan]]
+***
+
 
 ## 1. Pendahuluan
 
