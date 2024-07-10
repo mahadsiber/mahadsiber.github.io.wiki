@@ -6,7 +6,7 @@ Bahtsul masail NU secara khusus, atau diskusi dan debat secara umum, mencerminka
 
 BM-MHS berupaya untuk melestarikan tradisi BM ala NU dengan menambahkan beberapa modifikasi demi mengakomodir perkembangan zaman, tren intelektual, dan teknologi, khususnya dalam hal pendayagunaan sistem kecerdasan artifisial dan aturan main diskusi objektif.
 
-**Aturan main diskusi objektif** -- diuraikan secara rinci dalam dokumen [Panduan Komprehensif Kerangka Diskusi Objektif](https://telegra.ph/Panduan-Komprehensif-Kerangka-Diskusi-Objektif-06-29) (Sabrang MDP) -- dimaksudkan untuk menghindari kesalahpahaman akibat perbedaan makna istilah khusus bidang pembahasan (domain-specific language), kesesatan pikir (logical fallacies), maupun persoalan spesifik lain seperti perbedaan interpretasi adab dan akhlak antar komunitas.   
+**Aturan main diskusi objektif** -- diuraikan secara rinci dalam dokumen [[Panduan Komprehensif Kerangka Diskusi Objektif]] (Sabrang MDP) -- dimaksudkan untuk menghindari kesalahpahaman akibat perbedaan makna istilah khusus bidang pembahasan (domain-specific language), kesesatan pikir (logical fallacies), maupun persoalan spesifik lain seperti perbedaan interpretasi adab dan akhlak antar komunitas.   
 
 Sedangkan **sistem kecerdasan artifisial** (dikembangkan oleh [Symbolic ID](https://symbolic.id/info/)) dimaksudkan sebagai alat bantu penyimpanan, pengelolaan, distribusi, dan pengembangan khazanah pengetahuan yang jauh lebih bisa diandalkan daripada metode tradisional seperti perpustakaan fisik dan jalur komunikasi konvensional.
 
