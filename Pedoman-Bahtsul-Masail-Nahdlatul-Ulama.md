@@ -16,14 +16,14 @@ Diterbitkan oleh LEMBAGA BAHTSUL MASAIL PCNU BOJONEGORO Masa Bakti 2019-2024
 ## Sistem Pengambilan Keputusan Hukum Islam Dalam Bahtsul Masail Di Lingkungan Nahdlatul Ulama 
 
 (Muktamar NU ke-31 di Boyolali, tahun 2004) 
-> Revisi hasil keputusan “Sistem pengambilan keputusan hukum dalam bahtsul masail di lingkungan Nahdlatul Ulama” pada Munas Alim Ulama NU di Lampung pada tahun 1992.
+> Revisi hasil keputusan "Sistem pengambilan keputusan hukum dalam bahtsul masail di lingkungan Nahdlatul Ulama" pada Munas Alim Ulama NU di Lampung pada tahun 1992.
 
 ### A. Penjelasan Umum 
 
-1. Yang dimaksud dengan “kitab” adalah *kutub al-madzahib al-arba'ah*, yaitu kitab-kitab tentang ajaran Islam yang sesuai dengan aqidah *Ahlussunah wal Jamaah* 
+1. Yang dimaksud dengan "kitab" adalah *kutub al-madzahib al-arba'ah*, yaitu kitab-kitab tentang ajaran Islam yang sesuai dengan aqidah *Ahlussunah wal Jamaah* 
 
 2. Yang dimaksud mazhab secara *qauli* adalah mengikuti pendapat- 
-pendapat yang sudah “jadi” dalam lingkup salah satu *al-madzahib al-arba'ah*. 
+pendapat yang sudah "jadi" dalam lingkup salah satu *al-madzahib al-arba'ah*. 
 
 3. Yang dimaksud dengan bermazhab secara *manhaji* adalah bermazhab dengan mengikuti jalan pikiran dan kaidah penetapan hukum yang telah disusun oleh imam mazhab dari *al-madzahib al-arba'ah*. 
 
@@ -36,9 +36,9 @@ adalah pendapat Imam Syafi'i.
  
 7. Yang dimaksud dengan *taqrir jama'i* adalah upaya secara kolektif untuk menetapkan pilihan terhadap satu di antara beberapa *qaul/wajah* dalam madzhab Syafi'i. 
 
-8. Yang dimaksud dengan *ilhaq* (*ilhaq al-masail bi nazha'iriha*) adalah menyamakan hukum suatu kasus/masalah yang belum dijawab oleh kitab dengan kasus/masalah serupa yang telah dijawab oleh kitab (menyamakan suatu kasus dengan pendapat yang sudah “jadi”). 
+8. Yang dimaksud dengan *ilhaq* (*ilhaq al-masail bi nazha'iriha*) adalah menyamakan hukum suatu kasus/masalah yang belum dijawab oleh kitab dengan kasus/masalah serupa yang telah dijawab oleh kitab (menyamakan suatu kasus dengan pendapat yang sudah "jadi"). 
 
-9. Yang dimaksud dengan usulan masalah adalah permintaan untuk membahas suatu kasus/masalah, baik hanya berupa “judul” masalah maupun telah disertai pokok-pokok pikiran atau pola hasil pembahasan awal dengan maksud dimintakan tanggapan. 
+9. Yang dimaksud dengan usulan masalah adalah permintaan untuk membahas suatu kasus/masalah, baik hanya berupa "judul" masalah maupun telah disertai pokok-pokok pikiran atau pola hasil pembahasan awal dengan maksud dimintakan tanggapan. 
 
 10. Yang dimaksud dengan pengesahan adalah pengesahan hasil suatu *Bahtsul Masail* oleh PB Syuriah NU, Munas Alim Ulama NU atau Muktamar NU. 
 
@@ -286,138 +286,65 @@ Para ulama madzhab Hanafi pada era-era awalnya menjelaskan peringatan kitab-kita
    Yaitu masalah-masalah yang merupakan hasil istinbath ulama-ulama muta'akhirin, yang tidak terdapat riwayatnya. Mereka itu adalah murid Abu Yusuf, dan atau murid Imam Muhammad, atau murid dari murid keduanya. 
 
 
-Pada perkembangan sseellaannjjuuttnnyyaa,, kkiittaabb--kkiittaabb yang ddiiaannggggaapp mu‟tamadadalah kitab yang tidak keluar dari ketentuan kitab zhahir al- riwayahyang enam. Baik berupa ringkasan (mukhtashar), matnatau syarh. Sehingga urutan kitab-kitab mu‟tamadah dalam fiqih hanafi sebagai 
+Pada perkembangan selanjutnya, kitab--kitab yang dianggap mu'tamad adalah kitab yang tidak keluar dari ketentuan kitab *zhahir al- riwayah* yang enam. Baik berupa ringkasan (*mukhtashar*), *matn*, atau *syarh*. Sehingga urutan kitab-kitab *mu'tamadah* dalam fiqih hanafi sebagai berikut : 
 
-berikut : 
+1. Kitab-kitab *zhahir al-riwayah*. Yaitu karya imam Muhammad bin Hasan yang meliputi Al-Jami' Al-Shaghir, Al-Jami' Al-Kabir, Al-Siyar Al-Shaghir, Al-Siyar Al-Kabir, Al-Mabsuth, dan Al-Ziyadat. 
 
-aa.. Kitab-kitab zhahir al-riwayah. Yaitu karya imam Muhammad bin 
+2. Kitab-kitab *mukhtashar* atau *matn*. Diantaranya adalah:
+    
+   1. Mukhtashar Al-Thahawi, karya Abu Ja'farAl-Tahahawi (w. 321 H)
+   2. Al-Kafi, karya Al-Hakim Muhammad bin Muhammad (w. 334 H)
+   3. Al-Muntaqa, juga karya Al-Hakim Muhammad bin Muhammad
+   4. Mukhtashar al-Karkhi, karya Abu Hasan Al-Karkhi (w. 340 H) 
+   5. Mukhtashar al-Qaduri, karya Imam Ahmad Al-Qaduri (w. 428 H) kitab ini yang dimaksud dengan al-Kitabdalam redaksi kitab-kitab Fiqih Madzhab Hanafi.
+   6. Mandzumah al-Nasafi fi al-Khilaf, karya Najmuddin Al-Nasafi (w. 537 H)
+   7. Tuhfah al-Fuqoha', karya Alauddin Al-Samarqandi (w. 552 H) 
+   8. Bidayah al-Mub'tadi, karya al-Marghinani al-Farghani (w. 593 H)
+   9. Al-Mukhtar, karya Abu Al-Fadl Al-Muslihi (w. 683 H)
+   10. Majmu'al-Bahraini wa Multaq al-Nahraini, karya Al-Sa'ati (w. 694 H)
+   11. Al-Wafi, karya Abu Al-Barakat Hafidudin Al-Nashafi (w. 710 H) 
+   12. Kanz Al-Daqa'iq (ringkasan al-Wafi), karya Al-Nashafi Pula
+   13. Al-Wiqayah, karya Taj Al-Syari'ah Al-Mahbubi. 
+   14. Al-Niqayah (Mukhtasar Al-Niqayah), karya Shadr Al-Syari'ah Al Mahbubi (w. 747 H). 
 
-hasan yang meliputi Al-Jami‟Al-Shaghir, AA ll --Jami‟Al-Kabir, AA ll -- SS ii yy aa rr Al-Shaghir, Al-Siyar AA ll -- KK aa bb ii rr ,, AA ll -- MM aa bb ss uu tt hh DD aann AA ll -- ZZ ii yy aa dd aa tt .. 
+3. Kitab-kitab *syarh*. Diantaranya adalah: 
+   
+   1. Al-Mabsuth, Karya Syams al-Aimmah l-Sarkhasi (w. 490 H).Syarh kitab Al-Kafi.
+   2. Badai' Al-Shanai', Karya Ala'udin Al-Kasani (w. 587 H). Syarh kitab Tuhfah Al-Fuqoha'.
+   3. Al-Hidayah, Karya Al-Marginani, Syarh Kitab Bidayah Al-Mubtadi.
+   4. Al-Ikhtiyar li al-Ta'lil al-Mukhtar, karya Abu Fadl Al-Muslihi. Syarh kitab Al-Mukhtar.
+   5. Syarah Al-Wiqayah, Karya Ubaidillah Bin Mas'ud Bin Taj As-Syari'ah.
+   6. Tabyin Al-Haqa'iq, Syarh Kanz Al-Daqa'iq, Karya Al-Zaila'i (w. 743 H)
+   7. Fath Al-Qadir, Karya Ibn Al-Humam (w. 861 H) 
+   8. Al-Tarjih wa al-Tashih, Syarh Mukhtashar al-Qaduri, Karya Qasim Ibn Qathlubuha (w. 879 H)
+   9. Al-Bahr al-Ra'iq, Syarh Kanz al-Daqa'iq Karya Ibnu Nujaim (w. 969 H) 
 
-b. Kitab-kitab mukhtasharatau matn. Diantaranya adalah : 
+4. Al-Fatwa dan al-Waqi'at. Yaitu karya hasil istinbath para mujtahid Madzhab Muta'akhir atas masalah-masalah yang tidak ada jawabannya dalam Zhahir Al-Riwayah (pada prinsipnya, kitab-kitab Fatawa ini tidak dianggap mu'tamad, kecuali jika merupakan kumpulan dari pendapat a'immah al-madzhab dan bukan pendapat pribadi). Antara lain:
+   1. An-Nawazil fi al-Furu', karya Abu Al-Laits Al- Samarqandi (w.  372 H)
+   2. Fatawa Syams al-Aimmah al-Khulwani, karya Abdul Aziz Al-Khulwani (w. 448 H/449 H)
+   3. Fatawa Khawahir Zadah, karya abu Bakar Muhammad bin Husain al-Bukhari, yang lebih dikenal dengan Khawahir Zadah (w. 483 H)
+   4. Hawi al-Husyairi, karya Muhammad Ibrahim bin Anusy Al- Husyairi (w. 505 H)
+   5. Al-Fatawa al-Kubra, karya al-Shadr al-Syahid (w. 536 H)
+   6. Al-Fatawa al-Nasafiyah, karya Najmuddin al-Nasafi (w. 537 H)
+   7. Al-Fatawa al-Walwaliyah, karya Abdurrasyid bin Abu Hanifah bin Abdurrazak Al-Walwaliyah (w. 542 H)
+   8. Khulashah al-Fatawa, karya Thahir bin Ahmad bin Abdurrasyid al-Bukhari (w. 542 H)
+   9. Al-Fatawa al-Sirajiyyah, karya Sirajuddin al-Ausyi al-Farghani (w. 575 H)
+   10. Al-Fatawa al-Khaniyyah, karya Fakhruddin Hasan bin Mansyur al- Usjandi yang terkenal dengan sebutan Qadhi Khan (w. 592 H)
+   11. Al-Hawi al-Qudsi, karya Jamaluddin al-Qabisi (w. 593 H)
+   12. Al-Muhit al-Burhani, karya Tajuddin Ibn Mazah al-Bukhari (w. 616 H) 
+   13. Al-Dakhirah atau Dakhirat al-Fatawa atau Al-Dakhirah al-Burhaniyah, istikhsar kitab al-Muhith al-Burhanidengan pengarang yang sama. 
+   14. Al-Fatawa al-Zahiriyah, karya Zhahiruddin Muhammad bin Ahmad bin Umar (w. 619 H) 
+   15. Al-Fatawa al-Hindiyah atau Fatawa Alim Kir (Sultan India), karya lima ulama yang dipimpin Syaikh Nidzamuddin al-Burhan Buri.
+    
+#### II. Madzhab Maliki 
 
-11\.. Mukhtashar AA ll -- TT hh aa hh aa ww ii, karya Abu Ja‟farAl-Tahahawi ((ww.. 332211 
+Landasan utama bagi madzhab Maliki adalah kitab Al-Muwaththa' karya imam Malik bin Anas, dan pendapat –pendapat yang disebut "sama'at" Atau "riwayat" dari Imam Malik yang diriwayatkan oleh murid-muridnya. Seperti Samma'at ibn Qasim (w. 191 H), Samma'at Ibu Wahb (w. 197 H), Samma'at Ashab(w. 204 H), Samma'at ibn Majisyun (w. 212 H) dan Samma'at ibn Abdil Ahkam (w. 214 H). 
 
-H) 
+Kemudian berkembang karya-karya yang menjadi panutan ulama Malikiyah, antara lainAl-Mudawwanah3 karya Sahnun (w. 204 H), al- WadihatkaryaAbdul Malik bin Habib (w. 255 H), al-MawwaziyahKarya Ibn MMaawwwwaazz ((ww.. 226699 HH)),, al-Mukhtalathah,karya Sahnun, al-Majmu'ah karya Ibn „Abdus (W. 260 HH)),, ddaann al-Mabsuth,karya Qadhi Abu Ishaq (w. 282 H). Kitab-kitab tersebut -disamping kitab-kitab diatas- disebut Ummahat al-Madzhab. 
 
-22\.. Al-Kafi, kkaarryyaa AAll--HHaakkiimm MMuuhhaammmmaadd BBiinn MMuuhhaammmmaadd ((ww.. 334 
+Sampai disini,ketentuan kitab-kitabmu'tamadahpada era-era awal adalah sebagai berikut : 
 
-H) 
-
-33\.. Al-Muntaqa, juga karya Al-Hakim Muhammad Bin Muhammad 44.. Mukhtashar al-Karkhi, karya Abu Hasan Al-Karkhi (w. 340 H) 
-
-55\.. Mukhtashar al-Qaduri, karya Imam Ahmad Al-Qaduri (w. 428 H) kitab ini yang dimaksud dengan al-Kitabdalam redaksi kitab- 
-
-kitab Fiqih Madzhab Hanafi. 
-
-66\.. Mandzumah aa ll -- NN aa ss aa ff ii ffii aa ll -- KK hh ii ll aa ff, karya Najmuddin Al-Nasafi (w. 
-
-537 H) 
-
-77\.. Tuhfah al-Fuqoha‟, karya Alauddin Al-Samarqandi (w. 552 H) 
-
-88\.. Bidayah al-Mub‟tadi, karya al-Marghinani al-Farghani (w. 593 H) ![ref1]![ref2]99.. Al-Mukhtar, kkaarryyaa AAbbuu AAll--FFaaddll AAll--MMuusslliihhii ((ww.. 668833 HH)) 
-
-1.  Majmu‟al-Bahraini wa Multaq al-Nahraini, karya Al-Sa‟ati (w. 669944 H) 
-2.  Al-Wafi, karya Abu Al-Barakat Hafidudin Al-Nashafi (w. 710 H) 
-3.  Kanz Al-Daqa‟iq(ringkasanal-Wafi), karya Al-Nashafi Pula. 
-4.  Al-Wiqayah, karya Taj Al-Syari‟ahAl-Mahbubi. 
-5.  Al-Niqayah(Mukhtasar AA ll -- NN ii qq aa yy aa hh), kkaarryyaa SShhaaddrr Al-Syari‟ah Al Mahbubi (w. 747 H). 
-
-cc.. Kitab-kitab syarh. Diantaranya adalah : 
-
-11\.. Al-Mabsuth, Karya Syams al-Aimmah l-Sarkhasi (w. 490 H).Syarh 
-
-kitab Al-Kafi. 
-
-22\.. Badai‟Al-Shanai‟, Karya Ala‟udinAl-Kasani ((ww.. 558877 HH)).. Syarh 
-
-kitab Tuhfah Al-Fuqoha‟. 
-
-33\.. Al-Hidayah, Karya Al-Marginani,SyarhKitab Bidayah Al-Mubtadi. 44.. Al-Ikhtiyar llii aa ll --Ta‟lil al-Mukhtar, kkaarryyaa AAbbuu FFaaddll Al-Muslihi. 
-
-Syarhkitab Al-Mukhtar. 
-
-55\.. Syarah Al-Wiqayah, Karya Ubaidillah Bin Mas‟ud Bin Taj As- 
-
-Syari‟ah. 
-
-66\.. Tabyin Al-Haqa‟iq,Syarh Kanz Al-Daqa‟iq, Karya Al-Zaila‟i (w. 743 
-
-H) 
-
-77\.. Fath Al-Qadir, Karya Ibn Al-Humam (w. 861 H) 
-
-88\.. Al-Tarjih wwaa aall--TTaasshhiihh, Syarh Mukhtashar al-Qaduri, Karya Qasim 
-
-Ibn QQaatthhlluubbuuhhaa ((ww.. 887799 HH)) 
-
-99\.. Al-Bahr aall--Ra‟iq, Syarh Kanz al-Daqa‟iqKarya IIbbnnuu NNuujjaaiimm ((ww.. 
-
-969 H) 
-
-Pedoman Bahtsul Masail NU || 19 
-
-d. Al-Fatwa dan al-Waqi‟at. Yaitu karya hasil istinbathpara mujtahid ![ref1]![ref2]Madzhab MMuuttaa‟‟aakkhhirir atas masalah-masalah yang ttiiddaakk ada jawabannya dalamZhahir Al-Riwayah.2 Antara lain : 11.. An-Nawazil ffii aa ll --Furu‟, karya Abu Al-Laits Al- Samarqandi (w. 
-
-372 H) 
-
-22\.. Fatawa Syams al-Aimmah al-Khulwani, karya Abdul Aziz Al- 
-
-Khulwani (w. 448 H/449 H) 
-
-33\.. Fatawa Khawahir Zadah, kkaarryyaa AAbbuu BBaakkaarr MMuuhhaammmmaadd bbiinn 
-
-Husain al-Bukhari, yang lebih dikenal dengan Khawahir Zadah (w. 483 H) 
-
-44\.. Hawi al-Husyairi, karya Muhammad Ibrahim bin Anusy Al- 
-
-Husyairi (w. 505 H) 
-
-55\.. Al-Fatawa al-Kubra, karya al-Shadr al-Syahid (w. 536 H) 
-
-66\.. Al-Fatawa al-Nasafiyah, karya Najmuddin al-Nasafi (w. 537 H) 
-
-77\.. Al-Fatawa aall--WWaallwwaalliiyyaahh, karya Abdurrasyid bin Abu Hanifah 
-
-bin Abdurrazak Al-Walwaliyah (w. 542 H) 
-
-88\.. Khulashah al-Fatawa, karya Thahir bin Ahmad bin Abdurrasyid 
-
-al-Bukhari (w. 542 H) 
-
-99\.. Al-Fatawa aall--SSiirraajjiiyyyyaahh, karya Sirajuddin al-Ausyi al-Farghani (w. 
-
-575 H) 
-
-10. Al-Fatawa al-Khaniyyah, karya Fakhruddin Hasan bin Mansyur al- Usjandi yang tteerrkkeennaall dengan sseebbuuttaann QQaaddhhii Khan ((ww.. 559922 HH)) 
-10. Al-Hawi al-Qudsi, kkaarryyaa JJaammaalluuddddiinn aall--QQaabbiissii ((ww.. 559933 HH)) 
-10. Al-Muhit aall--BBuurrhhaannii, kkaarryyaa TTaajjuuddddiinn Ibn MMaazzaahh al-Bukhari ((ww.. 616 H) ![ref3]
-
-Pedoman Bahtsul Masail NU || 21
-
-22 Pada prinsipnya, kitab-kitab Fatawa mpreibraudpia.kan kumpulan dari pendapat
-
-ini tidak dianggap mu’tamad, kecuali jika a’immah al-madzhab dan bukan pendapat
-
-Pedoman Bahtsul Masail NU || 
-
-13. Al-Dakhirah atau Dakhirat al-Fatawa atau Al-Dakhirah aall-- ![ref1]![ref2]Burhaniyah, istikhsarkitab al-Muhith al-Burhanidengan pengarang yang sama. 
-13. Al-Fatawa aall--ZZaahhiirriiyyaahh, karya Zhahiruddin Muhammad bin Ahmad bin Umar (w. 619 H) 
-13. Al-Fatawa aall--HHiinnddiiyyaahhatau Fatawa Alim Kir(Sultan India), karya lima ulama yang dipimpin Syaikh Nidzamuddin al-Burhan Buri. 
-2. Madzhab Maliki 
-
-Landasan utama bbaaggii mmaaddzzhhaabb Maliki adallaahh kkiittaabbAl-Muwaththa‟ karya imam Malik bin Anas, dan pendapat –pendapat yang disebut “sama‟at”Atau “riwayat”dari Imam Malik yang diriwayatkan oleh murid- 
-
-muridnya. Seperti Samma‟atibn Qasim (w. 191 H),Samma‟atIbu Wahb (w. 197 H),Samma‟at Ashab(w. 204 H),Samma‟atibn Majisyun (w. 212 
-
-H) dan Samma‟atibn Abdil Ahkam (w. 214 H). 
-
-Kemudian berkembang karya-karya yang menjadi panutan ulama Malikiyah, antara lainAl-Mudawwanah3 karya Sahnun (w. 204 H), al- WadihatkaryaAbdul Malik bin Habib (w. 255 H), al-MawwaziyahKarya Ibn MMaawwwwaazz ((ww.. 226699 HH)),, al-Mukhtalathah,karya Sahnun, al-Majmu‟ah karya Ibn „Abdus (W. 260 HH)),, ddaann al-Mabsuth,karya Qadhi Abu Ishaq (w. 282 H). Kitab-kitab tersebut -disamping kitab-kitab diatas- disebut Ummahat al-Madzhab. 
-
-Sampai disini,ketentuan kitab-kitabmu‟tamadahpada era-era awal adalah sebagai berikut : 
-
-11\.. Pendapat Imam Malik dalam al-Muwatha‟. 
+11\.. Pendapat Imam Malik dalam al-Muwatha'. 
 
 22\.. Pendapat Imam Malik di al-Mudawanah 
 
@@ -433,7 +360,7 @@ Sampai disini,ketentuan kitab-kitabmu‟tamadahpada era-era awal adalah sebagai 
 
 dalam kitab-kitab al-Ummahat ww aa aall--DDaawwaawwiinn, selain yang terdapat di al-Mudawanah, yang terbagi menjadi dua kelompok5 :: 
 
-Pertama, kitab mu‟tamad dalamfiqh nazhari, seperti : 
+Pertama, kitab mu'tamad dalamfiqh nazhari, seperti : 
 
 aa.. Kitab-kitab Abu Bakar al-Abhuri (w. 375 H), yaituSyarh Mukhtashar 
 
@@ -441,13 +368,13 @@ Ibn Abdil Hakam al-Kabirdan Syarh Mukhtashar Ibn Abdil Hakam Al-
 
 Shaghir. 
 
-b. Al-Tafri‟, Karya Ibn Jallab (w. 378 H) 
+b. Al-Tafri', Karya Ibn Jallab (w. 378 H) 
 
 cc.. Kitab-kitab Ibn Abi Zaid al-Qirawani (w. 386 H), yaitu Risalah al- Nawadir wa al-ZiyadatDan Mukhtasar al-Mudawanah. 
 
 d. „Uyunal-Adillah, KKaarryyaa IIbbnn QQaasshhsshhaarr ((ww.. 339977 HH)) ee.. Kitab-Kitab Qadhi Abdul Wahab bin Nashr (w. 422 H) 
 
-f. Al-Tahdzib, karya Baradza‟i (w. 438 H) gg.. Al-Jami‟, karya IIbbnn YYuunnuuss (w. 445511 HH)) 
+f. Al-Tahdzib, karya Baradza'i (w. 438 H) gg.. Al-Jami', karya IIbbnn YYuunnuuss (w. 445511 HH)) 
 
 h. Al-Muntaqa, karya AAbbuu aall--WWaalliidd aall--BBaajjii ((ww.. 447744 HH)) ![ref3]
 
@@ -473,7 +400,7 @@ jj.. Kitab-kitab karya Ibn Rusyd (w. 595 H), seperti al-Bayan wa al-
 
 Tahshil, al-Muqaa dd dd ii mm aa tt ,, aa ll -- MM uu mm aa hh hh aa dd aa tt ,, FF aa tt aa ww aa IIbbnn RRuussyy dd. 
 
-kk.. Kitab-kitab Karya al-Maziri, yaitual-Ta‟liqat „ala al-Mudawanah, Syarh 
+kk.. Kitab-kitab Karya al-Maziri, yaitual-Ta'liqat „ala al-Mudawanah, Syarh 
 
 al-Talqindan Fatawa. 
 
@@ -481,7 +408,7 @@ ll.. Al-Tanbihat, kkaarryyaa AAll--QQaaddhhii Iyadh.
 
 m.„AkdAl-Jawahir Al-Tsaminah, karya Ibn Syas (w. 616 H) 
 
-14. Al-Jami‟ BB aa inin aa al-Ummahat, karya Ibn Al-Hajib Utsman bin Umar bin Abu Bakr (w. 646 H) yang dikenal dengan sebutan Mukhtashar Ibn Hajib, Dan Syarah-Syarahnya seperti : 
+1.  Al-Jami' BB aa inin aa al-Ummahat, karya Ibn Al-Hajib Utsman bin Umar bin Abu Bakr (w. 646 H) yang dikenal dengan sebutan Mukhtashar Ibn Hajib, Dan Syarah-Syarahnya seperti : 
 
  11\.. Al-Shihab aa ll -- TT ss aa qq ii bb bb ii SSyyaarrhh MM uu kk hh tt aa ss aa rr II bb nn HHaajjiibb, karya 
 
@@ -493,9 +420,9 @@ Abdussalam Al-Hawari.
 
 33\.. Al-Tanbih, karya Salil Bin Ishaq al-Jundi (W. 766 H) 
 
-15. Mukhtashar SS yy aa ii kk hh KK hh aa ll ii ll BB ii nn IIsshhaaqq, kitab ini adalah mukhtashardari Al-Jami‟baina al-Ummahat, dan kitab-kitab syarhnya, seperti : 
+15. Mukhtashar SS yy aa ii kk hh KK hh aa ll ii ll BB ii nn IIsshhaaqq, kitab ini adalah mukhtashardari Al-Jami'baina al-Ummahat, dan kitab-kitab syarhnya, seperti : 
 
- 11\.. Al-Munazza‟al-Nabil fi Syarh Mukhtashar Khalil, karya Muhammad 
+ 11\.. Al-Munazza'al-Nabil fi Syarh Mukhtashar Khalil, karya Muhammad 
 
 bin Ahmad bbiinn MMuuhhaammmmaadd BBiinn MMaarrzzuuqq ((ww.. 884433 HH)) 
 
@@ -523,7 +450,7 @@ Yusuf al-Abdari al-Gharnati al-Syahil al-Mawwaq (w. 897 H)
 
 20. Syarh Mukhtasar Syaikh Halulu Ahmad Bin Abdurrahman(w. 898 H) 
 20. Syarh al-Risalah,karya Ahmad bin Ahmad bin Muhammad (w. 899 H) 
-20. Syifa‟al-Ghalil fi Hill al-Muqaff al-Khalil,karya Muhammad bin Ahmad al-Utsmani (w. 919 H) 
+20. Syifa'al-Ghalil fi Hill al-Muqaff al-Khalil,karya Muhammad bin Ahmad al-Utsmani (w. 919 H) 
 
 w.Hasyiyah al-Thukhaikhi „ala al-Mukhtasar, karya Musa al-Thukhaikh 
 
@@ -531,29 +458,29 @@ w.Hasyiyah al-Thukhaikhi „ala al-Mukhtasar, karya Musa al-Thukhaikh
 
 xx.. Mawahib aa ll -- JJ aa ll ii ll ffii SS yy aa rr hh MM uu hh tt aa ss hh aa rr KK hh aa ll ii ll, KKaarryyaa AAll--HHaatttthhaabb ((ww.. 995533 H) 
 
-yy.. Barnamaj Syawarid li Istikhraj Masa‟ilal-Syamil, Karya Al-Qasim Bin 
+yy.. Barnamaj Syawarid li Istikhraj Masa'ilal-Syamil, Karya Al-Qasim Bin 
 
 Muhammad, yang terkenal dengan Adzum (w. 1009 H) 
 
-z. Taysir Al-Malak al-Jalil li Jam‟ial-Syuruh aa Hawasyi Khalil, Karya Salim bin Muhammad asy-Syanhuri (w. 1015 H) 
+z. Taysir Al-Malak al-Jalil li Jam'ial-Syuruh aa Hawasyi Khalil, Karya Salim bin Muhammad asy-Syanhuri (w. 1015 H) 
 
 aa. Hasyiyah Syaikh Ahmad Mabaa „AlaAl-Mukhtasar(w. 1032 H) 
 
-bb. Mursyid aa ll --Mu‟in „„ aala Dharuri min Ulum al-Din, Karya Abdul Wahib 
+bb. Mursyid aa ll --Mu'in „„ aala Dharuri min Ulum al-Din, Karya Abdul Wahib 
 
 Bin Ahmad Bin Asyir (w. 1040 H) 
 
-Kedua, kitab-kitab mu‟tamad dalam fiqh tathbiqi : aa.. Al-Watsa‟iq, karya Ibn Aththar 
+Kedua, kitab-kitab mu'tamad dalam fiqh tathbiqi : aa.. Al-Watsa'iq, karya Ibn Aththar 
 
-bcc... AAll--WMuaqtsnai‟‟iqF Wi UashAulll-SAylu-rHu‟a,kkaamry, ak Iabryna ASul-lHaiimndani. Al-Bathlayusi. 
+bcc... AAll--WMuaqtsnai''iqF Wi UashAulll-SAylu-rHu'a,kkaamry, ak Iabryna ASul-lHaiimndani. Al-Bathlayusi. 
 
-d. Al-I‟lam Bi NawazilAl-Hukam, terkenal dengan Nawazil Ibn Sahh ll. ee.. Al-Muthaitiyah, terkenal dengan al-Nihayah wa Al-Mamam fi Ma‟rifah 
+d. Al-I'lam Bi NawazilAl-Hukam, terkenal dengan Nawazil Ibn Sahh ll. ee.. Al-Muthaitiyah, terkenal dengan al-Nihayah wa Al-Mamam fi Ma'rifah 
 
-al-Watsa‟iqwa al-Ahkam, karya Abu Al-Hasan Ali Al-Mutahiti. 
+al-Watsa'iqwa al-Ahkam, karya Abu Al-Hasan Ali Al-Mutahiti. 
 
 f. Tharar Ibn „Ad(W. 609 H). 
 
-Disamping penjelasan tentang kitab mu‟tamad, ternyata ulama Malikiyah menyebut pula beberapa kitab yang tidakmu‟tamaddan tidak 
+Disamping penjelasan tentang kitab mu'tamad, ternyata ulama Malikiyah menyebut pula beberapa kitab yang tidakmu'tamaddan tidak 
 
 boleh dijadikan pedoman, yaitu dengan kriteria : 
 
@@ -565,7 +492,7 @@ riwayat yangshahih, maka bisa diterima.
 
 22\.. Al-Tharir, atau al-Thaqayid, atau al-Taqiydad. Secara umum kitab 
 
-jenis ini bisa dipakai sebagai petunjuk, tetapi tidak dianggap sebagai kitab yang mu‟tamad (tuhda wa la tu‟tamad), kkaarreennaa biasanya kkiittaabb-- kitab ini berasal dari catatan para pelajar ketika mereka mengaji kepada gurunya. 
+jenis ini bisa dipakai sebagai petunjuk, tetapi tidak dianggap sebagai kitab yang mu'tamad (tuhda wa la tu'tamad), kkaarreennaa biasanya kitab-- kitab ini berasal dari catatan para pelajar ketika mereka mengaji kepada gurunya. 
 
 Diantara kitab-kitab Al-Taqyidadyang bisa dipakai petunjuk tapi tidak bisa dijadikan pedoman adalaah : 
 
@@ -589,15 +516,15 @@ Syaikh Abdul Baqi al-Zarqani, Syaikh Ibrahim al-Syabarkhiti, dan Muhammad al-Khu
 
 3. Madzhab Syafi’i 
 
-Ulama sepakat, bahwa pendapat yang mu‟tamadadalah pendapat yang di sepakati Syaikhani(al-Rafi'i dan al-Nawawi). Bila pendapat keduanya berbeda, maka pendapat Imam Al-Nawawi yang harus 
+Ulama sepakat, bahwa pendapat yang mu'tamadadalah pendapat yang di sepakati Syaikhani(al-Rafi'i dan al-Nawawi). Bila pendapat keduanya berbeda, maka pendapat Imam Al-Nawawi yang harus 
 
-didahulukan, baru kemudian pendapatnya Imam al-Rafi'i6. Bahkan ![ref1]![ref2]kesepakatan al-Nawawi dan al-Rafi'ilebih didahulukan dari pendapat Imam Syafi'i sendiri, padahal pendapat Imam Syafi'i bagi ulama madzhab ibaratnya seperti nash al-Qur‟an atau nashal-Hadits7. Hal ini bisa diterima, mengingat ulama yang mengerti dan mendalami madzhab tingkatannya adalah Mujhtahid MM uu qq aa yy yy aa dd. Orang yang sampai pada level tersebut selalu membandingkan pendapat Imamnya dengan qaidahdan dasar-dasar yang sudah diletakannya. Sehingga tidak jarang - disaat terjadi benturan antara qaul dan qaidah- dia lebih memprioritaskan keharusan qaidah dan meninggalkan qaul tersebut dengan menta‟wilnya. DDaallaamm kkoonnddiissii seperti itu, sangat tidak tepat mengatakan : “Mujhtahid mm uu qq oo yy aa ddtidak tahu dan tidak mengerti 
+didahulukan, baru kemudian pendapatnya Imam al-Rafi'i6. Bahkan ![ref1]![ref2]kesepakatan al-Nawawi dan al-Rafi'ilebih didahulukan dari pendapat Imam Syafi'i sendiri, padahal pendapat Imam Syafi'i bagi ulama madzhab ibaratnya seperti nash al-Qur'an atau nashal-Hadits7. Hal ini bisa diterima, mengingat ulama yang mengerti dan mendalami madzhab tingkatannya adalah Mujhtahid MM uu qq aa yy yy aa dd. Orang yang sampai pada level tersebut selalu membandingkan pendapat Imamnya dengan qaidahdan dasar-dasar yang sudah diletakannya. Sehingga tidak jarang - disaat terjadi benturan antara qaul dan qaidah- dia lebih memprioritaskan keharusan qaidah dan meninggalkan qaul tersebut dengan menta'wilnya. DDaallaamm kkoonnddiissii seperti itu, sangat tidak tepat mengatakan : "Mujhtahid mm uu qq oo yy aa ddtidak tahu dan tidak mengerti 
 
-pendapat imamnya”. Yang benar “mujtahid muqayyadtersebut sangat tahu bbaahhkkaann mmeennggkkaajjii ppeennddaappaatt iimmaammnnyyaa”. Namun kemudian 
+pendapat imamnya". Yang benar "mujtahid muqayyadtersebut sangat tahu bbaahhkkaann mmeennggkkaajjii ppeennddaappaatt iimmaammnnyyaa". Namun kemudian 
 
-membelokkan dari arti dzahirnya dengan ddaalliill--ddaalliill.. YY aa nn gg ddeemmiikkiiaann iinnii tidak bisa ddiikkaattaakkaann ““Dia ssuuddaahh kkeelluuaarr ddari mmaaddzzhhaabb iimmaammnnyyaa” 8 
+membelokkan dari arti dzahirnya dengan ddaalliill--ddaalliill.. YY aa nn gg ddeemmiikkiiaann iinnii tidak bisa ddiikkaattaakkaann ""Dia ssuuddaahh kkeelluuaarr ddari mmaaddzzhhaabb iimmaammnnyyaa" 8 
 
-Kedudukan kitab-kitab al-Rafi'i dan al-Nawawi menurut mayoritas ulama adalah kitab mu‟tamad. Bahkan ulama generasi akhir (al-Muta‟akhirunn) melarang merujuk ddaann bbeerrppeeggaannggaann ppaaddaa kkiittaabb-kitab ![ref4]
+Kedudukan kitab-kitab al-Rafi'i dan al-Nawawi menurut mayoritas ulama adalah kitab mu'tamad. Bahkan ulama generasi akhir (al-Muta'akhirunn) melarang merujuk ddaann bbeerrppeeggaannggaann ppaaddaa kitab-kitab ![ref4]
 
 66 Ibn Hajar al-Haitami, Tuhfah al-Muhtaj fi-Syarh al-Minhaj, Juz I, h. 39, Ibn Hajar al- Haitami, al-Fatawa al-Fiqhiyah al-Kubra, juz IV, h. 324, Muhammad bin Sulaiman al- Kurdi, al-Fawaid al-Madaniyah, h. 34, Muhammad Syathatha al-Dimyathi, I’anah al- Thalibin, Juz I, h. 19, Abdurrahman bin Muhammad Ba’alawi, Bughyah al- Mustarsyiddin, h. 227744,, AAllaawwii aall--SSaaqqqqaaff,, Tarsyih al-mustafiddin, h. 5. 
 
@@ -609,11 +536,11 @@ peMnduahpaamtaml-aRda mbliin. Sulaiman al-Kurdi, al-Fawaid al-Madaniyah, h. 22, 
 
 sebelum al-Rafi'i Dan al-Nawawi kecuali setelah dengan cermat ![ref1]![ref2]meneliti bbaahhwwaa itu adalah pendapat maaddzzhhaabb..9 
 
-Kemudian, ttiiddaakk jarang ppeennddaappaatt IImmaamm aall--NNaawwaawwii ddaallaamm ssaattuu kitab berbeda dengan ppeennddaappaattnnyyaa ddii kkiittaabb llaaiinnnnyyaa,, untuk iittuu uullaammaa membuat satu ketentuan dalam menetapkan peringkat kitab-kitab Imam al-Nawawi dan mentarjihnya sebagai berikut10 :: 
+Kemudian, tidak jarang ppeennddaappaatt IImmaamm aall--NNaawwaawwii ddaallaamm ssaattuu kitab berbeda dengan ppeennddaappaattnnyyaa ddii kitab llaaiinnnnyyaa,, untuk iittuu uullaammaa membuat satu ketentuan dalam menetapkan peringkat kitab-kitab Imam al-Nawawi dan mentarjihnya sebagai berikut10 :: 
 
-11\.. Al-Tahqiq, kitab yang paling shahih menurut ulama muta‟akhirin, 
+11\.. Al-Tahqiq, kitab yang paling shahih menurut ulama muta'akhirin, 
 
-22\.. Al-Majmu‟, 
+22\.. Al-Majmu', 
 
 33\.. Al-Tanqiq, 
 
@@ -625,9 +552,9 @@ Kemudian, ttiiddaakk jarang ppeennddaappaatt IImmaamm aall--NNaawwaawwii ddaalla
 
 77\.. TasKhieht eanl-t Tu aa nn b it he r ws ae b Nu ut kb he ar tl ia hk i.u bagi mereka yang kurang mendalami 
 
-persoalan madzhab. Sedangkan bagi orang yang mengerti dan mendalami madzhab maka cara mentarjih diantara al-Nawawi dalam kitab-kitabnya adalah mendahulukan dan mengambil pendapat al- Nawawi yang sesuai dengan pemikirannya sendiri berdasarkan dalil- dalil yang ddiikkeettaahhiinnyyaa.. TTeettaappii hhaarruuss ttiiddaakk keluar dari kaidah yang sudah disepakati ulama. Yaitu harus masih berada dalam ruang lingkup 
+persoalan madzhab. Sedangkan bagi orang yang mengerti dan mendalami madzhab maka cara mentarjih diantara al-Nawawi dalam kitab-kitabnya adalah mendahulukan dan mengambil pendapat al- Nawawi yang sesuai dengan pemikirannya sendiri berdasarkan dalil- dalil yang ddiikkeettaahhiinnyyaa.. TTeettaappii hhaarruuss tidak keluar dari kaidah yang sudah disepakati ulama. Yaitu harus masih berada dalam ruang lingkup 
 
-ikhtiar al-Nawawi dan al-Rafi'i, artinya hak memilih bagi orang tersebut adalah memilih diantara pendapat-pendapat hasil ij‟tihadal- 
+ikhtiar al-Nawawi dan al-Rafi'i, artinya hak memilih bagi orang tersebut adalah memilih diantara pendapat-pendapat hasil ij'tihadal- 
 
 Nawawi, tanpa melihat mana yang terdahulu dan mana yang kemudian. ![ref3]
 
@@ -643,7 +570,7 @@ Syaikh Zakariya Al-Anshari meringkas kitab tersebut dalam karyanya, Manhaj aa ll
 
 dan menamakannya Tuhfah al-Muhtaj, Mughni al-Muhtajdan Nihayah aa ll -- Muhtaj. Kadang kadang ijhtihad ketiga tersebut berbeda denegan 
 
-pendapat Imam al-Rafi'i dan al-Nawawi tapi tidak bisa dikatakan bahwa mereka keluar dari madzhab SSyyaaffii‟‟ii ss ee pp ee rr tt ii sudah ddiijjeellaasskkaann didepan. 
+pendapat Imam al-Rafi'i dan al-Nawawi tapi tidak bisa dikatakan bahwa mereka keluar dari madzhab SSyyaaffii''ii ss ee pp ee rr tt ii sudah ddiijjeellaasskkaann didepan. 
 
 Didepan sudah dijelaskan, bahwa bagi ulama dipersilahkan memilih antara pendapat-pandapat Syaikhani(al-Nawawi dan al-Rafi'i) tanpa harus terikat dengan pendapat Ibn Hajar dan al-Ramli atau yang selainnya. Ulama hanya membatasi pilihan pada pendapat-pendapat imam al-Rafi'i dan al-Nawawi, mengingat mayoritas ulama tidak mengizinkan keluar dan berpaling dari pendapat dua tokoh tersebut. 
 
@@ -651,13 +578,13 @@ Adapun yang mmaassiihh belum ssaammppaaii ppaaddaa tingkatan ulama dengan kriter
 
 madzhab ddaann hhaarruuss ddiiddaahhuulluukkaann?? MMeennuurruutt ulama Haaddrraammaauutt,, Syam, 
 
-Akrad (Kurdi), Daghistan ddaann mmaayyoorriittaass uullaammaa YYaammaann adalah ![ref1]![ref2]pendapat Ibn Hajar dalam kitab al-Tuhfahyang dianggap mu‟tamaddan harus didahulukan. Sedang mayoritas ulama Mesir mengatakan bahwa pendapat al-Ramli yang mu‟tamad, bahkan mereka berikrar tidak berfatwa kecuali dengan pendapatnya al-Ramli. Sementara para ulama Haramain (Makah dan Madinah) pada awalnya selalu berpegangan pada pendapat Ibn Hajar, kemudian ketika banyak ulama mesir yang datang, menetap, belajar dan mengajar di Haramain mulailah tersebar pendapat al-Ramli hingga pendapat keduanya tersebar dan menjadi pedoman bagi mereka (ulama-ulama HHaarraammaaiinn)).. 
+Akrad (Kurdi), Daghistan ddaann mmaayyoorriittaass uullaammaa YYaammaann adalah ![ref1]![ref2]pendapat Ibn Hajar dalam kitab al-Tuhfahyang dianggap mu'tamaddan harus didahulukan. Sedang mayoritas ulama Mesir mengatakan bahwa pendapat al-Ramli yang mu'tamad, bahkan mereka berikrar tidak berfatwa kecuali dengan pendapatnya al-Ramli. Sementara para ulama Haramain (Makah dan Madinah) pada awalnya selalu berpegangan pada pendapat Ibn Hajar, kemudian ketika banyak ulama mesir yang datang, menetap, belajar dan mengajar di Haramain mulailah tersebar pendapat al-Ramli hingga pendapat keduanya tersebar dan menjadi pedoman bagi mereka (ulama-ulama HHaarraammaaiinn)).. 
 
-Dalam perkembangannya, Syaikh Muhammad Sa‟id Sumbul al- Makki (w. 1175 H) dan ulama-ulama yang segaris dengannya 
+Dalam perkembangannya, Syaikh Muhammad Sa'id Sumbul al- Makki (w. 1175 H) dan ulama-ulama yang segaris dengannya 
 
-menetapkan: “Tidak diperkenankan bagi mufti berfatwa dengan hukum yang berbeda dengan pendapat Ibn Hajar dan al-Ramli dalam al-Tuhfah dan al- 
+menetapkan: "Tidak diperkenankan bagi mufti berfatwa dengan hukum yang berbeda dengan pendapat Ibn Hajar dan al-Ramli dalam al-Tuhfah dan al- 
 
-Nihayah.” 
+Nihayah." 
 
 Tetapi SSyyaaiikkhh MMuuhhaammmmaadd bbiinn SSuullaaiimmaann aall--KKuurrddii (w. 11119944 HH)) membolehkan berpaling dari kitab al-Tuhfah dan al-Nihayahdan berpegangan pada kitab-kitab Ibn Hajar dan al-Ramli selain keduanya. Sedangkan urutan kitab-kitab Ibn Hajar adalah sebgai berikut : 
 
@@ -669,7 +596,7 @@ Tetapi SSyyaaiikkhh MMuuhhaammmmaadd bbiinn SSuullaaiimmaann aall--KKuurrddii (w
 
 44\.. Al-Fatawadan Syarh al-Ubab. 
 
-Manakala Ibn Hajar dan al-Ramli tidak berpendapat dalam suatu masalah, maka generasi akhir (al-Muta‟akhirun) membuat uurruuttaann pendapat yang dianggap mu‟tamaddalam madzhab Syafi'i sebagai berikut : 
+Manakala Ibn Hajar dan al-Ramli tidak berpendapat dalam suatu masalah, maka generasi akhir (al-Muta'akhirun) membuat uurruuttaann pendapat yang dianggap mu'tamaddalam madzhab Syafi'i sebagai berikut : 
 
 11\.. Syaikh Zakaria Al-Ansharidalam kitabnya al-Bahjah al-Shaghir, lalual- ![ref1]![ref2]
 
@@ -703,33 +630,33 @@ Minhaj,
 
 4. Madzhab Hanbali 
 
-Kitab-kitab mu‟tamad dalam madzhab Hanbali sebagaimana berikut: 
+Kitab-kitab mu'tamad dalam madzhab Hanbali sebagaimana berikut: 
 
 11\.. Mukhtar aall--KKhhiirraaqqii, dan syarah-syarah-nya. Seperti Syarh al-Khiraqi, 
 
-karya Qadhi Abu Ya‟la Ibnal-Farra‟, dan al-Mughnikarangan Ibn Qudamah, Abdullah bin Muhammad, 
+karya Qadhi Abu Ya'la Ibnal-Farra', dan al-Mughnikarangan Ibn Qudamah, Abdullah bin Muhammad, 
 
-22\.. Ru‟usal-Masa‟il, karya Abdul Khaliq bin Isa al-Hasyimi, 
+22\.. Ru'usal-Masa'il, karya Abdul Khaliq bin Isa al-Hasyimi, 
 
 33\.. Al-Hidayah, karya Abu al-Khattab al-Kalwadzani, 
 
-44\.. Al-Tadzkirah, karya Abu al-Wafa‟ bin Aqil, 
+44\.. Al-Tadzkirah, karya Abu al-Wafa' bin Aqil, 
 
 55\.. Al-Muharrar, karya Ibn Taimiyah, Majd al-Din Abu al-Barakat, 
 
 66\.. Al-Syafi, karya Ibn Qudamah, Abdurrahman bin Muhammad, ![ref1]![ref2]
 
-77\.. Al-Furu‟, karya Ibn Muflih, 
+77\.. Al-Furu', karya Ibn Muflih, 
 
 88\.. Syarh Muntaha al-Iradat,karya Manshur bin Yunus al-Buhuti, 
 
-99\.. Kasysyaf al-Qina‟ „„aann MM aa tt nn al-Iqna‟, karya manshur bin Yunus al- 
+99\.. Kasysyaf al-Qina' „„aann MM aa tt nn al-Iqna', karya manshur bin Yunus al- 
 
 Buhuti, 
 
-10\. Al-Raudh al-Murbi‟,karya Manshur bin Yunus al-Buhuti. 
+10\. Al-Raudh al-Murbi',karya Manshur bin Yunus al-Buhuti. 
 
-Tiga kkiittaabb terakhir karangan al-Buhuti adalah kkiittaabb yang ppaalliinngg mu‟tamad bagi ulama Hanabilah kontemporer (al-Muta‟akhkhiririnin mminin al-Hanabilah). 
+Tiga kitab terakhir karangan al-Buhuti adalah kitab yang ppaalliinngg mu'tamad bagi ulama Hanabilah kontemporer (al-Muta'akhkhiririnin mminin al-Hanabilah). 
 
 Format Penetapan Bahtsul Masail ![ref1]![ref2]
 
@@ -739,7 +666,7 @@ Deskripsi Masalah
 
 Itsbatul ahkam dalam NU selama ini tidak dimaksudkan sebagai 
 
-aktifitas menetapkan hukum yang secara langsung bersumber dari al- Qur‟ân dan al-Hadits, karena yang bisa melakukan hal ini adalah ulama yang masuk kategori mujtahid. Itsbatul ahkam dalam konteks ini dimaksudkan sebagai penetapan hukum dengan cara men-tathbiq-kan (mencocokkan / menerapkan) secara tepat dan dinamis dari qaul dan ‟ibarah terutama dalam kutub mu‟tamadah di lingkungan madzhab Imam Syafi'i. 
+aktifitas menetapkan hukum yang secara langsung bersumber dari al- Qur'ân dan al-Hadits, karena yang bisa melakukan hal ini adalah ulama yang masuk kategori mujtahid. Itsbatul ahkam dalam konteks ini dimaksudkan sebagai penetapan hukum dengan cara men-tathbiq-kan (mencocokkan / menerapkan) secara tepat dan dinamis dari qaul dan 'ibarah terutama dalam kutub mu'tamadah di lingkungan madzhab Imam Syafi'i. 
 
 Dalam Munas Alim Ulama di Lampung tahun 1992, Ulama NU merumuskan perkembangan penting dari sistem itsbatul ahkam. Ketika itu mulai diintrodusir ijtihad manhaji meskipun belum sepenuhnya mampu diaplikasikan dalam bahtsul masail. Dalam Munas tersebut dirumuskan prosedur dan langkah-langkah penetapan hukum. 
 
@@ -747,9 +674,9 @@ Dalam Muktamar NU ke-31 di Donohudan Solo ada
 
 perkembangan baru, yaitu sejumlah ayat al-Quran dan al-Hadits dicantumkan dalam setiap jawaban persoalan hasil bahtsul masail. 
 
-Tradisi ddeemmiikkiiaann,, nnyyaarriiss ttiiddaakk pernah ddiillaakkuukkaann ddaallaamm bbaahhttssuull masail NU sebelumnya. 
+Tradisi ddeemmiikkiiaann,, nnyyaarriiss tidak pernah ddiillaakkuukkaann ddaallaamm bbaahhttssuull masail NU sebelumnya. 
 
-Di samping itu, dalam Munas Alim Ulama di Surabaya tahun 2006, Ulama NU membuat pengelompokan kutub mu‟tamadah di semua madzhab empat (Hanafi, Maliki, Syafi'i dan Hanbali). Pertanyaan : 
+Di samping itu, dalam Munas Alim Ulama di Surabaya tahun 2006, Ulama NU membuat pengelompokan kutub mu'tamadah di semua madzhab empat (Hanafi, Maliki, Syafi'i dan Hanbali). Pertanyaan : 
 
 11\.. Apakah perlu mencantumkan aayyaatt aall--QQuurraann,, aall--HHaaddiittss,, ddaann ![ref1]![ref2]
 
@@ -767,7 +694,7 @@ lainnya kemudian aqwalul ulama, ataukah aqwalul ulama baru
 
 kemudian ayat al-Quran, al-Hadits, dan dalil-dalil syara' lainnya? 33.. Sejauh mana muqaranatul madzahibdiperlukan dalam bahtsul 
 
-masail NU dengan menggunakan kutub mu‟tamadah yang telah 
+masail NU dengan menggunakan kutub mu'tamadah yang telah 
 
 dirumuskan dalam Munas Alim Ulama NU di Surabaya? 
 
@@ -775,17 +702,17 @@ Jawaban:
 
 11\.. Pencantuman ayat al-Quran, al-Hadits, dan dalil-dalil syara' 
 
-lainnya diperlukan dalam setiap jawaban, karena pada hakikatnya setiap hukum pasti berdasarkan al-Qur‟an,al-Hadits dan dalil-dalil syara' lainnya, dengan ketentuan bahwa ayatal- Qur‟an, al-Hadits dan dalil-dalil syara' lainnya tersebut merupakan bagian dari pendapat Ulama yang terdapat dalam kutub mu‟tamadah. 
+lainnya diperlukan dalam setiap jawaban, karena pada hakikatnya setiap hukum pasti berdasarkan al-Qur'an,al-Hadits dan dalil-dalil syara' lainnya, dengan ketentuan bahwa ayatal- Qur'an, al-Hadits dan dalil-dalil syara' lainnya tersebut merupakan bagian dari pendapat Ulama yang terdapat dalam kutub mu'tamadah. 
 
 22\.. Hal ini karena Ulama NU menyadari, bahwa yang mampu 
 
-berijtihad langsung dari al-Qur‟an,al-Hadits dan dalil-dalil syara' 
+berijtihad langsung dari al-Qur'an,al-Hadits dan dalil-dalil syara' 
 
 lainnya adalah para mujtahid, sebagaimana dijelaskan dalam kitab-kitab, di antaranya Tarsyihul Musttaaffiiddiinn.. 
 
 33\.. Aqwalul uullaammaa ddiiddaahhuulluukkaann,, baru kkeemmuuddiiaann dilengkapi dengan 
 
-ayat alQur‟an beserta tafsirnya,al-Hadits beserta syarahnya, dan dalil-dalil syara' lainnya karenaal-Qur‟an, al-Hadits dan dalil- dalil syara' lainnya dalam pandangan Ulama NU tidak dijadikan sebagai dalil yang mandiri, tetapi merupakan bagian dari ijtihad ![ref1]![ref2]ulama. 
+ayat alQur'an beserta tafsirnya,al-Hadits beserta syarahnya, dan dalil-dalil syara' lainnya karenaal-Qur'an, al-Hadits dan dalil- dalil syara' lainnya dalam pandangan Ulama NU tidak dijadikan sebagai dalil yang mandiri, tetapi merupakan bagian dari ijtihad ![ref1]![ref2]ulama. 
 
 44\.. Muqaranatul madzahib dalam madzhab empat diperlukan untuk ![ref5]
 
@@ -801,9 +728,9 @@ Metode Istinbath Al-Ahkam ![ref1]![ref2]Dalam Nahdlatul Ulama
 
 Diskripsi 
 
-Tersedianya mmeettooddee iissttiinnbbaatthh Hukum ddaann yang ssiiaapp ppaakkaaii adalah niscaya. Ini karena menurut NU dimungkinkan bermunculannya kasus-kasus fikih baru yang tak ditemukan jawabannya melalui `ibaratul kutub, baik dalam bentuk qaul maupun wajh. Untuk menangani kasus-kasus fikih baru tersebut, melalui Munas Lampung 1992, NU sudah membuat prosedur demikian, “Dalam hal ketika suatu masalah/kasus belum dipecahkan dalam kitab, maka masalah /kasus tersebut diselesaikan dengan prosedur ilhaqul-masail bi nadha‟irihasecara jjama'i. Ilhaq dilakukan dengan mempertimbangkan mulhaq, mulhaq bihioleh mulhiqyang ahli. Dalam proses ilhaqul-masail bi nadha‟iriha ini, qawa'id fiqhiyyahbisa digunakan sebagai kerangka metodologinya. 
+Tersedianya mmeettooddee iissttiinnbbaatthh Hukum ddaann yang ssiiaapp ppaakkaaii adalah niscaya. Ini karena menurut NU dimungkinkan bermunculannya kasus-kasus fikih baru yang tak ditemukan jawabannya melalui `ibaratul kutub, baik dalam bentuk qaul maupun wajh. Untuk menangani kasus-kasus fikih baru tersebut, melalui Munas Lampung 1992, NU sudah membuat prosedur demikian, "Dalam hal ketika suatu masalah/kasus belum dipecahkan dalam kitab, maka masalah /kasus tersebut diselesaikan dengan prosedur ilhaqul-masail bi nadha'irihasecara jjama'i. Ilhaq dilakukan dengan mempertimbangkan mulhaq, mulhaq bihioleh mulhiqyang ahli. Dalam proses ilhaqul-masail bi nadha'iriha ini, qawa'id fiqhiyyahbisa digunakan sebagai kerangka metodologinya. 
 
-Namun, jika kasus fikih tersebut tak bisa dipecahkan dengan prosedur ilhaq, maka NU memutuskan: “Dalam hal ketika tak 
+Namun, jika kasus fikih tersebut tak bisa dipecahkan dengan prosedur ilhaq, maka NU memutuskan: "Dalam hal ketika tak 
 
 mungkin dilakukan ilhaqkarena tidak adanya mulhaq bih sama sekali di dalam kitab, maka dilakukan instinbath secara jama'i. Pertanyaannya, bagaimana istinbath jama'i dengan mempraktekkan qawa'id ushuliyyah itu diselenggarakan di lingkungan Nahdhatul Ulama. Dengan tetap mengacu pada kitab-kitab ushul fikih, maka dalam penyelengaraan istinbath jama`itersebut, NU membuat metode istinbath al-ahkam sederhana, yaitu metode bayani, metode qiyasi, dan metode istishlahi ![ref1]![ref2]atau maqashidi.1111 
 
@@ -811,31 +738,31 @@ mungkin dilakukan ilhaqkarena tidak adanya mulhaq bih sama sekali di dalam kitab
 
 Yang dimaksud dengan mmeettooddee bbaayyaannii adalah mmeettooddee 
 
-pengambilan hukum dari nash (al-Qur‟an dan al-Sunnah).1122 Istilah lain dari metode ini adalah manhaj istinbath al-ahkam min al-nushuush. 
+pengambilan hukum dari nash (al-Qur'an dan al-Sunnah).1122 Istilah lain dari metode ini adalah manhaj istinbath al-ahkam min al-nushuush. 
 
-Nash dimaksud dapat berupa nash juz‟i-tafshili, nash kulli-ijmali, dan nash yang berupa kaidah umum. Dalam rangka istinbath hukum dari nash dengan metode bayani, ditempuh langkah-langkah sebagai berikut. 
+Nash dimaksud dapat berupa nash juz'i-tafshili, nash kulli-ijmali, dan nash yang berupa kaidah umum. Dalam rangka istinbath hukum dari nash dengan metode bayani, ditempuh langkah-langkah sebagai berikut. 
 
 Pertama, mengkaji sabab al-nuzul/wurud, baik yang makro atau 
 
 y(aasnbga bmailk-nr uo z. uYl aanl-gk hd oi smhshak ohs)udyaansgb āmmb eealllaanttuaazrrūbbleellmaakkikaarnnogg iia ttduuarrluuahnnnnsyyeaab assbuuaakttuuh uaasyyuaastt atau hadits. Sedangkan yang dimaksud asbab al-nuzulmakro adalah 
 
-sebab umum (asbāb al-nuzūl al-`ammah) yang mmeennjjaaddii kkoonntteekkss ssoossiiaall-- politik, sosialbudaya, dan sosial-ekonomi dari proses tanzil al-Qur‟an dan wurud al-hadits. 
+sebab umum (asbāb al-nuzūl al-`ammah) yang mmeennjjaaddii kkoonntteekkss ssoossiiaall-- politik, sosialbudaya, dan sosial-ekonomi dari proses tanzil al-Qur'an dan wurud al-hadits. 
 
 Kedua, mengkaji teks ayat/hadits dari perspektif kaedah bahasa (al-qawa'id al-ushuliyyah al-lughawiyah). Kajian teks dari perspektif 
 
-kaedah bahasa ini meliputi tiga kajian secara simultan, yaitu analisis kata (al-tahlil al-lafdhi), aannaalliissiiss mmaakknnaa (al-tahlil alma‟na), ddaann aannaalliissiiss ![ref3]
+kaedah bahasa ini meliputi tiga kajian secara simultan, yaitu analisis kata (al-tahlil al-lafdhi), aannaalliissiiss mmaakknnaa (al-tahlil alma'na), ddaann aannaalliissiiss ![ref3]
 
-1111 ‘Atha’ al-Rahman al-Nadawiy, “al-Ijtihad wa Dauruhu fi Tajdid al-Fiqh al-Islami”, dalam Dirasat al-Jami’ah al-Islamiyyah al-‘Alamiyyah, Desember 2006, Jilid III, h. 82. 
+1111 ‘Atha’ al-Rahman al-Nadawiy, "al-Ijtihad wa Dauruhu fi Tajdid al-Fiqh al-Islami", dalam Dirasat al-Jami’ah al-Islamiyyah al-‘Alamiyyah, Desember 2006, Jilid III, h. 82. 
 
-1122 ‘Atha’ al-Rahman aall--NNaaddaawwii,, “al-Ijtihad wa Dauruhu fi Tajdid al-Fiqh al-Islami”, Jilid III, h. 82. 
+1122 ‘Atha’ al-Rahman aall--NNaaddaawwii,, "al-Ijtihad wa Dauruhu fi Tajdid al-Fiqh al-Islami", Jilid III, h. 82. 
 
 dalalah (al-tahlil al-dalali), yang sseeccaarraa rriinnccii aakkaann dijelaskan ppaaddaa ![ref1]![ref2]beberapa paragraf berikutnya. 
 
-Ketiga, mengaitkan nashyang sedang dikaji dengannashlain yang berkaitan (rabth al-nushush ba‟dlu‟ha bi ba‟dlin). NNaasshh yang sseeddaanngg dikaji harus dihubungkan dengan nash yang lain, karena nushush al-syari‟ah (Al-Qur‟an dan Hadis) merupakan satu kesatuan yang tidak bisa dipisahkan satu dengan yang lain, ayat yang satu terkait dengan ayat yang lain, hadis yang satu terkait dengan hadis yang lain, ayat terkait dengan hadis dan hadis terkait dengan ayat. Suatu nash terhadap nash yang lain dapat berfungsi sebagai taukīd (penguat), bayān al-mujmal (menjelaskan nash yang bersifat garis besar), taqyid al-muthlaq (membatasi lafal muthlaq), takhshish al-`amm(membatasi keumuman lafal 
+Ketiga, mengaitkan nashyang sedang dikaji dengannashlain yang berkaitan (rabth al-nushush ba'dlu'ha bi ba'dlin). NNaasshh yang sseeddaanngg dikaji harus dihubungkan dengan nash yang lain, karena nushush al-Syari'ah (Al-Qur'an dan Hadis) merupakan satu kesatuan yang tidak bisa dipisahkan satu dengan yang lain, ayat yang satu terkait dengan ayat yang lain, hadis yang satu terkait dengan hadis yang lain, ayat terkait dengan hadis dan hadis terkait dengan ayat. Suatu nash terhadap nash yang lain dapat berfungsi sebagai taukīd (penguat), bayān al-mujmal (menjelaskan nash yang bersifat garis besar), taqyid al-muthlaq (membatasi lafal muthlaq), takhshish al-`amm(membatasi keumuman lafal 
 
 `āmm), atau taudlīhal-musykil(menjelaskan lafalmusykil/ambigu). 
 
-Keempat, mengaitkan nashyang sedang dikaji denganmaqashid al- syari‟ah(rabth al-nushush bi al-maqaashid). Maqāshid aallssyyaarrī`ī`aahh (tujuan umum syariat) yang sekaligus merupakan kulliyah al-syarī`ah(totalitas syarī`ah) memiliki hubungan saling terkaitdengan nushūshal-syarī`ah. Maqāshid aall--syarī`ah lahir dan mengacu pada nushūsh al-syarī`ah, sementara nushūsh al-syarī`ah dalam menafsirinya harus mempertimbangkan maqāshid al-syarī`ah. Ini masuk dalam kategori mengaitkan yang juz‟ī (partikular) dengan yang kullī (universal).1133 Konkretnya, syariat Islam dimaksudkan untuk mewujudkan kemaslahatan manusia zhāhir--bāthin dan dunia-akhirat. Maka, perumusan hukum dari nash hendaknya sejalan dengan kemaslahatan manusia yang menjadi tujuan syariat itu, dengan syarat apa yang ![ref3]
+Keempat, mengaitkan nashyang sedang dikaji denganmaqashid al- Syari'ah(rabth al-nushush bi al-maqaashid). Maqāshid aallssyyaarrī`ī`aahh (tujuan umum syariat) yang sekaligus merupakan kulliyah al-syarī`ah(totalitas syarī`ah) memiliki hubungan saling terkaitdengan nushūshal-syarī`ah. Maqāshid aall--syarī`ah lahir dan mengacu pada nushūsh al-syarī`ah, sementara nushūsh al-syarī`ah dalam menafsirinya harus mempertimbangkan maqāshid al-syarī`ah. Ini masuk dalam kategori mengaitkan yang juz'ī (partikular) dengan yang kullī (universal).1133 Konkretnya, syariat Islam dimaksudkan untuk mewujudkan kemaslahatan manusia zhāhir--bāthin dan dunia-akhirat. Maka, perumusan hukum dari nash hendaknya sejalan dengan kemaslahatan manusia yang menjadi tujuan syariat itu, dengan syarat apa yang ![ref3]
 
 1133 Al-Jizani, Manhaj al-Salaf fi al-Jam’i bbaayynn aal-Nushush wa al-Maqashid wa Tathbiqatuha al-Mua’ashirah, Riyadl: al-Mamlakah al-‘Arabiyyah al-Sa’udiyyah Wizarah alTa’lim al-‘Ali, 2010, h. 42-43. 
 
@@ -847,9 +774,9 @@ Dengan mengaitkan nushūsh dengan maqāshid, maka rumusanrumusan hukum yang dita
 
 . .»» 
 
-“Diriwayatkan dari Mu`adz bin Jabal bahwa Rasulullah mengutusnya ke Yaman lalu beliau bersabda, AA mm bb ii ll ll aa hh (( zz aa kk aa tt bb ee rr uu pp aa )) b bi ij ji i- -b bi ij ji ia an n d da ar ri i b bi ij ji i- -b bi ij ji ia ann ,, 
+"Diriwayatkan dari Mu`adz bin Jabal bahwa Rasulullah mengutusnya ke Yaman lalu beliau bersabda, AA mm bb ii ll ll aa hh (( zz aa kk aa tt bb ee rr uu pp aa )) b bi ij ji i- -b bi ij ji ia an n d da ar ri i b bi ij ji i- -b bi ij ji ia ann ,, 
 
-seekor kambing dari kambing, seeokor unta ba`īr dari unta, dan seekor sapi dari sapi.” 
+seekor kambing dari kambing, seeokor unta ba`īr dari unta, dan seekor sapi dari sapi." 
 
 Ini karena mereka (fuqahā`) paham bbaahhwwaa ttuujjuuaann dari ssaabbddaa Nabi tersebut adalah memberikan kemudahan kepada muzakkī (orang yang mengeluarkan zakat) dan mustahiq (yang berhak menerima zakat). 
 
@@ -865,13 +792,13 @@ Al-Baihaqi, Sunan al-Baihaqi, Beirut: Dar al-Kutub al-‘Ilmiyyah, 2003, Juz IV,
 
 ذذىىءءنىىذذ ![ref1]![ref2]![ref7]![ref7]![ref7]![ref7]
 
-“Janganlah salah satu dari kalian kencing di air yang diam” 
+"Janganlah salah satu dari kalian kencing di air yang diam" 
 
 Bahwa maksud dari hadits di atas tidak hanya melarang seseorang buang air kencing di air yang menggenang sebagaimana pendapat Ahlu 
 
 al-Zhahir, tapi juga melarang orang itu mengotori (menajisi) air dengan cara apapun.1166 
 
-Kelima, mentakwil nash (ta‟wilal-nushush) bila ddiippeerrlluukkaann.. PPaaddaa prinsipnya, setiap lafal/nashyang multi makna atau interpretable harus dibawa pada makna dasarnya, yaitu makna yang jelas, hakiki dan rājih. Akan tetapi, kajian yang kkoommpprreehheennssiipp tteerrhhaaddaapp nashbisa menggiring kita untuk melakukan ta`wīl, yakni memalingkan lafal/nashdari makna 
+Kelima, mentakwil nash (ta'wilal-nushush) bila ddiippeerrlluukkaann.. PPaaddaa prinsipnya, setiap lafal/nashyang multi makna atau interpretable harus dibawa pada makna dasarnya, yaitu makna yang jelas, hakiki dan rājih. Akan tetapi, kajian yang kkoommpprreehheennssiipp tteerrhhaaddaapp nashbisa menggiring kita untuk melakukan ta`wīl, yakni memalingkan lafal/nashdari makna 
 
 dtearssaermnybau nyyai,nmg ajājezlīasa,t auhamkaikrjiū h.d1177 anTa`rwājīlihtidkaekp abdoalehmdaikpnaah amlaii ns ebyaagnagi upaya menundukkan nash kepada kemauan hawa nafsu atau 
 
@@ -901,7 +828,7 @@ speemrnbyKaaidnrteaaeidnanaungdgaaaIo,nlbaranahmdnuatagalAkakdnhbsaahbpīsaahst 
 
 zhāhir marjūh-nya. ![ref8]
 
-ta`wīl ba‟īd 
+ta`wīl ba'īd 
 
 yang hanya diketahui oleh para ulama yang dalam ilmunya). Ta`wīl ![ref8]tidak bisa dipisahkan dari tafsir, karena ta`wīl terhadap suatu nash harus dilakukan setelah mengetahui tafsiran nash itu. Jadi,, ttaa``wwīlīl ![ref8]
 
@@ -929,7 +856,7 @@ karena lafal ذذtampak dalam makna singa dan ada kemungkinan
 
 untuk bermakna seorang pemberani, dan lafal ini ketika dimaknai singa, masuk kategori haqīqah, dan bila dimaknai pemberani masuk kategori majāz. ![ref9]
 
-pada Cwoankttuo hmkaolanmkr)i.t Ldaafl aa lm ىalى-dQaurir ‟saant ua dsaisliahte frimrmasaunk A klalatehgo(briaknhgāusnhlashh kseabreanba bcearkisui ptaunn tumtaank nuanntyuak tmerbelaatkaus,k adna ns esduaarti us a(btua nsgiusin)d. isSeebmuet natamrar 
+pada Cwoankttuo hmkaolanmkr)i.t Ldaafl aa lm ىalى-dQaurir 'saant ua dsaisliahte frimrmasaunk A klalatehgo(briaknhgāusnhlashh kseabreanba bcearkisui ptaunn tumtaank nuanntyuak tmerbelaatkaus,k adna ns esduaarti us a(btua nsgiusin)d. isSeebmuet natamrar 
 
 dari sisi yang lain, disebut zhāhir karena Shīghatul-amritampak dalam makna wujūb(kewajiban) dan mungkin untuk ditarik pada seellaaiinn mmaakknnaa wujūb. Yang pasti, lafal `āmm bukankhāshsh, muthlaq bukan muqayyad, ![ref9]muhkambukan mutasyābih, haqīqahbukan majāz, zhāhir bukan nash,amr ![ref9]bukan nahy, dan musytarakbukan mutarādif. 
 
@@ -969,13 +896,13 @@ Yang dimaksud dengan mmeettooddee qiyasi adalah ijtihad melalui ![ref1]![ref2]![
 
 21 ػززؤؤخخوو ![ref11]![ref11]
 
-“Hukum (Islam) itu hanya bisa diambil dari nash atau dari penggabungan pada nash.” 
+"Hukum (Islam) itu hanya bisa diambil dari nash atau dari penggabungan pada nash." 
 
-Salah satu isi surat Umar ibn al-Khatthab kepada Abu Musa al- ![ref11]![ref11]![ref11]Asy‟ari adalah: ركػذذسشف 22 ![ref11]![ref11]![ref11]
+Salah satu isi surat Umar ibn al-Khatthab kepada Abu Musa al- ![ref11]![ref11]![ref11]Asy'ari adalah: ركػذذسشف 22 ![ref11]![ref11]![ref11]
 
-“Hendaklah kamu tahu tentang persoalan-persoalan yang serupa dan persoalan-persoalan yang sama, dan ketika itu lakukan qiyas 
+"Hendaklah kamu tahu tentang persoalan-persoalan yang serupa dan persoalan-persoalan yang sama, dan ketika itu lakukan qiyas 
 
-menyangkut berbagai persoalan.” 
+menyangkut berbagai persoalan." 
 
 Terkait pernyataan tersebut, ada dua hal yang perlu dikemukakan. 
 
@@ -983,7 +910,7 @@ Pertama, dua pernyataan tersebut bukanlah dalil yang berposisi sebagai hujjah at
 
 satunNyaa dmeunng,a np cearrlua qdiyigaasr.isbawahi bahwa hukum-hukum yang bisa diperluas jangkauannya melalui qiyas hanyalah hukum-hukum yang 
 
-ma‟qulal-ma‟na yang ditandai dengan adanya „illat sebagai landasan perluasan tersebut. 
+ma'qulal-ma'na yang ditandai dengan adanya „illat sebagai landasan perluasan tersebut. 
 
 2200 Al-Baihaqi, Sunan al-Baihaqi, Juz IV, h. 189. ![ref11]
 
@@ -1019,7 +946,7 @@ dengan illat inilah hukum-hukum yang terdapat dalam nash dapat ![ref1]![ref2]dit
 
 Tiap-tiap rukun qiyās memiliki syarat. Syarat-syarat tersebut adalah sebagai berikut: Pertama, adalah al-ashlu harus memiliki 
 
-ketentuan hukum berdasarkan nash. Kedua, al-far`u harus tidak memiliki ketentuan hukum berdasarkan nash. Ketiga, hukm al-ashlharus memenuhi syarat: (a). berupa hukum syar‟ī `amalīyang ditetapkan berdasar nash. (b). Berupa hukum yang ma`qūl al-ma`nā atau ta`aqqulī. (c). Berupa hukum yang tidak hanya berlaku pada ashl. Sebab itulah, tidak boleh meng-qiyās-kan umat Muhammad dengan kanjeng Nabi 
+ketentuan hukum berdasarkan nash. Kedua, al-far`u harus tidak memiliki ketentuan hukum berdasarkan nash. Ketiga, hukm al-ashlharus memenuhi syarat: (a). berupa hukum syar'ī `amalīyang ditetapkan berdasar nash. (b). Berupa hukum yang ma`qūl al-ma`nā atau ta`aqqulī. (c). Berupa hukum yang tidak hanya berlaku pada ashl. Sebab itulah, tidak boleh meng-qiyās-kan umat Muhammad dengan kanjeng Nabi 
 
 Muhammad dalam soal bolehnya mengawini perempuan lebih dari empat.2255 
 
@@ -1049,7 +976,7 @@ ymaeitlualumi aunsphaūysah aphe(ndgikgaeltiaahnu).i mIllealtalmuiannsahsūhs)h 
 
 yang mustanbathah. Qiyās dilihat dari segi illat ini dibagai kepadajalī dan khafī. Qiyās jalī adalah qiyās yang didasarkan atas illat yang manshūshah(jelas karena ada nash-nya) seperti meng-qiyās-kan nifās kepada haid dalam hal tidak bolehnya seorang wanita digauli oleh suaminya, dengan illatażā; atau didasarkan atas illatmustanbathah, tetapi antara al-ashl dan alfar`u dipastikan tidak adanya fāriq (hal yang membedakan), atau ada fāriqtapi tidak signifikan.2277 
 
-Contoh qiyās jalīpertama yaitu meng-qiyās-kan memukul orang tua kepada berkata “uff” dengan illat al-īżā` (meyakiti). Dengan illat ini diyakini tidak ada perbedaan antara perkataan “uff” dan memukul karena keduanya sama-sama menyakitkan orang tua. Contoh qiyās jalī ![ref3]
+Contoh qiyās jalīpertama yaitu meng-qiyās-kan memukul orang tua kepada berkata "uff" dengan illat al-īżā` (meyakiti). Dengan illat ini diyakini tidak ada perbedaan antara perkataan "uff" dan memukul karena keduanya sama-sama menyakitkan orang tua. Contoh qiyās jalī ![ref3]
 
 2266 Abdul Wahhab Khallaf, Ilmu Ushul al-Fiqh, h. 68-70. 
 
@@ -1057,25 +984,25 @@ Contoh qiyās jalīpertama yaitu meng-qiyās-kan memukul orang tua kepada berkat
 
 Wahbah al-Zuhaili, Ushūl al-Fiqh al-Islamiy, Dimisyqa: Dar al-Fikr, 1986, Juz I, h. 703. 
 
-yang kedua ialah meng-qiyās-kan budak perempuan kepada budak laki- ![ref1]![ref2]laki dalam hal al-sirāyah (menjalarnya kemerdekaan sebagian kepada seluruhnya). Perbedaan jenis kelamin, secara syar‟ī tidak memiliki pengaruh dalam ahkām al-`itqi(pemerdekaan). Qiyās jalīmencakup qiyās awlawīdan qiyās musāwī. 
+yang kedua ialah meng-qiyās-kan budak perempuan kepada budak laki- ![ref1]![ref2]laki dalam hal al-sirāyah (menjalarnya kemerdekaan sebagian kepada seluruhnya). Perbedaan jenis kelamin, secara syar'ī tidak memiliki pengaruh dalam ahkām al-`itqi(pemerdekaan). Qiyās jalīmencakup qiyās awlawīdan qiyās musāwī. 
 
 Sedangkan qiyās khafīadalah qiyāsyang didasarkan pada illat yang mustanbathah(illat yang digali darial-ashl) ketika aannttaarraa al-ashldan al- 
 
 far`u terdapat fāriq yang signifikan.2288 Seperti men-qiyās-kan pembunuhan dengan menggunakan benda tumpul kepada pembunuhan yang menggunakan benda tajam dalam kewajiban adanya qishāsh dengan illatal-qatl al-`amdu al-`udwān(pembunuhan sengaja dan melanggar hukum). Dan sangat mungkin perbedaan antara al-ashldan 
 
-al-far‟u memiliki pengaruh. Sebab itu, menurut Abu Hanifah, pembunuhan dengan benda tumpul tidak dikenakan qishāsh. Qiyās khafī 
+al-far'u memiliki pengaruh. Sebab itu, menurut Abu Hanifah, pembunuhan dengan benda tumpul tidak dikenakan qishāsh. Qiyās khafī 
 
 semakna dengan al-qiyāsal-adnā. 
 
 6. Mekanisme Qiyās 
 
-Qiyās merupakan salah satu sumber hukum yang paling subur untuk menyelesaikan persoalan-persoalan yang ketentuan hukumnya tidak termaktub secara eksplisit dalam al-Qur‟an dan al-Sunnah, tetapi 
+Qiyās merupakan salah satu sumber hukum yang paling subur untuk menyelesaikan persoalan-persoalan yang ketentuan hukumnya tidak termaktub secara eksplisit dalam al-Qur'an dan al-Sunnah, tetapi 
 
 memilikial-ashl(induk) di dalam nashdan atau ijmā`ulama. Contohnya yaitu pemberian kepada pejabat adalah kasus yang sudah ada ketentuan hukumnya yaitu haram berdasarkan nnaasshh hhaaddiiss,, 
 
 ووشؼذذ 29 ![ref12]![ref12]![ref12]![ref12]
 
-“Seluruh hadiah atau pemberian terhadap pejabat adalah haram.” 
+"Seluruh hadiah atau pemberian terhadap pejabat adalah haram." 
 
 2288 Wahbah al-Zuhaili, Ushūl al-Fiqh al-Islami, h. 704. ![ref12]
 
@@ -1085,23 +1012,23 @@ Al-Munawi, Faidl al-Qadir, Beirut: Dar al-Ma’rifah, Tanpa Tahun, Juz VI, h. 35
 
 Keharaman ini didasarkan pada illat (alasan hukum), yaitu khauf ![ref1]![ref2]al-mail(tidak fair) (pemberian tersebut dapat memengaruhi penerima untuk memberikan perlakuan khusus terhadap pemberi, mengikuti keinginan pemberi, dan memberikan kebijakan yang tidak adil). Illat khauf al-mailitu tentu tak hanya ada pada hadaya al-`ummal melainkan juga pada kasus-kasus lain. Dengan demikian, membawa illat khauf al- mailpada kasus baru, maka banyak hal yang bisa ditangani. 
 
-Money PP oo ll ii tt ii ccadalah kasus baru (al-far`u) yang ttiiddaakk ditemukan ketentuan hukumnya secara eksplisit dalam nash atau ijmā`. Akan tetapi, kasus ini dapat disamakan dengan hadāyā al-`ummāl karena keduanya memiliki illat yang sama, yaitukhauf al-mail(dikhawatirkan terjadi kecenderungan pada salah satu pihak). Dengan demikian, 
+Money PP oo ll ii tt ii ccadalah kasus baru (al-far`u) yang tidak ditemukan ketentuan hukumnya secara eksplisit dalam nash atau ijmā`. Akan tetapi, kasus ini dapat disamakan dengan hadāyā al-`ummāl karena keduanya memiliki illat yang sama, yaitukhauf al-mail(dikhawatirkan terjadi kecenderungan pada salah satu pihak). Dengan demikian, 
 
 hukum money politicadalah haram. Terlebih dalam negara demokrasi yang menerapkan sistem pemilihan pemimpin secara langsung, setiap 
 
-warga nneeggaarraa yang ppuunnyyaa hak pilih mmeemmiilliikkii kkeedduudduukkaann yang ssaannggaatt strategis (al-siyādah fī yadial-sya`bi), ttiiddaakk kkaallaahh ssttrraatteeggiiss dengan ppeejjaabbaatt negara atau hakim dalam menentukan putusan hukum. 
+warga nneeggaarraa yang ppuunnyyaa hak pilih mmeemmiilliikkii kkeedduudduukkaann yang ssaannggaatt strategis (al-siyādah fī yadial-sya`bi), tidak kkaallaahh ssttrraatteeggiiss dengan ppeejjaabbaatt negara atau hakim dalam menentukan putusan hukum. 
 
 Qiyās dinilai benar secara metodologis bila memenuhi rukunrukun dan syarat-syarat sebagaimana tersebut di atas. Qiyāsyang tidak memenuhi rukun-rukun dan syarat-syarat tersebut adalah sebuah kekeliruan. Mekanisme inilah yang membedakan antara qiyāsdengan dalil-dalil sekunder lainnya. 
 
 3. Metode Istishlahi 
 
-Ijtihad dengan metode istishlahi ialah ijtihad yang mengacu pada maqashid al-syariah, yaitu tujuan umum dari pensyariatan hukum Islam. Karena itu ia juga bisa disebut ijtihad maqashidi. Para fuqaha‟ 
+Ijtihad dengan metode istishlahi ialah ijtihad yang mengacu pada maqashid al-syariah, yaitu tujuan umum dari pensyariatan hukum Islam. Karena itu ia juga bisa disebut ijtihad maqashidi. Para fuqaha' 
 
 menyimpulkan bahwa syariat Islam dimaksudkan untuk mewujudkan 
 
-kemaslahatan (mashlahah) manusia lahir dan batin, dunia dan akhirat. ![ref1]![ref2]Kesimpulan ini mereka peroleh dari hasil penelitian (istiqra‟) yang mereka lakukan terhadap nash-nash tasyri‟ (al-Quran dan al-Sunnah), hukum-hukum syar'iy, illatillatnya dan hikmah-hikmahnya.3300 Dengan 
+kemaslahatan (mashlahah) manusia lahir dan batin, dunia dan akhirat. ![ref1]![ref2]Kesimpulan ini mereka peroleh dari hasil penelitian (istiqra') yang mereka lakukan terhadap nash-nash tasyri' (al-Quran dan al-Sunnah), hukum-hukum syar'iy, illatillatnya dan hikmah-hikmahnya.3300 Dengan 
 
-dbeamhkiaknianmmaqaaqsahsihdi daal-ls-ysayariraiahhttiiddaakk tbeirswa udjiupdisathankpana dnaursihun suhs hauls-hs yaalr-isayha. r iaD hi, 
+dbeamhkiaknianmmaqaaqsahsihdi daal-ls-ysayariraiahhtidak tbeirswa udjiupdisathankpana dnaursihun suhs hauls-hs yaalr-isayha. r iaD hi, 
 
 pihak lain,nushush al-syariahdalam penafsiran dan penjelasan maknanya perlu/harus memperhatikan maqashid al-syariahsehingga ketentuan hukum yang digali daripadanya tidak hanya bersifat tekstual, tetapi juga kontekstual. 
 
@@ -1117,7 +1044,7 @@ Istihsan dalam pengertian sederhana ialah kebijakan mujtahid yang menyimpang dar
 
 Khallaf mengatakan: istihsan ialah kebijakan mujtahid dengan berpegang kepada qiyās khafī dengan meninggalkan qiyās jali; atau 
 
-meninggalkan hukum kulli dengan berpegang pada hukum juz‟ī- istitsnā‟ī (hukum pengecualian) karena ada dalil yang menghendaki demikian.3311 ![ref3]
+meninggalkan hukum kulli dengan berpegang pada hukum juz'ī- istitsnā'ī (hukum pengecualian) karena ada dalil yang menghendaki demikian.3311 ![ref3]
 
 3300 Abdul Wahhab Khallaf, ‘Ilm Ushul al-Fiqh, h. 173. 
 
@@ -1127,17 +1054,17 @@ Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 79-80.
 
 Jika sseeoorraanngg mujtahid dihadapkan ppaaddaa dua dalil qiyāsyang satu ![ref1]![ref2]jalī dan yang lain khafī, maka pada dasarnya mujtahid harus berpegang pada dalil yang rājih, yaitu qiyās jalī. Namun, atas pertimbangan- pertimbangan (dalil) tertentu, mujtahid bisa meninggalkan qiyās jalī yang rājih dengan mengambil qiyās khafīyang marjūh. Cara kerja inilah yang dikenal denganistihsān. 
 
-Begitu juga, jika seorang mujtahid dihadapkan pada dua ketentuan hukum, yang satu hukum kullī dan yang lain hukum juz‟ī-- istitsnā‟ī, kemudian mujtahid mengambil hukum yang juz‟ī--istitsnā`īdan meninggalkan hukum kullī atas dasar pertimbangan kebutuhan (dlarūrah atau hājah), iinnii jjuuggaa ddiisseebbuutt istihsān. Contoh, dalam hukum (ketentuan) umum ditetapkan bahwa obyek transaksi (ma`qūd `alaih) 
+Begitu juga, jika seorang mujtahid dihadapkan pada dua ketentuan hukum, yang satu hukum kullī dan yang lain hukum juz'ī-- istitsnā'ī, kemudian mujtahid mengambil hukum yang juz'ī--istitsnā`īdan meninggalkan hukum kullī atas dasar pertimbangan kebutuhan (dlarūrah atau hājah), iinnii jjuuggaa ddiisseebbuutt istihsān. Contoh, dalam hukum (ketentuan) umum ditetapkan bahwa obyek transaksi (ma`qūd `alaih) 
 
 harus berupa sesuatu yang telah nyata ada. Akan tetapi, dari ketentuan hukum ini ada beberapa transaksi yang dikecualikan atas dasar 
 
-kebutuhan masyarakat, seperti ijārah, salam, istishnā‟(mirip akad salam), dan lain-lain. 
+kebutuhan masyarakat, seperti ijārah, salam, istishnā'(mirip akad salam), dan lain-lain. 
 
 Kedudukan istihsān sebagai salah satu pertimbangan penetapan hukum adalah masalah khilāfiyyah(kontroversial), sebagian menerima ![ref13]dan sebagian lain menolak. Imam Syafi'imerupakan salah seorang 
 
 yaشng ذmذenolakistih(bsāanr,a ndge nsgiaanp aunmgeknagpgaunnnaykaaynanisgt ishasnāgnats etebrakgeani aldalil, ![ref13]![ref13]![ref13]
 
-berarti ia telah membuat-buat syariat baru). Walau demikian, istihsān dengan pengertian di atas sesungguhnya secara de factodiamalkan oleh hampir semua fuqahā`, termasuk Imam Syafi‟‟iisendiri. Sedangkan istihsānyang ditolak al-Syāfi‟ībukan istihsāndengan pengertian di atas melainkan istihsānyang didasarkan atas keinginan subjektif seseorang ![ref1]![ref2]tanpa pijakan dalil yang dapat dipertanggungjawabkan..3322 
+berarti ia telah membuat-buat syariat baru). Walau demikian, istihsān dengan pengertian di atas sesungguhnya secara de factodiamalkan oleh hampir semua fuqahā`, termasuk Imam Syafi''iisendiri. Sedangkan istihsānyang ditolak al-Syāfi'ībukan istihsāndengan pengertian di atas melainkan istihsānyang didasarkan atas keinginan subjektif seseorang ![ref1]![ref2]tanpa pijakan dalil yang dapat dipertanggungjawabkan..3322 
 
 Istihsānsesungguhnya bukanlah keinginan nafsu seseorang dalam proses penetapan hukum. Sebaliknya, istihsānmempunyai pijakan dalil 
 
@@ -1153,7 +1080,7 @@ Sedangkan dalam terminologi ushūl fiqh, mashlahahadalah setiap hal yang menjami
 
 nasl// hifzh al-`irdl, dan hifzh al-māl. 3333 
 
-Para ulama membagi mashlahah ke dalam tiga bagian, yaitu 3344 :: Pertama, adalah mashlahah mu`tabarah, yaitu mashlahahyang diapresiasi syāri`melalui nashal-Qur‟an atau Sunah, seperti diharamkannya setiap minuman yang memabukkan. Kedua, adalah mashlahah Mulghā, yaitu mashlahahyang dinafikan oleh syāri` melalunash Alqur‟an atau SSuunnaahh,, seperti penyamaan pembagian harta waris antara anak laki-laki dan ![ref3]
+Para ulama membagi mashlahah ke dalam tiga bagian, yaitu 3344 :: Pertama, adalah mashlahah mu`tabarah, yaitu mashlahahyang diapresiasi syāri`melalui nashal-Qur'an atau Sunah, seperti diharamkannya setiap minuman yang memabukkan. Kedua, adalah mashlahah Mulghā, yaitu mashlahahyang dinafikan oleh syāri` melalunash Alqur'an atau SSuunnaahh,, seperti penyamaan pembagian harta waris antara anak laki-laki dan ![ref3]
 
 3322 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 83. 
 
@@ -1165,7 +1092,7 @@ Tahun, h. 236-237.
 
 anak perempuan yang dianggap sebagai mashlahah. Ketiga, adalah ![ref1]![ref2]mashlahah Mursalah, yaitu mashlahahyang tidak memiliki acuan nash, baik nashyang mengakui (i`tibār) ataupun yang mmeennaaffiikkaannnnyyaa (ilghā`), seperti merayakan maulid Nabi Muhammad saw., penulisan dan 
 
-plaeinn-ylaatiuna.n al-Qur‟an dalam satu mushhaf, pencatatan pernikahan, dan 
+plaeinn-ylaatiuna.n al-Qur'an dalam satu mushhaf, pencatatan pernikahan, dan 
 
 Namun, para ulama berbeda pendapat tentang kebolehan berhujjah dengan mashlahah mursalah. Walau begitu, sebagaimana dikemukakan sebelumnya, syariat Islam terdiri dari dua dimensi, yaitu 
 
@@ -1189,13 +1116,13 @@ Para ulama membagi `urf dari segi wilayah berlakunya ke dalam dua bagian. Pertam
 
 seluruh atau mayoritas umat manusia pada masa tertentu. Kedua, adalah `urf khāshsh, yaitu `urfyang berlaku pada masyarakat, komunitas 
 
-atau daerah tertentu pada masa tertentu.4400 Sementara dari segi kesesuaiannya dengan nash dan prinsip-prinsip syariat, `urf dibagi menjadi dua macam, yaitu: Pertama, `urf shahīh, yaitu `urf yang tidak bertentangan dengan nash al-Qur‟an atau Sunah dan tidak menghalalkan sesuatu yang haram atau mengharamkan yang halal. 
+atau daerah tertentu pada masa tertentu.4400 Sementara dari segi kesesuaiannya dengan nash dan prinsip-prinsip syariat, `urf dibagi menjadi dua macam, yaitu: Pertama, `urf shahīh, yaitu `urf yang tidak bertentangan dengan nash al-Qur'an atau Sunah dan tidak menghalalkan sesuatu yang haram atau mengharamkan yang halal. 
 
 Kedua, adalah `urf fāsid, yaitu `urfyang bertentangan dengan nash sharīh ![ref4]
 
 3366 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 86-87. 
 
-3377 Abd al-Hayy al-Farmawi, “Syuruth al-‘Amal bi al-Mashlahah al-Mursalah” dalam Hadyu al-Islam, (Selasa, 6 Juli 2010). 
+3377 Abd al-Hayy al-Farmawi, "Syuruth al-‘Amal bi al-Mashlahah al-Mursalah" dalam Hadyu al-Islam, (Selasa, 6 Juli 2010). 
 
 3388 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 89. 
 
@@ -1203,9 +1130,9 @@ Kedua, adalah `urf fāsid, yaitu `urfyang bertentangan dengan nash sharīh ![ref
 
 4400 
 
-Muhammad Gharayibah, “Takhshihs ‘Aamm al-Nash al-Syar’iy bi al-‘Urf”, dalam al- Majallah al-Urduniyyah fi al-Dirasat al-Islamiyyah, (2005), ke-1. 
+Muhammad Gharayibah, "Takhshihs ‘Aamm al-Nash al-Syar’iy bi al-‘Urf", dalam al- Majallah al-Urduniyyah fi al-Dirasat al-Islamiyyah, (2005), ke-1. 
 
-al-Qur‟an atau Sunah,menghalalkan yang haram, atau mengharamkan ![ref1]![ref2]yang halal.4411 
+al-Qur'an atau Sunah,menghalalkan yang haram, atau mengharamkan ![ref1]![ref2]yang halal.4411 
 
 Namun, ada pandangan tunggal tentang kebolehan berhujjah dengan `urf. Walau demikian, para ulama sepakat bahwa`urf fāsidtidak 
 
@@ -1213,13 +1140,13 @@ ddaippeartsedliijsaidhikkaann adciuakna ldanalgaamn pmeneerteakpaa.n Ahuimkmumah
 
 kadar berbeda. Imam Mazhab yang dikenal paling banyak menggunakan `urf adalah Imam Abu Hanifah, Imam Malik, Imam 
 
-Ahmad bin Hanbal dan Imam SSyyaaffii‟‟ii..4422 
+Ahmad bin Hanbal dan Imam SSyyaaffii''ii..4422 
 
-Contoh-contoh `urf. (a). Perempuan yang haid dengan teratur, dalam menentukan kadar haid dapat berpedoman pada `urf-nya. (b). Pemberian pranikah terhadap calon istri tidak dipandang sebagai bagian dari maskawin berdasarkan `urfyang berlaku disebagian daerah di Indonesia. (c). kata “al-marhūm” dalam `urf Indonesia hanya digunakan untuk orang yang meninggal dunia. Padahal arti asalnya (yang dirahmati Allah) bisa digunakan untuk orang hidup atau orang mati. 
+Contoh-contoh `urf. (a). Perempuan yang haid dengan teratur, dalam menentukan kadar haid dapat berpedoman pada `urf-nya. (b). Pemberian pranikah terhadap calon istri tidak dipandang sebagai bagian dari maskawin berdasarkan `urfyang berlaku disebagian daerah di Indonesia. (c). kata "al-marhūm" dalam `urf Indonesia hanya digunakan untuk orang yang meninggal dunia. Padahal arti asalnya (yang dirahmati Allah) bisa digunakan untuk orang hidup atau orang mati. 
 
 Ada beberapa kkaaiiddaahh tteerrkkaaiitt dengan ppeerraannaann `urf sebagai acuan hukum, di antaranya : 43 عشعططششفػش ![ref14]![ref14]![ref14]![ref14]![ref14]
 
-4411 Muhammad Gharayibah, “Takhshihs ‘Aamm al-Nash al-Syar’iy bi al-‘Urf”, dalam al- ![ref14]Majallah al-Urduniyyah fi al-Dirasat al-Islamiyyah. Lihat juga Mahmud ‘Abud 
+4411 Muhammad Gharayibah, "Takhshihs ‘Aamm al-Nash al-Syar’iy bi al-‘Urf", dalam al- ![ref14]Majallah al-Urduniyyah fi al-Dirasat al-Islamiyyah. Lihat juga Mahmud ‘Abud 
 
 Harmusy, al-‘Urf, Beirut: Jami’ah al-Jinan, Tanpa Tahun., h. 5. 
 
@@ -1229,29 +1156,29 @@ Harmusy, al-‘Urf, Beirut: Jami’ah al-Jinan, Tanpa Tahun., h. 5.
 
 Ahmad bin Muhammad al-Zarqā, Syarh al-Qawāid al-Fiqhiyyah, Dimisyqa: Dar alQalam, 1989, h. 237. 
 
-“Sesuatu yang telah dikenal sebagai suatu kebiasaan, sama halnya ![ref2]![ref1]![ref15]![ref15]dengan sesuatu yang dianggap sebagai syarat” 
+"Sesuatu yang telah dikenal sebagai suatu kebiasaan, sama halnya ![ref2]![ref1]![ref15]![ref15]dengan sesuatu yang dianggap sebagai syarat" 
 
 44 شفؼ ![ref15]
 
-“Sesuatu yang telah ditetapkan oleh `urf sama halnya dengan 
+"Sesuatu yang telah ditetapkan oleh `urf sama halnya dengan 
 
-sesuatu yang telah ditetapkan oleh nash” ![ref15]![ref15]![ref15]![ref15]
+sesuatu yang telah ditetapkan oleh nash" ![ref15]![ref15]![ref15]![ref15]
 
 Di samping sebagai acuan hukum, sesungguhnya `urf dapat ![ref15]![ref15]![ref15]dijadikan sebagai pertimbangan dalam menjabarkan (tafsīr) ketentuan- ![ref15]![ref15]![ref15]![ref15]ketentuan hukum yang bersifat ijmālī dan tidak memiliki standar ![ref15]praktis. Dalam kitab al-Asybāh Waal-Nazhā„irdikatakan: ![ref15]
 
 45 شفؼشحظظضغغشددس ![ref15]
 
-“Setiap sesuatu yang datang dari syāri` secara muthlak dan tidak 
+"Setiap sesuatu yang datang dari syāri` secara muthlak dan tidak 
 
-ada batasan baginya, baik dalam syari‟at maupun dalamkebahasaan, ![ref15]![ref15]maka sesuatu tersebut dikembalikan pada `urf(kebiasaan)”. ![ref15]![ref15]
+ada batasan baginya, baik dalam syari'at maupun dalamkebahasaan, ![ref15]![ref15]maka sesuatu tersebut dikembalikan pada `urf(kebiasaan)". ![ref15]![ref15]
 
 Dengan menjadikan `urf sebagai salah satu acuan hukum maka ![ref15]hukum Islam menjadi sangat dinamis. Sebab, hukum dapat berubah karena berubahnya `urf. Dalam kaidah ushūlfiqhdikatakan ![ref15]
 
 صشششفؼػححوو 46 ![ref15]
 
-“Hukum-hukum yang didasarkan pada tradisi bisa berubah sebab 
+"Hukum-hukum yang didasarkan pada tradisi bisa berubah sebab 
 
-perubahan waktu dan tempat keberadaan tradisi tersebut.” 
+perubahan waktu dan tempat keberadaan tradisi tersebut." 
 
 Istinbath hukum berdasarkan „urfmasuk dalam lingkup ijtihad istishlahi. Ini artinya, menjadikan maslahah sebagai tujuan syariat 
 
@@ -1273,7 +1200,7 @@ untuk menghindari kemungkinan terjadinya kesewenang-wenangan dalam pelaksanaanis
 
 Sekiranya disebutkan bahwa metode istinbath ini terdiri dari metode bayani, metode qiyasi, dan metode istishlahi-maqashidiyang mencakup istihsan, mashlahah mursalah, dan „urf, maka tak menutup 
 
-kemungkinan metode maqashidiini untuk diperlebar cakupannya pada istishhabdan sadd al-dzari‟ahseperti telah diuraikan di dalam kitab-kitab 
+kemungkinan metode maqashidiini untuk diperlebar cakupannya pada istishhabdan sadd al-dzari'ahseperti telah diuraikan di dalam kitab-kitab 
 
 ushul fikih. 
 Pedoman Bahtsul Masail NU || 63 
