@@ -1,0 +1,1 @@
+Wiki ini adalah dokumen hidup yang akan terus diperbarui seiring perkembangan diskusi dalam Ma'had al-Hadlarah as-Siberniyah.
