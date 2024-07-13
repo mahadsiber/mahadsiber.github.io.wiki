@@ -658,287 +658,119 @@ Buhuti,
 
 Tiga kitab terakhir karangan al-Buhuti adalah kitab yang ppaalliinngg mu'tamad bagi ulama Hanabilah kontemporer (al-Muta'akhkhiririnin mminin al-Hanabilah). 
 
-Format Penetapan Bahtsul Masail ![ref1]![ref2]
 
-( Muktamar ke-32 NU di Makassar Pada Tahun 2010 ) 
+## Format Penetapan Bahtsul Masail
 
-Deskripsi Masalah 
+(Muktamar ke-32 NU di Makassar Pada Tahun 2010) 
 
-Itsbatul ahkam dalam NU selama ini tidak dimaksudkan sebagai 
+### Deskripsi Masalah 
 
-aktifitas menetapkan hukum yang secara langsung bersumber dari al- Qur'ân dan al-Hadits, karena yang bisa melakukan hal ini adalah ulama yang masuk kategori mujtahid. Itsbatul ahkam dalam konteks ini dimaksudkan sebagai penetapan hukum dengan cara men-tathbiq-kan (mencocokkan / menerapkan) secara tepat dan dinamis dari qaul dan 'ibarah terutama dalam kutub mu'tamadah di lingkungan madzhab Imam Syafi'i. 
+Itsbatul ahkam dalam NU selama ini tidak dimaksudkan sebagai aktivitas menetapkan hukum yang secara langsung bersumber dari al-Qur'ân dan al-Hadits, karena yang bisa melakukan hal ini adalah ulama yang masuk kategori mujtahid. Itsbatul ahkam dalam konteks ini dimaksudkan sebagai penetapan hukum dengan cara men-tathbiq-kan (mencocokkan/menerapkan) secara tepat dan dinamis dari qaul dan 'ibarah terutama dalam kutub mu'tamadah di lingkungan madzhab Imam Syafi'i. 
 
 Dalam Munas Alim Ulama di Lampung tahun 1992, Ulama NU merumuskan perkembangan penting dari sistem itsbatul ahkam. Ketika itu mulai diintrodusir ijtihad manhaji meskipun belum sepenuhnya mampu diaplikasikan dalam bahtsul masail. Dalam Munas tersebut dirumuskan prosedur dan langkah-langkah penetapan hukum. 
 
-Dalam Muktamar NU ke-31 di Donohudan Solo ada 
+Dalam Muktamar NU ke-31 di Donohudan Solo ada perkembangan baru, yaitu sejumlah ayat al-Quran dan al-Hadits dicantumkan dalam setiap jawaban persoalan hasil bahtsul masail. 
 
-perkembangan baru, yaitu sejumlah ayat al-Quran dan al-Hadits dicantumkan dalam setiap jawaban persoalan hasil bahtsul masail. 
+Tradisi demikian nyaris tidak pernah dilakukan dalam bahtsul masail NU sebelumnya. 
 
-Tradisi ddeemmiikkiiaann,, nnyyaarriiss tidak pernah ddiillaakkuukkaann ddaallaamm bbaahhttssuull masail NU sebelumnya. 
+Di samping itu, dalam Munas Alim Ulama di Surabaya tahun 2006, Ulama NU membuat pengelompokan kutub mu'tamadah di semua madzhab empat (Hanafi, Maliki, Syafi'i dan Hanbali). 
 
-Di samping itu, dalam Munas Alim Ulama di Surabaya tahun 2006, Ulama NU membuat pengelompokan kutub mu'tamadah di semua madzhab empat (Hanafi, Maliki, Syafi'i dan Hanbali). Pertanyaan : 
+**Pertanyaan:** 
 
-11\.. Apakah perlu mencantumkan aayyaatt aall--QQuurraann,, aall--HHaaddiittss,, ddaann ![ref1]![ref2]
+1. Apakah perlu mencantumkan ayat al-Quran, al-Hadist, dan dalil-dalil syara' lainnya dalam jawaban bahtsul masail NU? 
 
-dalil-dalil syara' lainnya dalam jawaban bahtsul masail NNUU?? 
+2. Jika memang diperlukan mencantumkan ayat al-Quran, al-Hadist, dan dalil-dalil syara' lainnya, bagaimana formatnya? Apakah menggunakan urutan sesuai dengan tingkat kekuatannya, yaitu al-Quran, al-Hadits, dan dalil-dalil syara' lainnya kemudian aqwalul ulama, ataukah aqwalul ulama baru kemudian ayat al-Quran, al-Hadits, dan dalil-dalil syara' lainnya?
+3. Sejauh mana muqaranatul madzahib diperlukan dalam bahtsul masail NU dengan menggunakan kutub mu'tamadah yang telah dirumuskan dalam Munas Alim Ulama NU di Surabaya? 
 
-22\.. Jika mmeemmaanngg ddiippeerrlluukkaann mencantumkan aayyaatt aall--QQuurraann,, aall-- 
+**Jawaban:** 
 
-Hadits dan dalil-dalil syara' lainnya, bagaimana formatnya? 
+1. Pencantuman ayat al-Quran, al-Hadits, dan dalil-dalil syara' lainnya diperlukan dalam setiap jawaban, karena pada hakikatnya setiap hukum pasti berdasarkan al-Qur'an,al-Hadits dan dalil-dalil syara' lainnya, dengan ketentuan bahwa ayat al- Qur'an, al-Hadits dan dalil-dalil syara' lainnya tersebut merupakan bagian dari pendapat Ulama yang terdapat dalam kutub mu'tamadah. 
 
-Apakah menggunakan urutan sseessuuaaii dengan ttiinnggkkaatt 
+2. Hal ini karena Ulama NU menyadari, bahwa yang mampu berijtihad langsung dari al-Qur'an, al-Hadits dan dalil-dalil syara' lainnya adalah para mujtahid, sebagaimana dijelaskan dalam kitab-kitab, di antaranya Tarsyihul Mustafidin.
 
-kekuataannya, yaitu al-Quran, al-Hadits, dan dalil-dalil syara' 
+3. Aqwalul ulama didahulukan, baru kemudian dilengkapi dengan ayat al-Qur'an beserta tafsirnya, al-Hadits beserta syarahnya, dan dalil-dalil syara' lainnya karena al-Qur'an, al-Hadits dan dalil- dalil syara' lainnya dalam pandangan Ulama NU tidak dijadikan sebagai dalil yang mandiri, tetapi merupakan bagian dari ijtihad ulama. 
 
-lainnya kemudian aqwalul ulama, ataukah aqwalul ulama baru 
+4. Muqaranatul madzahib dalam madzhab empat diperlukan untuk memperoleh pendapat yang ansab (lebih sesuai) dengan tetap berpegang pada prinsip ??? (tidak ada maksud mencari kemudahan) sejalan dengan AD NU tentang prinsip bermadzhab. 
 
-kemudian ayat al-Quran, al-Hadits, dan dalil-dalil syara' lainnya? 33.. Sejauh mana muqaranatul madzahibdiperlukan dalam bahtsul 
 
-masail NU dengan menggunakan kutub mu'tamadah yang telah 
+## Metode Istinbath Al-Ahkam dalam Nahdlatul Ulama 
 
-dirumuskan dalam Munas Alim Ulama NU di Surabaya? 
+(Muktamar NU ke-33 di Jombang Pada tahun 2015) 
 
-Jawaban: 
+### Deskripsi 
 
-11\.. Pencantuman ayat al-Quran, al-Hadits, dan dalil-dalil syara' 
-
-lainnya diperlukan dalam setiap jawaban, karena pada hakikatnya setiap hukum pasti berdasarkan al-Qur'an,al-Hadits dan dalil-dalil syara' lainnya, dengan ketentuan bahwa ayatal- Qur'an, al-Hadits dan dalil-dalil syara' lainnya tersebut merupakan bagian dari pendapat Ulama yang terdapat dalam kutub mu'tamadah. 
-
-22\.. Hal ini karena Ulama NU menyadari, bahwa yang mampu 
-
-berijtihad langsung dari al-Qur'an,al-Hadits dan dalil-dalil syara' 
-
-lainnya adalah para mujtahid, sebagaimana dijelaskan dalam kitab-kitab, di antaranya Tarsyihul Musttaaffiiddiinn.. 
-
-33\.. Aqwalul uullaammaa ddiiddaahhuulluukkaann,, baru kkeemmuuddiiaann dilengkapi dengan 
-
-ayat alQur'an beserta tafsirnya,al-Hadits beserta syarahnya, dan dalil-dalil syara' lainnya karenaal-Qur'an, al-Hadits dan dalil- dalil syara' lainnya dalam pandangan Ulama NU tidak dijadikan sebagai dalil yang mandiri, tetapi merupakan bagian dari ijtihad ![ref1]![ref2]ulama. 
-
-44\.. Muqaranatul madzahib dalam madzhab empat diperlukan untuk ![ref5]
-
-memperoleh pendapat yang ansab (lebih sesuai) dengan tetap ![ref5]
-
-berpegang pada prinsip خخووذ(tidak ada maksud ![ref5]![ref5]![ref5]mencari kemudahan) sejalan dengan AD NU tentang prinsip 
-
-bermadzhab. 
-
-Metode Istinbath Al-Ahkam ![ref1]![ref2]Dalam Nahdlatul Ulama 
-
-( Muktamar NU ke-33 di Jombang Pada tahun 2015 ) 
-
-Diskripsi 
-
-Tersedianya mmeettooddee iissttiinnbbaatthh Hukum ddaann yang ssiiaapp ppaakkaaii adalah niscaya. Ini karena menurut NU dimungkinkan bermunculannya kasus-kasus fikih baru yang tak ditemukan jawabannya melalui `ibaratul kutub, baik dalam bentuk qaul maupun wajh. Untuk menangani kasus-kasus fikih baru tersebut, melalui Munas Lampung 1992, NU sudah membuat prosedur demikian, "Dalam hal ketika suatu masalah/kasus belum dipecahkan dalam kitab, maka masalah /kasus tersebut diselesaikan dengan prosedur ilhaqul-masail bi nadha'irihasecara jjama'i. Ilhaq dilakukan dengan mempertimbangkan mulhaq, mulhaq bihioleh mulhiqyang ahli. Dalam proses ilhaqul-masail bi nadha'iriha ini, qawa'id fiqhiyyahbisa digunakan sebagai kerangka metodologinya. 
+Tersedianya metode istinbath hukum dan yang siap pakai adalah niscaya. Ini karena menurut NU dimungkinkan bermunculannya kasus-kasus fikih baru yang tak ditemukan jawabannya melalui 'ibaratul kutub, baik dalam bentuk qaul maupun wajh. Untuk menangani kasus-kasus fikih baru tersebut, melalui Munas Lampung 1992, NU sudah membuat prosedur demikian, "Dalam hal ketika suatu masalah/kasus belum dipecahkan dalam kitab, maka masalah /kasus tersebut diselesaikan dengan prosedur ilhaqul-masail bi nadha'iriha secara jama'i. Ilhaq dilakukan dengan mempertimbangkan mulhaq, mulhaq bihi oleh mulhiq yang ahli. Dalam proses ilhaqul-masail bi nadha'iriha ini, qawa'id fiqhiyyah bisa digunakan sebagai kerangka metodologinya. 
 
 Namun, jika kasus fikih tersebut tak bisa dipecahkan dengan prosedur ilhaq, maka NU memutuskan: "Dalam hal ketika tak 
+mungkin dilakukan ilhaq karena tidak adanya mulhaq bih sama sekali di dalam kitab, maka dilakukan istinbath secara jama'i. Pertanyaannya, bagaimana istinbath jama'i dengan mempraktekkan qawa'id ushuliyyah itu diselenggarakan di lingkungan Nahdhatul Ulama. Dengan tetap mengacu pada kitab-kitab ushul fikih, maka dalam penyelengaraan istinbath jama'itersebut, NU membuat metode istinbath al-ahkam sederhana, yaitu metode bayani, metode qiyasi, dan metode istishlahi atau maqashidi (‘Atha’ al-Rahman al-Nadawiy, "al-Ijtihad wa Dauruhu fi Tajdid al-Fiqh al-Islami", dalam Dirasat al-Jami’ah al-Islamiyyah al-‘Alamiyyah, Desember 2006, Jilid III, h. 82.). 
 
-mungkin dilakukan ilhaqkarena tidak adanya mulhaq bih sama sekali di dalam kitab, maka dilakukan instinbath secara jama'i. Pertanyaannya, bagaimana istinbath jama'i dengan mempraktekkan qawa'id ushuliyyah itu diselenggarakan di lingkungan Nahdhatul Ulama. Dengan tetap mengacu pada kitab-kitab ushul fikih, maka dalam penyelengaraan istinbath jama`itersebut, NU membuat metode istinbath al-ahkam sederhana, yaitu metode bayani, metode qiyasi, dan metode istishlahi ![ref1]![ref2]atau maqashidi.1111 
+### 1. Metode Bayani 
 
-1. Metode Bayani 
+Yang dimaksud dengan metode bayani adalah metode pengambilan hukum dari nash (al-Qur'an dan al-Sunnah) (‘Atha’ al-Rahman aall--NNaaddaawwii,, "al-Ijtihad wa Dauruhu fi Tajdid al-Fiqh al-Islami", Jilid III, h. 82.). Istilah lain dari metode ini adalah manhaj istinbath al-ahkam min al-nushuush. 
 
-Yang dimaksud dengan mmeettooddee bbaayyaannii adalah mmeettooddee 
+Nash dimaksud dapat berupa nash juz'i-tafshili, nash kulli-ijmali, dan nash yang berupa kaidah umum. Dalam rangka istinbath hukum dari nash dengan metode bayani, ditempuh langkah-langkah sebagai berikut: 
 
-pengambilan hukum dari nash (al-Qur'an dan al-Sunnah).1122 Istilah lain dari metode ini adalah manhaj istinbath al-ahkam min al-nushuush. 
+1. Mengkaji sabab al-nuzul / wurud, baik yang makro atau yang mikro. Yang dimaksus asbab al-nuzul mikro adalah sebab khusus (asbab al-nuzul al-khoshosh) yang melatarbelakangi turunnya suatu ayat atau hadits. Sedangkan yang dimaksud asbab al-nuzul makro adalah sebab umum (asbāb al-nuzūl al-'ammah) yang menjadi konteks sosial-politik, sosial-budaya, dan sosial-ekonomi dari proses tanzil al-Qur'an dan wurud al-Hadits. 
 
-Nash dimaksud dapat berupa nash juz'i-tafshili, nash kulli-ijmali, dan nash yang berupa kaidah umum. Dalam rangka istinbath hukum dari nash dengan metode bayani, ditempuh langkah-langkah sebagai berikut. 
+2. Mengkaji teks ayat/hadits dari perspektif kaedah bahasa (al-qawa'id al-ushuliyyah al-lughawiyah). Kajian teks dari perspektif kaedah bahasa ini meliputi tiga kajian secara simultan, yaitu analisis kata (al-tahlil al-lafdhi), analisis makna (al-tahlil alma'na), dan analisis dalalah (al-tahlil al-dalali), yang secara rinci akan dijelaskan pada beberapa paragraf berikutnya. 
 
-Pertama, mengkaji sabab al-nuzul/wurud, baik yang makro atau 
+3. Mengaitkan nash yang sedang dikaji dengan nash lain yang berkaitan (rabth al-nushush ba'dlu'ha bi ba'dlin). Nash yang sedang dikaji harus dihubungkan dengan nash yang lain, karena nushush al-Syari'ah (Al-Qur'an dan Hadis) merupakan satu kesatuan yang tidak bisa dipisahkan satu dengan yang lain, ayat yang satu terkait dengan ayat yang lain, hadis yang satu terkait dengan hadis yang lain, ayat terkait dengan hadis dan hadis terkait dengan ayat. Suatu nash terhadap nash yang lain dapat berfungsi sebagai taukīd (penguat), bayān al-mujmal (menjelaskan nash yang bersifat garis besar), taqyid al-muthlaq (membatasi lafal muthlaq), takhshish al-'amm(membatasi keumuman lafal 'āmm), atau taudlīhal-musykil(menjelaskan lafal musykil/ambigu). 
 
-y(aasnbga bmailk-nr uo z. uYl aanl-gk hd oi smhshak ohs)udyaansgb āmmb eealllaanttuaazrrūbbleellmaakkikaarnnogg iia ttduuarrluuahnnnnsyyeaab assbuuaakttuuh uaasyyuaastt atau hadits. Sedangkan yang dimaksud asbab al-nuzulmakro adalah 
+4. Mengaitkan nash yang sedang dikaji dengan maqashid al- Syari'ah (rabth al-nushush bi al-maqaashid). Maqāshid al-syarī'ah (tujuan umum syariat) yang sekaligus merupakan kulliyah al-syarī'ah (totalitas syarī'ah) memiliki hubungan saling terkait dengan nushūsh al-syarī'ah. Maqāshid al-syarī'ah lahir dan mengacu pada nushūsh al-syarī'ah, sementara nushūsh al-syarī'ah dalam menafsirinya harus mempertimbangkan maqāshid al-syarī'ah. Ini masuk dalam kategori mengaitkan yang juz'ī (partikular) dengan yang kullī (universal)(Al-Jizani, Manhaj al-Salaf fi al-Jam’i bbaayynn aal-Nushush wa al-Maqashid wa Tathbiqatuha al-Mua’ashirah, Riyadl: al-Mamlakah al-‘Arabiyyah al-Sa’udiyyah Wizarah alTa’lim al-‘Ali, 2010, h. 42-43.). Konkretnya, syariat Islam dimaksudkan untuk mewujudkan kemaslahatan manusia zhāhir-bāthin dan dunia-akhirat. Maka, perumusan hukum dari nash hendaknya sejalan dengan kemaslahatan manusia yang menjadi tujuan syariat itu, dengan syarat apa yangdiasumsikan sebagai maslahat tidak bertentangan dengan nash itu sendiri. 
 
-sebab umum (asbāb al-nuzūl al-`ammah) yang mmeennjjaaddii kkoonntteekkss ssoossiiaall-- politik, sosialbudaya, dan sosial-ekonomi dari proses tanzil al-Qur'an dan wurud al-hadits. 
+Dengan mengaitkan nushūsh dengan maqāshid, maka rumusan-rumusan hukum yang ditarik dari nushūsh tidak sepenuhnya tekstual, tapi juga kontekstual. Maka kita menjadi maklum, mengapa fuqahā' membolehkan mengeluarkan qīmah (harga) pada zakat biji- bijian, kambing dan unta (Abdul Wahhab Khallaf, Ilmu Ushul al-Fiqh, h. 165), padahal instruksi Nabi pada sahabat Mu'adż bin Jabal menjelang keberangkatannya ke daerah Yaman jelas mengatakan:
 
-Kedua, mengkaji teks ayat/hadits dari perspektif kaedah bahasa (al-qawa'id al-ushuliyyah al-lughawiyah). Kajian teks dari perspektif 
+>"Diriwayatkan dari Mu'adz bin Jabal bahwa Rasulullah mengutusnya ke Yaman lalu beliau bersabda, Ambillah (zakat) berupa biji-bijian dan dari biji-bijian, seekor kambing dari kambing, sekor unta ba'īr dari unta, dan seekor sapi dari sapi." (Al-Baihaqi, Sunan al-Baihaqi, Beirut: Dar al-Kutub al-‘Ilmiyyah, 2003, Juz IV, h. 189.) 
 
-kaedah bahasa ini meliputi tiga kajian secara simultan, yaitu analisis kata (al-tahlil al-lafdhi), aannaalliissiiss mmaakknnaa (al-tahlil alma'na), ddaann aannaalliissiiss ![ref3]
+Ini karena mereka (fuqahā') paham bahwa tujuan dari sabda Nabi tersebut adalah memberikan kemudahan kepada muzakkī (orang yang mengeluarkan zakat) dan mustahiq (yang berhak menerima zakat). 
 
-1111 ‘Atha’ al-Rahman al-Nadawiy, "al-Ijtihad wa Dauruhu fi Tajdid al-Fiqh al-Islami", dalam Dirasat al-Jami’ah al-Islamiyyah al-‘Alamiyyah, Desember 2006, Jilid III, h. 82. 
-
-1122 ‘Atha’ al-Rahman aall--NNaaddaawwii,, "al-Ijtihad wa Dauruhu fi Tajdid al-Fiqh al-Islami", Jilid III, h. 82. 
-
-dalalah (al-tahlil al-dalali), yang sseeccaarraa rriinnccii aakkaann dijelaskan ppaaddaa ![ref1]![ref2]beberapa paragraf berikutnya. 
-
-Ketiga, mengaitkan nashyang sedang dikaji dengannashlain yang berkaitan (rabth al-nushush ba'dlu'ha bi ba'dlin). NNaasshh yang sseeddaanngg dikaji harus dihubungkan dengan nash yang lain, karena nushush al-Syari'ah (Al-Qur'an dan Hadis) merupakan satu kesatuan yang tidak bisa dipisahkan satu dengan yang lain, ayat yang satu terkait dengan ayat yang lain, hadis yang satu terkait dengan hadis yang lain, ayat terkait dengan hadis dan hadis terkait dengan ayat. Suatu nash terhadap nash yang lain dapat berfungsi sebagai taukīd (penguat), bayān al-mujmal (menjelaskan nash yang bersifat garis besar), taqyid al-muthlaq (membatasi lafal muthlaq), takhshish al-`amm(membatasi keumuman lafal 
-
-`āmm), atau taudlīhal-musykil(menjelaskan lafalmusykil/ambigu). 
-
-Keempat, mengaitkan nashyang sedang dikaji denganmaqashid al- Syari'ah(rabth al-nushush bi al-maqaashid). Maqāshid aallssyyaarrī`ī`aahh (tujuan umum syariat) yang sekaligus merupakan kulliyah al-syarī`ah(totalitas syarī`ah) memiliki hubungan saling terkaitdengan nushūshal-syarī`ah. Maqāshid aall--syarī`ah lahir dan mengacu pada nushūsh al-syarī`ah, sementara nushūsh al-syarī`ah dalam menafsirinya harus mempertimbangkan maqāshid al-syarī`ah. Ini masuk dalam kategori mengaitkan yang juz'ī (partikular) dengan yang kullī (universal).1133 Konkretnya, syariat Islam dimaksudkan untuk mewujudkan kemaslahatan manusia zhāhir--bāthin dan dunia-akhirat. Maka, perumusan hukum dari nash hendaknya sejalan dengan kemaslahatan manusia yang menjadi tujuan syariat itu, dengan syarat apa yang ![ref3]
-
-1133 Al-Jizani, Manhaj al-Salaf fi al-Jam’i bbaayynn aal-Nushush wa al-Maqashid wa Tathbiqatuha al-Mua’ashirah, Riyadl: al-Mamlakah al-‘Arabiyyah al-Sa’udiyyah Wizarah alTa’lim al-‘Ali, 2010, h. 42-43. 
-
-diasumsikan sebagai maslahat tidak bertentangan dengan nash itu ![ref1]![ref2]sendiri. 
-
-Dengan mengaitkan nushūsh dengan maqāshid, maka rumusanrumusan hukum yang ditarik dari nushūshtidak sepenuhnya tekstual, tapi juga kontekstual. Maka kita menjadi maklum, mengapa fuqahā` membolehkan mengeluarkan qīmah (harga) pada zakat biji- bijian, kambing dan unta,1144 padahal instruksi Nabi pada sahabat ![ref6]![ref6]![ref6]Mu`adż bin Jabal menjelang keberangkatannya ke daerah Yaman jelas meةngataزkخزaخn: ىػسررؼ ![ref6]
-
-«« :: شجشؼىججة ![ref6]![ref6]![ref6]![ref6]15 
-
-. .»» 
-
-"Diriwayatkan dari Mu`adz bin Jabal bahwa Rasulullah mengutusnya ke Yaman lalu beliau bersabda, AA mm bb ii ll ll aa hh (( zz aa kk aa tt bb ee rr uu pp aa )) b bi ij ji i- -b bi ij ji ia an n d da ar ri i b bi ij ji i- -b bi ij ji ia ann ,, 
-
-seekor kambing dari kambing, seeokor unta ba`īr dari unta, dan seekor sapi dari sapi." 
-
-Ini karena mereka (fuqahā`) paham bbaahhwwaa ttuujjuuaann dari ssaabbddaa Nabi tersebut adalah memberikan kemudahan kepada muzakkī (orang yang mengeluarkan zakat) dan mustahiq (yang berhak menerima zakat). 
-
-Olebleihh mseubdaabh,i ttuid, abk ilaadas uaalatsuank eutniktau kztaikdaatk dmeenmgabno lmeheknagnenluyaa.rkan qīmah 
+Oleh sebab itu, bila suatu ketika zakat dengan mengeluarkan qimah lebih mudah, tidak ada alasan untuk tidak membolehkannya.
 
 Dan tanpa memperhatikan maqāshid di dalam menafsirkan nushūsh, kita tidak akan dapat memahami adanya larangan buang air besar di atas air yang tidak mengalir, dari sabda Nabi: 
 
-1144 Abdul Wahhab Khallaf, Ilmu Ushul al-Fiqh, h. 165 ![ref6]
+>"Janganlah salah satu dari kalian kencing di air yang diam." 
 
-1155 
+Bahwa maksud dari hadits di atas tidak hanya melarang seseorang buang air kencing di air yang menggenang sebagaimana pendapat Ahlu al-Zhahir, tapi juga melarang orang itu mengotori (menajisi) air dengan cara apapun (Al-Jizani, Manhaj al-Salaf fi al-Jam’i, h. 41.). 
 
-Al-Baihaqi, Sunan al-Baihaqi, Beirut: Dar al-Kutub al-‘Ilmiyyah, 2003, Juz IV, h. 189. 
+5. Mentakwil nash (ta'wilal-nushush) bila diperlukan. Pada prinsipnya, setiap lafal/nash yang multi makna atau interpretable harus dibawa pada makna dasarnya, yaitu makna yang jelas, hakiki, dan rājih. Akan tetapi, kajian yang komprehensif terhadap nash bisa menggiring kita untuk melakukan ta'wīl, yakni memalingkan lafal/nash dari makna dari makna dasarnya yang jelas, hakiki, dan rājih kepada makna lain yang tersembunyi, majazi atau marjuh (Al-Suyūthī, al-Kaukab al-Sāthi' Nazhm Jam’i al-Jawami’, Maktabah Ibn Taymiyyah, 1998, h. 212.). Ta'wil tidak boleh dipahami sebagai upaya menundukkan nash kepada kemauan hawa nafsu atau menyesuaikan syariat dengan situasi, karena ta'wīl hanya bisa dilakukan ketika ada dalil yang memicunya.
+ 
+???
 
-ذذىىءءنىىذذ ![ref1]![ref2]![ref7]![ref7]![ref7]![ref7]
+   1. Analisis Kata 
+   2. Analisis Makna
+   3. Analisis Dalālah 
 
-"Janganlah salah satu dari kalian kencing di air yang diam" 
+???
 
-Bahwa maksud dari hadits di atas tidak hanya melarang seseorang buang air kencing di air yang menggenang sebagaimana pendapat Ahlu 
+### B. Metode Qiyasi 
 
-al-Zhahir, tapi juga melarang orang itu mengotori (menajisi) air dengan cara apapun.1166 
+Yang dimaksud dengan metode qiyasi adalah ijtihad melalui pendekatan qiyas (Al-Baihaqi, Sunan al-Baihaqi, Juz IV, h. 189.). Dalam konteks ini, ada baiknya saya kemukakan pernyataan Imam Syafi'i yaitu: 
 
-Kelima, mentakwil nash (ta'wilal-nushush) bila ddiippeerrlluukkaann.. PPaaddaa prinsipnya, setiap lafal/nashyang multi makna atau interpretable harus dibawa pada makna dasarnya, yaitu makna yang jelas, hakiki dan rājih. Akan tetapi, kajian yang kkoommpprreehheennssiipp tteerrhhaaddaapp nashbisa menggiring kita untuk melakukan ta`wīl, yakni memalingkan lafal/nashdari makna 
+>"Hukum (Islam) itu hanya bisa diambil dari nash atau dari penggabungan pada nash." 
 
-dtearssaermnybau nyyai,nmg ajājezlīasa,t auhamkaikrjiū h.d1177 anTa`rwājīlihtidkaekp abdoalehmdaikpnaah amlaii ns ebyaagnagi upaya menundukkan nash kepada kemauan hawa nafsu atau 
+Salah satu isi surat Umar ibn al-Khatthab kepada Abu Musa al-Asy'ari adalah:
 
-menyesuaikan syariat dengan situasi, karenata`wīlhanya bisa dilakukan ![ref7]ketika ada dalil yang memicunya. ![ref7]
+>"Hendaklah kamu tahu tentang persoalan-persoalan yang serupa dan persoalan-persoalan yang sama, dan ketika itu lakukan qiyas menyangkut berbagai persoalan." 
 
-1188 ![ref7]
+Terkait pernyataan tersebut, ada dua hal yang perlu dikemukakan. *Pertama*, dua pernyataan tersebut bukanlah dalil yang berposisi sebagai hujjah atas keabsahan qiyas, karena dalil yang sesungguhnya adalah nash kulli. *Kedua*, bahwa dua pernyataan tersebut mengandung m akna bahwa hukum-hukum yang diambil secara langsung dari nash bisa diperluas jangkauannya pada kasuskasus lain yang tidak manshush, salah satunya dengan cara qiyas.
 
-UPelartmama ua,shtūal`mwīle mqabraībgi(tdae`wkaīlt/kedpaandgak adlu),a sbeapgeiratni :men-ta`wīl ش ![ref7]![ref7]
+Namun, perlu digarisbawahi bahwa hukum-hukum yang bisa diperluas jangkauannya melalui qiyas hanyalah hukum-hukum yang ma'qul al-ma'na yang ditandai dengan adanya 'illat sebagai landasan perluasan tersebut.  
 
-mىeىnghaىdiىrkػan semacam kata merupa..kan tuntutana y( aءtء ini) dkeanrgeanna 
+#### 1. Pengertian Qiyās
 
-dengan ىىىىوشوػMen-ta`wīl ![ref7]
+Qiyās bisa dijelaskan dengan definisi sebagai berikut: menyamakan kasus yang tidak memiliki acuan nash dengan kasus lain yang memiliki acuan nash dalam hal ketentuan hukumnya, ketika keduanya memiliki 'illat yang sama. Sebagai contoh, minum khamr adalah kasus yang memiliki acuan nash tentang hukumnya yaitu haram. Sedangkan minum bir adalah kasus lain yang tidak memiliki acuan nash tentang hukumnya. Berhubung khamr dan bir memiliki 'illat yang sama yaitu memabukkan, maka minum bir disamakan dengan minum khamr dalam hukumnya, yaitu haram. 
 
-status hukum seharusnya disandangkan kepada perbuatan mukallaf 
+1. Rukun Qiyās 
 
-1166 Al-Jizani, Manhaj al-Salaf fi al-Jam’i, h. 41. ![ref7]
+PertamQaiy, āasdatlearhdirail -adsahrlui , eymaiptua t kuasnussu ry a(nrugk umne)m sielibkai gka ei tebnetruikanu t,h uykauitmu: berdasar nash. Al-Ashludisebut al-maqīs 'alaih(yang di-qiyās-i) atau al- 
 
-1177 Al-Suyūthī, al-Kaukab al-Sāthi` Nazhm Jam’i al-Jawami’, Maktabah Ibn Taymiyyah, 1998, h. 212. 
+musyabbah bih(yang diserupai) seperti khamr dalam contoh di atas. Kedua, adalah al-far'u, yaitu kasus yang tidak memiliki ketentuan hukum berdasar nash. Al-Far'u disebut dengan al-maqīs(yang di-qiyās-kan) atau al-musyabbah(yang diserupakan), semisal masalah minuman keras (bir dalam contoh di atas). Ketiga, adalah hukm al-ashli, yaitu hukum yang 
 
-1188 
+terdapat pada ashlyang ditetapkan berdasarkan nash, misalnya hukum haramnya khamr dalam contoh di atas. Keempat, adalah Illat (al-'illah), 
 
-Zakariya al-Anshāri, Ghāyah al-Wushūl, h. 83. 
+yaitu sifat yang menjadi titik persamaan (al-jāmi') antara al-ashludan alfar'u, seperti sifat memabukkan (al-iskār) dalam ccoonnttoohh ddii atas. Rukun ini merupakan unsur paling mendasar dalam qiyās. Sebab, ![ref3]
 
-sebagai mahkūm fīh (obyek hukum), sedangkan ayat tersebut ![ref1]![ref2]![ref8]![ref8]menyandarkan hukum haram pada żat, yaitu ibu. Maka, tanpa ta`wīl, ![ref8]![ref8]ayat tersebut tidak bisa dipahami dengan benar. Termasuk bagian ![ref8]
-
-speemrnbyKaaidnrteaaeidnanaungdgaaaIo,nlbaranahmdnuatagalAkakdnhbsaahbpīsaahst ىmهؼهelakuk(jaanunhyش/ad.ء aءIlanmؼila)h. شTyؼ,aa`ndىwganīld(mmiamdeaaanckgabsmaaurgdtiii kandnaienttnaildgfaasafainkrl ![ref8]ta`wīl al-`āmm, taqyīdal-muthlaq 
-
-zhāhir marjūh-nya. ![ref8]
-
-ta`wīl ba'īd 
-
-yang hanya diketahui oleh para ulama yang dalam ilmunya). Ta`wīl ![ref8]tidak bisa dipisahkan dari tafsir, karena ta`wīl terhadap suatu nash harus dilakukan setelah mengetahui tafsiran nash itu. Jadi,, ttaa``wwīlīl ![ref8]
-
-setelah tafsir (ششؼذذ). 
-
-Selanjutnya, sebagaimana dikemukakan sebelumnya bahwa kajian ![ref8]
-
-teks ayat/hadits dari perspektif kaedah bahasa ( al-qawa'idal-ushuliyyah al-lughawiyyah) harus bbeerrttuummppuu ppaaddaa kajian llaaffaazzhh,, mmaakknnaa,, dan ddaallaallaahh,, ![ref8]maka demikian penjelasannya. 
-
-\11) Analisis Kata () 
-
-dan kKhāasjhiasnh. l(abf)a.l abnetrakrias amr uptahdlaa qhadla-hna ml sueqbaaygyaaidb, e(rci)k.u atn: t(aar)a. ahnatqaīqraah`ādmamn ![ref8]majāz, (d). antara muhkam, mujmaldan mutasyābih, (e). antara zhāhir dan 
-
-nash, (f). antara musytarakdan mutarādif, dan (g). antara amrdan nahy. 
-
-Setiap lafal dapat memiliki lebih dari satu kategori, misalnya lafal ذذ.. Lafal ini dari satu sisi masuk katagori khāshsh karena tidak 
-
-memiliki cakupan makna yang luas, sementara dari sisi yang lain masuk 
-
-kategori nash sebab tidak ada kemungkinan untuk diartikan dengan 
-
-makna yang lain. Contoh lain yaitu lafal ذذث. Lafal ini dari satu sisi ![ref1]![ref2]![ref9]![ref9]masuk katagori muqayyad karena lafal ذذber-qayyid (dibatasi) dengan lafal , sedangkan dari sisi yang lain masukkategori zhāhir 
-
-karena lafal ذذtampak dalam makna singa dan ada kemungkinan 
-
-untuk bermakna seorang pemberani, dan lafal ini ketika dimaknai singa, masuk kategori haqīqah, dan bila dimaknai pemberani masuk kategori majāz. ![ref9]
-
-pada Cwoankttuo hmkaolanmkr)i.t Ldaafl aa lm ىalى-dQaurir 'saant ua dsaisliahte frimrmasaunk A klalatehgo(briaknhgāusnhlashh kseabreanba bcearkisui ptaunn tumtaank nuanntyuak tmerbelaatkaus,k adna ns esduaarti us a(btua nsgiusin)d. isSeebmuet natamrar 
-
-dari sisi yang lain, disebut zhāhir karena Shīghatul-amritampak dalam makna wujūb(kewajiban) dan mungkin untuk ditarik pada seellaaiinn mmaakknnaa wujūb. Yang pasti, lafal `āmm bukankhāshsh, muthlaq bukan muqayyad, ![ref9]muhkambukan mutasyābih, haqīqahbukan majāz, zhāhir bukan nash,amr ![ref9]bukan nahy, dan musytarakbukan mutarādif. 
-
-2) Analisis Makna () 
-
-Kajian makna dimaksudkan untuk bisa memastikan, apakah: (a). 
-
-lafal dimaksud dimaknai secarahaqīqīataukah dipalingkan pada makna majaznya? (b). Lafal zhāhir dimaksud tetap pada makna rājih-nya ataukah dipalingkan kepada makna marjūh-nya (c). Makna dimaksud adalah makna lughāwī, syar`ī ataukah `urfī(d). Yang manakah diantara makna-makna lafalmusytarakyang diambil, atau semuuaannyyaa ddiiaammbbiill?? ((ee)).. 
-
-Lafal dimaksud, disamping memiliki makna lughāwī, apakah memiliki 
-
-makna syar`ī atau `urfī, dan makna yang manakah yang dipakai? (f). ![ref1]![ref2]Shīghatul-amridimaksud tetap pada makna primernya (ب) ataukah ![ref10]![ref10]
-
-dipalingkan pada makna sekundernya (selain ب)? ((gg)).. Shīghatun-- nahyidimaksud tetap pada makna primernya (ب) atau dipalingkan ![ref10]![ref10]
-
-pada makna sekundernya (selainيي) 
-
-3) Analisis Dalālah ( ) 
-
-Kajian ini menyangkut ketentuan hukum yang dapat ditarik dari nash. Dalam hal ini ada dua metode: Pertama, metode jumhūr al- ushuliyyun. Menurut jumhūr uusshh ūūll iyiyyyīnīn, makna (hukum) suatu nash, 
-
-disamping bisa diambil dari manthūq-nya, kadang bisa diambil dari mafhūm-nya. Manthūq sendiri ada dua: (1) sharīh, dan (2) ghairu sshh aarrīhīh. 
-
-Sedangkan Manthūq gghhaairiruu ss hh aa rr īhīh itu sendiri ada tiga: (1) isyārah; (2) iqtidlā`, dan (3) īmā`. Sementara mafhūm itu ada dua: (1) mafhūm muwāfaqah, dan (2) mafhūm mukhālafah. Kedua, metode Hanafiyah. Menurut Hanafiyah, makna (hukum) nash dapat diambil dari empat pendekatan: (1) `ibārah al-nash; (2)isyārahal-nash; (3)iqtidlā`al-nash; dan 
-
-1199 
-
-(4) dalālahal-nash(mafhūm muwāfaqahdalam istilahJumhūr). Sesungguhnya tidak ada perbedaan substansial antara pendekatan 
-
-Jumhūr dan pendekatan Hanafiyyah, kecuali dalam soal mafhūm mukhālafah. Menurut Jumhūr, mafhūm mukhālafahmenjadi salah satu jalan untuk mengambil makna dari nash, sedangkan menurut Hanafiyyah tidak. 
-
-2. Metode Qiyasi 
-
-1199 Abdul Wahhab Khallaf, Ilmu Ushul al-Fiqh, h. 143-152. ![ref10]
-
-Yang dimaksud dengan mmeettooddee qiyasi adalah ijtihad melalui ![ref1]![ref2]![ref11]pendekatan qiyas.2200 Dalam konteks ini, ada baiknya saya kemukakan ![ref11]![ref11]![ref11]![ref11]pernyataan Imam Syafi'i yaitu: 
-
-21 ػززؤؤخخوو ![ref11]![ref11]
-
-"Hukum (Islam) itu hanya bisa diambil dari nash atau dari penggabungan pada nash." 
-
-Salah satu isi surat Umar ibn al-Khatthab kepada Abu Musa al- ![ref11]![ref11]![ref11]Asy'ari adalah: ركػذذسشف 22 ![ref11]![ref11]![ref11]
-
-"Hendaklah kamu tahu tentang persoalan-persoalan yang serupa dan persoalan-persoalan yang sama, dan ketika itu lakukan qiyas 
-
-menyangkut berbagai persoalan." 
-
-Terkait pernyataan tersebut, ada dua hal yang perlu dikemukakan. 
-
-Pertama, dua pernyataan tersebut bukanlah dalil yang berposisi sebagai hujjah atas keabsahan qiyas, karena dalil yang sesungguhnya adalah nash kulli. Kedua, bahwa dua pernyataan tersebut mengandung m akna bahwa hukum-hukum yang diambil secara langsung dari nash bisa diperluas jangkauannya pada kasuskasus lain yang tidak manshush, salah 
-
-satunNyaa dmeunng,a np cearrlua qdiyigaasr.isbawahi bahwa hukum-hukum yang bisa diperluas jangkauannya melalui qiyas hanyalah hukum-hukum yang 
-
-ma'qulal-ma'na yang ditandai dengan adanya „illat sebagai landasan perluasan tersebut. 
-
-2200 Al-Baihaqi, Sunan al-Baihaqi, Juz IV, h. 189. ![ref11]
-
-2211 
-
-2222 SKahyuydidla MriyuBbiakr,a Tkh,aMaraiskhhaadli-r T a al s- yF riqi’ h a la -l I- sI ls al aa mm ii y, ,( 1h6. 1M1a6r.et 2012). 
-
-1. Pengertian Qiyās ![ref1]![ref2]
-
-Qiyās bisa dijelaskan dengan definisi sebagai berikut: menyamakan kasus yang tidak memiliki acuannashdengan kasus lain yang memiliki acuan nash dalam hal ketentuan hukumnya, ketika 
-
-2233 
-
-kadedaluaahnykaasmuse myialinkgi „ilmlaetmyialinkgi ascaumaan. nSaesbha gatei nctoanngtohh,u mkuimnunmya kyhaaimtur 
-
-haram. Sedangkan minum bir adalah kasus lain yang tidak memiliki acuan nashtentang hukumnya. Berhubung khamr dan bir memiliki illat yang sama yaitu memabukkan, maka minum bir disamakan dengan minum khamrdalam hukumnya, yaitu haram. 
-
-2. Rukun Qiyās 
-
-PertamQaiy, āasdatlearhdirail -adsahrlui , eymaiptua t kuasnussu ry a(nrugk umne)m sielibkai gka ei tebnetruikanu t,h uykauitmu: berdasar nash. Al-Ashludisebut al-maqīs `alaih(yang di-qiyās-i) atau al- 
-
-musyabbah bih(yang diserupai) seperti khamr dalam contoh di atas. Kedua, adalah al-far`u, yaitu kasus yang tidak memiliki ketentuan hukum berdasar nash. Al-Far`u disebut dengan al-maqīs(yang di-qiyās-kan) atau al-musyabbah(yang diserupakan), semisal masalah minuman keras (bir dalam contoh di atas). Ketiga, adalah hukm al-ashli, yaitu hukum yang 
-
-terdapat pada ashlyang ditetapkan berdasarkan nash, misalnya hukum haramnya khamr dalam contoh di atas. Keempat, adalah Illat (al-`illah), 
-
-yaitu sifat yang menjadi titik persamaan (al-jāmi`) antara al-ashludan alfar`u, seperti sifat memabukkan (al-iskār) dalam ccoonnttoohh ddii atas. Rukun ini merupakan unsur paling mendasar dalam qiyās. Sebab, ![ref3]
-
-2233 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 52. 
+2233 Abdul Wahhāb Khallāf, 'Ilmu Ushūl al-Fiqh, h. 52. 
 
 dengan illat inilah hukum-hukum yang terdapat dalam nash dapat ![ref1]![ref2]ditularkan pada kasus baru yang muncul kemudian.2244 
 
@@ -946,13 +778,13 @@ dengan illat inilah hukum-hukum yang terdapat dalam nash dapat ![ref1]![ref2]dit
 
 Tiap-tiap rukun qiyās memiliki syarat. Syarat-syarat tersebut adalah sebagai berikut: Pertama, adalah al-ashlu harus memiliki 
 
-ketentuan hukum berdasarkan nash. Kedua, al-far`u harus tidak memiliki ketentuan hukum berdasarkan nash. Ketiga, hukm al-ashlharus memenuhi syarat: (a). berupa hukum syar'ī `amalīyang ditetapkan berdasar nash. (b). Berupa hukum yang ma`qūl al-ma`nā atau ta`aqqulī. (c). Berupa hukum yang tidak hanya berlaku pada ashl. Sebab itulah, tidak boleh meng-qiyās-kan umat Muhammad dengan kanjeng Nabi 
+ketentuan hukum berdasarkan nash. Kedua, al-far'u harus tidak memiliki ketentuan hukum berdasarkan nash. Ketiga, hukm al-ashlharus memenuhi syarat: (a). berupa hukum syar'ī 'amalīyang ditetapkan berdasar nash. (b). Berupa hukum yang ma'qūl al-ma'nā atau ta'aqqulī. (c). Berupa hukum yang tidak hanya berlaku pada ashl. Sebab itulah, tidak boleh meng-qiyās-kan umat Muhammad dengan kanjeng Nabi 
 
 Muhammad dalam soal bolehnya mengawini perempuan lebih dari empat.2255 
 
 4. Illat 
 
-Illat adalah sifat yang menjadi titik persamaan (al-jāmi`) antara al- ashl dan al-far`u. Tidak semua sifat yang melekat pada al-ashl dapat dijadikan illat hukum, melainkan harus memenuhi syarat-syarat tertentu. Pertama, harus berupa sifat yang zhāhir seperti ījāb dan qabūl 
+Illat adalah sifat yang menjadi titik persamaan (al-jāmi') antara al- ashl dan al-far'u. Tidak semua sifat yang melekat pada al-ashl dapat dijadikan illat hukum, melainkan harus memenuhi syarat-syarat tertentu. Pertama, harus berupa sifat yang zhāhir seperti ījāb dan qabūl 
 
 yang menjadi indikasi adanya kerelaan kedua belah pihak (mazhinnah al- tarādlī) merupakan illat bagi keabsahan transaksi. Sedangkan al-tarādlī 
 
@@ -966,7 +798,7 @@ Kedua, harus berupa sifat yang mundlabith(terukur), seperti al-safar yang menjad
 
 meng-qashar salat. Sedangkan masyaqqahsendiri tidak dapat dijadikan ![ref1]![ref2]illat karena tidak mundlabith. Masyaqqahdisini tidak mundlabithkarena dapat berbeda-beda intensitasnya dan berat-ringannya tergantung pada kondisi alam dan setiap individu yang menjalaninya. 
 
-Ketiga, harus berupa sifat munāsib (memiliki relevansi dengan hukum). Artinya menyandarkan hukum terhadap illat itu pada umumnya dapat mewujudkan maslahat. Misalnya, diharamkannya khamr, karena illat memabukkan dapat melahirkan kemaslahatan, yaitu hifzh al-`aql. Dengan demikian, al-iskār adalah sifat munāsib.2266 
+Ketiga, harus berupa sifat munāsib (memiliki relevansi dengan hukum). Artinya menyandarkan hukum terhadap illat itu pada umumnya dapat mewujudkan maslahat. Misalnya, diharamkannya khamr, karena illat memabukkan dapat melahirkan kemaslahatan, yaitu hifzh al-'aql. Dengan demikian, al-iskār adalah sifat munāsib.2266 
 
 5. Macam-macam Qiyās 
 
@@ -974,9 +806,9 @@ Illat sebagai unsur terpenting dalam mekanisme qiyās ada dua,
 
 ymaeitlualumi aunsphaūysah aphe(ndgikgaeltiaahnu).i mIllealtalmuiannsahsūhs)h adhanlebmiuhs tajenlbaas t hdaahri(pdaikdeat aihllauti 
 
-yang mustanbathah. Qiyās dilihat dari segi illat ini dibagai kepadajalī dan khafī. Qiyās jalī adalah qiyās yang didasarkan atas illat yang manshūshah(jelas karena ada nash-nya) seperti meng-qiyās-kan nifās kepada haid dalam hal tidak bolehnya seorang wanita digauli oleh suaminya, dengan illatażā; atau didasarkan atas illatmustanbathah, tetapi antara al-ashl dan alfar`u dipastikan tidak adanya fāriq (hal yang membedakan), atau ada fāriqtapi tidak signifikan.2277 
+yang mustanbathah. Qiyās dilihat dari segi illat ini dibagai kepadajalī dan khafī. Qiyās jalī adalah qiyās yang didasarkan atas illat yang manshūshah(jelas karena ada nash-nya) seperti meng-qiyās-kan nifās kepada haid dalam hal tidak bolehnya seorang wanita digauli oleh suaminya, dengan illatażā; atau didasarkan atas illatmustanbathah, tetapi antara al-ashl dan alfar'u dipastikan tidak adanya fāriq (hal yang membedakan), atau ada fāriqtapi tidak signifikan.2277 
 
-Contoh qiyās jalīpertama yaitu meng-qiyās-kan memukul orang tua kepada berkata "uff" dengan illat al-īżā` (meyakiti). Dengan illat ini diyakini tidak ada perbedaan antara perkataan "uff" dan memukul karena keduanya sama-sama menyakitkan orang tua. Contoh qiyās jalī ![ref3]
+Contoh qiyās jalīpertama yaitu meng-qiyās-kan memukul orang tua kepada berkata "uff" dengan illat al-īżā' (meyakiti). Dengan illat ini diyakini tidak ada perbedaan antara perkataan "uff" dan memukul karena keduanya sama-sama menyakitkan orang tua. Contoh qiyās jalī ![ref3]
 
 2266 Abdul Wahhab Khallaf, Ilmu Ushul al-Fiqh, h. 68-70. 
 
@@ -984,11 +816,11 @@ Contoh qiyās jalīpertama yaitu meng-qiyās-kan memukul orang tua kepada berkat
 
 Wahbah al-Zuhaili, Ushūl al-Fiqh al-Islamiy, Dimisyqa: Dar al-Fikr, 1986, Juz I, h. 703. 
 
-yang kedua ialah meng-qiyās-kan budak perempuan kepada budak laki- ![ref1]![ref2]laki dalam hal al-sirāyah (menjalarnya kemerdekaan sebagian kepada seluruhnya). Perbedaan jenis kelamin, secara syar'ī tidak memiliki pengaruh dalam ahkām al-`itqi(pemerdekaan). Qiyās jalīmencakup qiyās awlawīdan qiyās musāwī. 
+yang kedua ialah meng-qiyās-kan budak perempuan kepada budak laki- ![ref1]![ref2]laki dalam hal al-sirāyah (menjalarnya kemerdekaan sebagian kepada seluruhnya). Perbedaan jenis kelamin, secara syar'ī tidak memiliki pengaruh dalam ahkām al-'itqi(pemerdekaan). Qiyās jalīmencakup qiyās awlawīdan qiyās musāwī. 
 
 Sedangkan qiyās khafīadalah qiyāsyang didasarkan pada illat yang mustanbathah(illat yang digali darial-ashl) ketika aannttaarraa al-ashldan al- 
 
-far`u terdapat fāriq yang signifikan.2288 Seperti men-qiyās-kan pembunuhan dengan menggunakan benda tumpul kepada pembunuhan yang menggunakan benda tajam dalam kewajiban adanya qishāsh dengan illatal-qatl al-`amdu al-`udwān(pembunuhan sengaja dan melanggar hukum). Dan sangat mungkin perbedaan antara al-ashldan 
+far'u terdapat fāriq yang signifikan.2288 Seperti men-qiyās-kan pembunuhan dengan menggunakan benda tumpul kepada pembunuhan yang menggunakan benda tajam dalam kewajiban adanya qishāsh dengan illatal-qatl al-'amdu al-'udwān(pembunuhan sengaja dan melanggar hukum). Dan sangat mungkin perbedaan antara al-ashldan 
 
 al-far'u memiliki pengaruh. Sebab itu, menurut Abu Hanifah, pembunuhan dengan benda tumpul tidak dikenakan qishāsh. Qiyās khafī 
 
@@ -998,7 +830,7 @@ semakna dengan al-qiyāsal-adnā.
 
 Qiyās merupakan salah satu sumber hukum yang paling subur untuk menyelesaikan persoalan-persoalan yang ketentuan hukumnya tidak termaktub secara eksplisit dalam al-Qur'an dan al-Sunnah, tetapi 
 
-memilikial-ashl(induk) di dalam nashdan atau ijmā`ulama. Contohnya yaitu pemberian kepada pejabat adalah kasus yang sudah ada ketentuan hukumnya yaitu haram berdasarkan nnaasshh hhaaddiiss,, 
+memilikial-ashl(induk) di dalam nashdan atau ijmā'ulama. Contohnya yaitu pemberian kepada pejabat adalah kasus yang sudah ada ketentuan hukumnya yaitu haram berdasarkan nnaasshh hhaaddiiss,, 
 
 ووشؼذذ 29 ![ref12]![ref12]![ref12]![ref12]
 
@@ -1010,13 +842,13 @@ memilikial-ashl(induk) di dalam nashdan atau ijmā`ulama. Contohnya yaitu pember
 
 Al-Munawi, Faidl al-Qadir, Beirut: Dar al-Ma’rifah, Tanpa Tahun, Juz VI, h. 353. 
 
-Keharaman ini didasarkan pada illat (alasan hukum), yaitu khauf ![ref1]![ref2]al-mail(tidak fair) (pemberian tersebut dapat memengaruhi penerima untuk memberikan perlakuan khusus terhadap pemberi, mengikuti keinginan pemberi, dan memberikan kebijakan yang tidak adil). Illat khauf al-mailitu tentu tak hanya ada pada hadaya al-`ummal melainkan juga pada kasus-kasus lain. Dengan demikian, membawa illat khauf al- mailpada kasus baru, maka banyak hal yang bisa ditangani. 
+Keharaman ini didasarkan pada illat (alasan hukum), yaitu khauf ![ref1]![ref2]al-mail(tidak fair) (pemberian tersebut dapat memengaruhi penerima untuk memberikan perlakuan khusus terhadap pemberi, mengikuti keinginan pemberi, dan memberikan kebijakan yang tidak adil). Illat khauf al-mailitu tentu tak hanya ada pada hadaya al-'ummal melainkan juga pada kasus-kasus lain. Dengan demikian, membawa illat khauf al- mailpada kasus baru, maka banyak hal yang bisa ditangani. 
 
-Money PP oo ll ii tt ii ccadalah kasus baru (al-far`u) yang tidak ditemukan ketentuan hukumnya secara eksplisit dalam nash atau ijmā`. Akan tetapi, kasus ini dapat disamakan dengan hadāyā al-`ummāl karena keduanya memiliki illat yang sama, yaitukhauf al-mail(dikhawatirkan terjadi kecenderungan pada salah satu pihak). Dengan demikian, 
+Money PP oo ll ii tt ii ccadalah kasus baru (al-far'u) yang tidak ditemukan ketentuan hukumnya secara eksplisit dalam nash atau ijmā'. Akan tetapi, kasus ini dapat disamakan dengan hadāyā al-'ummāl karena keduanya memiliki illat yang sama, yaitukhauf al-mail(dikhawatirkan terjadi kecenderungan pada salah satu pihak). Dengan demikian, 
 
 hukum money politicadalah haram. Terlebih dalam negara demokrasi yang menerapkan sistem pemilihan pemimpin secara langsung, setiap 
 
-warga nneeggaarraa yang ppuunnyyaa hak pilih mmeemmiilliikkii kkeedduudduukkaann yang ssaannggaatt strategis (al-siyādah fī yadial-sya`bi), tidak kkaallaahh ssttrraatteeggiiss dengan ppeejjaabbaatt negara atau hakim dalam menentukan putusan hukum. 
+warga nneeggaarraa yang ppuunnyyaa hak pilih mmeemmiilliikkii kkeedduudduukkaann yang ssaannggaatt strategis (al-siyādah fī yadial-sya'bi), tidak kkaallaahh ssttrraatteeggiiss dengan ppeejjaabbaatt negara atau hakim dalam menentukan putusan hukum. 
 
 Qiyās dinilai benar secara metodologis bila memenuhi rukunrukun dan syarat-syarat sebagaimana tersebut di atas. Qiyāsyang tidak memenuhi rukun-rukun dan syarat-syarat tersebut adalah sebuah kekeliruan. Mekanisme inilah yang membedakan antara qiyāsdengan dalil-dalil sekunder lainnya. 
 
@@ -1050,11 +882,11 @@ meninggalkan hukum kulli dengan berpegang pada hukum juz'ī- istitsnā'ī (hukum
 
 3311 
 
-Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 79-80. 
+Abdul Wahhāb Khallāf, 'Ilmu Ushūl al-Fiqh, h. 79-80. 
 
 Jika sseeoorraanngg mujtahid dihadapkan ppaaddaa dua dalil qiyāsyang satu ![ref1]![ref2]jalī dan yang lain khafī, maka pada dasarnya mujtahid harus berpegang pada dalil yang rājih, yaitu qiyās jalī. Namun, atas pertimbangan- pertimbangan (dalil) tertentu, mujtahid bisa meninggalkan qiyās jalī yang rājih dengan mengambil qiyās khafīyang marjūh. Cara kerja inilah yang dikenal denganistihsān. 
 
-Begitu juga, jika seorang mujtahid dihadapkan pada dua ketentuan hukum, yang satu hukum kullī dan yang lain hukum juz'ī-- istitsnā'ī, kemudian mujtahid mengambil hukum yang juz'ī--istitsnā`īdan meninggalkan hukum kullī atas dasar pertimbangan kebutuhan (dlarūrah atau hājah), iinnii jjuuggaa ddiisseebbuutt istihsān. Contoh, dalam hukum (ketentuan) umum ditetapkan bahwa obyek transaksi (ma`qūd `alaih) 
+Begitu juga, jika seorang mujtahid dihadapkan pada dua ketentuan hukum, yang satu hukum kullī dan yang lain hukum juz'ī-- istitsnā'ī, kemudian mujtahid mengambil hukum yang juz'ī--istitsnā'īdan meninggalkan hukum kullī atas dasar pertimbangan kebutuhan (dlarūrah atau hājah), iinnii jjuuggaa ddiisseebbuutt istihsān. Contoh, dalam hukum (ketentuan) umum ditetapkan bahwa obyek transaksi (ma'qūd 'alaih) 
 
 harus berupa sesuatu yang telah nyata ada. Akan tetapi, dari ketentuan hukum ini ada beberapa transaksi yang dikecualikan atas dasar 
 
@@ -1064,7 +896,7 @@ Kedudukan istihsān sebagai salah satu pertimbangan penetapan hukum adalah masal
 
 yaشng ذmذenolakistih(bsāanr,a ndge nsgiaanp aunmgeknagpgaunnnaykaaynanisgt ishasnāgnats etebrakgeani aldalil, ![ref13]![ref13]![ref13]
 
-berarti ia telah membuat-buat syariat baru). Walau demikian, istihsān dengan pengertian di atas sesungguhnya secara de factodiamalkan oleh hampir semua fuqahā`, termasuk Imam Syafi''iisendiri. Sedangkan istihsānyang ditolak al-Syāfi'ībukan istihsāndengan pengertian di atas melainkan istihsānyang didasarkan atas keinginan subjektif seseorang ![ref1]![ref2]tanpa pijakan dalil yang dapat dipertanggungjawabkan..3322 
+berarti ia telah membuat-buat syariat baru). Walau demikian, istihsān dengan pengertian di atas sesungguhnya secara de factodiamalkan oleh hampir semua fuqahā', termasuk Imam Syafi''iisendiri. Sedangkan istihsānyang ditolak al-Syāfi'ībukan istihsāndengan pengertian di atas melainkan istihsānyang didasarkan atas keinginan subjektif seseorang ![ref1]![ref2]tanpa pijakan dalil yang dapat dipertanggungjawabkan..3322 
 
 Istihsānsesungguhnya bukanlah keinginan nafsu seseorang dalam proses penetapan hukum. Sebaliknya, istihsānmempunyai pijakan dalil 
 
@@ -1076,55 +908,55 @@ Mashlahahberarti setiap hal yang baik dan bermanfaat. Mashlahah dan manfaat adal
 
 mbeernduagnatuntg ialmdaula ahdmalaashhlmahaashhlkaha arehnkaamreenma bdaawpaat mmaennfdaaatta, ndgaknasne tmeraunsfnayaat., 
 
-Sedangkan dalam terminologi ushūl fiqh, mashlahahadalah setiap hal yang menjamin terwujud dan terpeliharanya maksud tujuan syāri` (maqāshid alsyarī`ah), yaitu hifzh al-dīn, hifzh al-nafs, hifzh al-`aql, hifzh al- 
+Sedangkan dalam terminologi ushūl fiqh, mashlahahadalah setiap hal yang menjamin terwujud dan terpeliharanya maksud tujuan syāri' (maqāshid alsyarī'ah), yaitu hifzh al-dīn, hifzh al-nafs, hifzh al-'aql, hifzh al- 
 
-nasl// hifzh al-`irdl, dan hifzh al-māl. 3333 
+nasl// hifzh al-'irdl, dan hifzh al-māl. 3333 
 
-Para ulama membagi mashlahah ke dalam tiga bagian, yaitu 3344 :: Pertama, adalah mashlahah mu`tabarah, yaitu mashlahahyang diapresiasi syāri`melalui nashal-Qur'an atau Sunah, seperti diharamkannya setiap minuman yang memabukkan. Kedua, adalah mashlahah Mulghā, yaitu mashlahahyang dinafikan oleh syāri` melalunash Alqur'an atau SSuunnaahh,, seperti penyamaan pembagian harta waris antara anak laki-laki dan ![ref3]
+Para ulama membagi mashlahah ke dalam tiga bagian, yaitu 3344 :: Pertama, adalah mashlahah mu'tabarah, yaitu mashlahahyang diapresiasi syāri'melalui nashal-Qur'an atau Sunah, seperti diharamkannya setiap minuman yang memabukkan. Kedua, adalah mashlahah Mulghā, yaitu mashlahahyang dinafikan oleh syāri' melalunash Alqur'an atau SSuunnaahh,, seperti penyamaan pembagian harta waris antara anak laki-laki dan ![ref3]
 
-3322 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 83. 
+3322 Abdul Wahhāb Khallāf, 'Ilmu Ushūl al-Fiqh, h. 83. 
 
-3333 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 197-205. 
+3333 Abdul Wahhāb Khallāf, 'Ilmu Ushūl al-Fiqh, h. 197-205. 
 
 3344 Abdul Karīm Zaidan, al-Wajīz fī Ushūl al-Fiqh, Mu’assasah Qurthubiyyah, Tanpa 
 
 Tahun, h. 236-237. 
 
-anak perempuan yang dianggap sebagai mashlahah. Ketiga, adalah ![ref1]![ref2]mashlahah Mursalah, yaitu mashlahahyang tidak memiliki acuan nash, baik nashyang mengakui (i`tibār) ataupun yang mmeennaaffiikkaannnnyyaa (ilghā`), seperti merayakan maulid Nabi Muhammad saw., penulisan dan 
+anak perempuan yang dianggap sebagai mashlahah. Ketiga, adalah ![ref1]![ref2]mashlahah Mursalah, yaitu mashlahahyang tidak memiliki acuan nash, baik nashyang mengakui (i'tibār) ataupun yang mmeennaaffiikkaannnnyyaa (ilghā'), seperti merayakan maulid Nabi Muhammad saw., penulisan dan 
 
 plaeinn-ylaatiuna.n al-Qur'an dalam satu mushhaf, pencatatan pernikahan, dan 
 
 Namun, para ulama berbeda pendapat tentang kebolehan berhujjah dengan mashlahah mursalah. Walau begitu, sebagaimana dikemukakan sebelumnya, syariat Islam terdiri dari dua dimensi, yaitu 
 
-dimensi `ibādah dan dimensi mu`āmalah. Ulama sepakat bahwa mashlahah mursalahtidak dapat dijadikan acuan hukum dalam wilayah `ibādah. Sebab, `ibādah berbasis pada ketundukan dan kepasrahan 
+dimensi 'ibādah dan dimensi mu'āmalah. Ulama sepakat bahwa mashlahah mursalahtidak dapat dijadikan acuan hukum dalam wilayah 'ibādah. Sebab, 'ibādah berbasis pada ketundukan dan kepasrahan 
 
 secara total, karena nilai mashlahah-nya tidak dapat dinalar akal pikiran manusia.3355 
 
-Sedangkan dalam wilayah mu`āmalah, ulama berbeda pendapat tentang kehujjahan mashlahah mursalah. Ulama yang menerima mashlahah mursalahsebagai acuan hukum menetapkan syarat-syarat sebagai berikut: (a). harus berupa mashlahah haqīqiyyah qath`iyyah (faktual), bukan mashlahah wahmiyyah(semu). (b). harus berupa 
+Sedangkan dalam wilayah mu'āmalah, ulama berbeda pendapat tentang kehujjahan mashlahah mursalah. Ulama yang menerima mashlahah mursalahsebagai acuan hukum menetapkan syarat-syarat sebagai berikut: (a). harus berupa mashlahah haqīqiyyah qath'iyyah (faktual), bukan mashlahah wahmiyyah(semu). (b). harus berupa 
 
-mfaradsihyyl aa hh -akhhās`hāsmhmahah-(kpuelrlsiyoanhal-(skuebmjeaksltaifh)a. ta(nc). umhaurmus) , tibduakka nbemrlaaswhlaanhaanh dengan hukum atau prinsip-prinsip yang ditetapkan berdasar nashatau ![ref3]
+mfaradsihyyl aa hh -akhhās'hāsmhmahah-(kpuelrlsiyoanhal-(skuebmjeaksltaifh)a. ta(nc). umhaurmus) , tibduakka nbemrlaaswhlaanhaanh dengan hukum atau prinsip-prinsip yang ditetapkan berdasar nashatau ![ref3]
 
 3355 Abdul Karīm Zaidan, al-Wajīz fī Ushūl al-Fiqh, h. 238. 
 
-ijmā`.3366 (d). Al-Ghazālī menambahkan satu syarat, yaitu: mashlahah ![ref1]![ref2]dimaksud bersifat dlarūriyyah(keharusan).3377 
+ijmā'.3366 (d). Al-Ghazālī menambahkan satu syarat, yaitu: mashlahah ![ref1]![ref2]dimaksud bersifat dlarūriyyah(keharusan).3377 
 
-3) `Urf 
+3) 'Urf 
 
-`Urf adalah sesuatu yang sudah dikenal bersama dan dijalani oleh masyarakat, baik berupa perbuatan (`amalī) ataupun perkataan (qawlī).3388 `Urf dan `ādah adalah dua kata yang mafhūm-nya berbeda tetapi mā shadaq-nya sama. Artinya, dua kata tersebut memiliki akar yang berbeda. Akan tetapi sesuatu yang disebut `urf sekaligus juga disebut `ādah dan sesuatu yang bisa disebut `ādah sekaligus juga bisa disebut `urf. Dengan demikian, `urf dan `ādah merupakan kata yang sinonim yang dalam bahasa Indonesia disebut tradisi.3399 
+'Urf adalah sesuatu yang sudah dikenal bersama dan dijalani oleh masyarakat, baik berupa perbuatan ('amalī) ataupun perkataan (qawlī).3388 'Urf dan 'ādah adalah dua kata yang mafhūm-nya berbeda tetapi mā shadaq-nya sama. Artinya, dua kata tersebut memiliki akar yang berbeda. Akan tetapi sesuatu yang disebut 'urf sekaligus juga disebut 'ādah dan sesuatu yang bisa disebut 'ādah sekaligus juga bisa disebut 'urf. Dengan demikian, 'urf dan 'ādah merupakan kata yang sinonim yang dalam bahasa Indonesia disebut tradisi.3399 
 
-Para ulama membagi `urf dari segi wilayah berlakunya ke dalam dua bagian. Pertama, adalah `urf `āmm, yaitu `urf yang berlaku pada 
+Para ulama membagi 'urf dari segi wilayah berlakunya ke dalam dua bagian. Pertama, adalah 'urf 'āmm, yaitu 'urf yang berlaku pada 
 
-seluruh atau mayoritas umat manusia pada masa tertentu. Kedua, adalah `urf khāshsh, yaitu `urfyang berlaku pada masyarakat, komunitas 
+seluruh atau mayoritas umat manusia pada masa tertentu. Kedua, adalah 'urf khāshsh, yaitu 'urfyang berlaku pada masyarakat, komunitas 
 
-atau daerah tertentu pada masa tertentu.4400 Sementara dari segi kesesuaiannya dengan nash dan prinsip-prinsip syariat, `urf dibagi menjadi dua macam, yaitu: Pertama, `urf shahīh, yaitu `urf yang tidak bertentangan dengan nash al-Qur'an atau Sunah dan tidak menghalalkan sesuatu yang haram atau mengharamkan yang halal. 
+atau daerah tertentu pada masa tertentu.4400 Sementara dari segi kesesuaiannya dengan nash dan prinsip-prinsip syariat, 'urf dibagi menjadi dua macam, yaitu: Pertama, 'urf shahīh, yaitu 'urf yang tidak bertentangan dengan nash al-Qur'an atau Sunah dan tidak menghalalkan sesuatu yang haram atau mengharamkan yang halal. 
 
-Kedua, adalah `urf fāsid, yaitu `urfyang bertentangan dengan nash sharīh ![ref4]
+Kedua, adalah 'urf fāsid, yaitu 'urfyang bertentangan dengan nash sharīh ![ref4]
 
-3366 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 86-87. 
+3366 Abdul Wahhāb Khallāf, 'Ilmu Ushūl al-Fiqh, h. 86-87. 
 
 3377 Abd al-Hayy al-Farmawi, "Syuruth al-‘Amal bi al-Mashlahah al-Mursalah" dalam Hadyu al-Islam, (Selasa, 6 Juli 2010). 
 
-3388 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 89. 
+3388 Abdul Wahhāb Khallāf, 'Ilmu Ushūl al-Fiqh, h. 89. 
 
 3399 Abd al-Jalil Mabrur, Mabahits fi al-‘Urf, Tanpa Penerbit, Tanpa Tahun, h. 86-87. 
 
@@ -1134,23 +966,23 @@ Muhammad Gharayibah, "Takhshihs ‘Aamm al-Nash al-Syar’iy bi al-‘Urf", dala
 
 al-Qur'an atau Sunah,menghalalkan yang haram, atau mengharamkan ![ref1]![ref2]yang halal.4411 
 
-Namun, ada pandangan tunggal tentang kebolehan berhujjah dengan `urf. Walau demikian, para ulama sepakat bahwa`urf fāsidtidak 
+Namun, ada pandangan tunggal tentang kebolehan berhujjah dengan 'urf. Walau demikian, para ulama sepakat bahwa'urf fāsidtidak 
 
-ddaippeartsedliijsaidhikkaann adciuakna ldanalgaamn pmeneerteakpaa.n Ahuimkmumah. Saaelld--maanżgākhainb `aulr-farsbhaa`haīhh menjadikan `urf shahīhsebagai acuan penetapan hukum, tapi dengan 
+ddaippeartsedliijsaidhikkaann adciuakna ldanalgaamn pmeneerteakpaa.n Ahuimkmumah. Saaelld--maanżgākhainb 'aulr-farsbhaa'haīhh menjadikan 'urf shahīhsebagai acuan penetapan hukum, tapi dengan 
 
-kadar berbeda. Imam Mazhab yang dikenal paling banyak menggunakan `urf adalah Imam Abu Hanifah, Imam Malik, Imam 
+kadar berbeda. Imam Mazhab yang dikenal paling banyak menggunakan 'urf adalah Imam Abu Hanifah, Imam Malik, Imam 
 
 Ahmad bin Hanbal dan Imam SSyyaaffii''ii..4422 
 
-Contoh-contoh `urf. (a). Perempuan yang haid dengan teratur, dalam menentukan kadar haid dapat berpedoman pada `urf-nya. (b). Pemberian pranikah terhadap calon istri tidak dipandang sebagai bagian dari maskawin berdasarkan `urfyang berlaku disebagian daerah di Indonesia. (c). kata "al-marhūm" dalam `urf Indonesia hanya digunakan untuk orang yang meninggal dunia. Padahal arti asalnya (yang dirahmati Allah) bisa digunakan untuk orang hidup atau orang mati. 
+Contoh-contoh 'urf. (a). Perempuan yang haid dengan teratur, dalam menentukan kadar haid dapat berpedoman pada 'urf-nya. (b). Pemberian pranikah terhadap calon istri tidak dipandang sebagai bagian dari maskawin berdasarkan 'urfyang berlaku disebagian daerah di Indonesia. (c). kata "al-marhūm" dalam 'urf Indonesia hanya digunakan untuk orang yang meninggal dunia. Padahal arti asalnya (yang dirahmati Allah) bisa digunakan untuk orang hidup atau orang mati. 
 
-Ada beberapa kkaaiiddaahh tteerrkkaaiitt dengan ppeerraannaann `urf sebagai acuan hukum, di antaranya : 43 عشعططششفػش ![ref14]![ref14]![ref14]![ref14]![ref14]
+Ada beberapa kkaaiiddaahh tteerrkkaaiitt dengan ppeerraannaann 'urf sebagai acuan hukum, di antaranya : 43 عشعططششفػش ![ref14]![ref14]![ref14]![ref14]![ref14]
 
 4411 Muhammad Gharayibah, "Takhshihs ‘Aamm al-Nash al-Syar’iy bi al-‘Urf", dalam al- ![ref14]Majallah al-Urduniyyah fi al-Dirasat al-Islamiyyah. Lihat juga Mahmud ‘Abud 
 
 Harmusy, al-‘Urf, Beirut: Jami’ah al-Jinan, Tanpa Tahun., h. 5. 
 
-4422 Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 90. Lihat juga: Mahmud ‘Abud Harmusy, al-‘Urf, h. 5. 
+4422 Abdul Wahhāb Khallāf, 'Ilmu Ushūl al-Fiqh, h. 90. Lihat juga: Mahmud ‘Abud Harmusy, al-‘Urf, h. 5. 
 
 4433 
 
@@ -1160,19 +992,19 @@ Ahmad bin Muhammad al-Zarqā, Syarh al-Qawāid al-Fiqhiyyah, Dimisyqa: Dar alQal
 
 44 شفؼ ![ref15]
 
-"Sesuatu yang telah ditetapkan oleh `urf sama halnya dengan 
+"Sesuatu yang telah ditetapkan oleh 'urf sama halnya dengan 
 
 sesuatu yang telah ditetapkan oleh nash" ![ref15]![ref15]![ref15]![ref15]
 
-Di samping sebagai acuan hukum, sesungguhnya `urf dapat ![ref15]![ref15]![ref15]dijadikan sebagai pertimbangan dalam menjabarkan (tafsīr) ketentuan- ![ref15]![ref15]![ref15]![ref15]ketentuan hukum yang bersifat ijmālī dan tidak memiliki standar ![ref15]praktis. Dalam kitab al-Asybāh Waal-Nazhā„irdikatakan: ![ref15]
+Di samping sebagai acuan hukum, sesungguhnya 'urf dapat ![ref15]![ref15]![ref15]dijadikan sebagai pertimbangan dalam menjabarkan (tafsīr) ketentuan- ![ref15]![ref15]![ref15]![ref15]ketentuan hukum yang bersifat ijmālī dan tidak memiliki standar ![ref15]praktis. Dalam kitab al-Asybāh Waal-Nazhā„irdikatakan: ![ref15]
 
 45 شفؼشحظظضغغشددس ![ref15]
 
-"Setiap sesuatu yang datang dari syāri` secara muthlak dan tidak 
+"Setiap sesuatu yang datang dari syāri' secara muthlak dan tidak 
 
-ada batasan baginya, baik dalam syari'at maupun dalamkebahasaan, ![ref15]![ref15]maka sesuatu tersebut dikembalikan pada `urf(kebiasaan)". ![ref15]![ref15]
+ada batasan baginya, baik dalam syari'at maupun dalamkebahasaan, ![ref15]![ref15]maka sesuatu tersebut dikembalikan pada 'urf(kebiasaan)". ![ref15]![ref15]
 
-Dengan menjadikan `urf sebagai salah satu acuan hukum maka ![ref15]hukum Islam menjadi sangat dinamis. Sebab, hukum dapat berubah karena berubahnya `urf. Dalam kaidah ushūlfiqhdikatakan ![ref15]
+Dengan menjadikan 'urf sebagai salah satu acuan hukum maka ![ref15]hukum Islam menjadi sangat dinamis. Sebab, hukum dapat berubah karena berubahnya 'urf. Dalam kaidah ushūlfiqhdikatakan ![ref15]
 
 صشششفؼػححوو 46 ![ref15]
 
@@ -1184,9 +1016,9 @@ Istinbath hukum berdasarkan „urfmasuk dalam lingkup ijtihad istishlahi. Ini ar
 
 4444 Abdul Aziz Muhammad Azzām, al-Qawāid al-Fiqhiyyah, Kairo: Dar al-Hadits, 2005, ![ref15]h. 196. 
 
-4455 Al-Suyūthi, al-Asybāh wwaa al-Nadlāir fi al-Furū`, Semarang: Toha Putra, Tanpa T4466ahun, h. 69. 
+4455 Al-Suyūthi, al-Asybāh wwaa al-Nadlāir fi al-Furū', Semarang: Toha Putra, Tanpa T4466ahun, h. 69. 
 
-Abdul Wahhāb Khallāf, `Ilmu Ushūl al-Fiqh, h. 91. 
+Abdul Wahhāb Khallāf, 'Ilmu Ushūl al-Fiqh, h. 91. 
 
 berkonsekuensi logis pada keharusan memperhatikan „urf manusia, ![ref1]![ref2]selama tidak bertentangan dengan syariat. 
 
@@ -1194,7 +1026,7 @@ Penutup
 
 Akhirnya, ppeennttiinngg ddiinnyyaattaakkaann sseekkaallii llaaggii bbaahhwwaa metode iissttiinnbbaatthh 
 
-ipneir shyaarrautsa nduilanktuukk amn eolalkeuhkaonrainstgin byaathn.g Isatihnlbia tyhanp gu n tehlaarhu s mdeilmakeunkuahni secara jama`i (kolektif) bukan secara fardi (individual). Ini dilakukan 
+ipneir shyaarrautsa nduilanktuukk amn eolalkeuhkaonrainstgin byaathn.g Isatihnlbia tyhanp gu n tehlaarhu s mdeilmakeunkuahni secara jama'i (kolektif) bukan secara fardi (individual). Ini dilakukan 
 
 untuk menghindari kemungkinan terjadinya kesewenang-wenangan dalam pelaksanaanistinbath al-ahkam. 
 
