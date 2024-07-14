@@ -1,5 +1,7 @@
 # Pedoman Bahtsul Masail Nahdlatul Ulama
 
+> Disarikan dari buku *Pedoman Bahtsul Masail Nahdlatul Ulama* terbitan LBM PCNU Bojonegoro.
+
 **Daftar Isi**
 
 1. Sistem Pengambilan Keputusan Hukum Islam dalam Bahtsul Masail di lingkungan Nahdlatul Ulama
