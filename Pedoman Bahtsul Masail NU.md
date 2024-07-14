@@ -9,7 +9,7 @@
 5. Format Penetapan Bahtsul Masail
 6. Metode Istinbath Al-Ahkam dalam Nahdlatul Ulama
 
-## Sistem Pengambilan Keputusan Hukum Islam dalam Bahtsul Masail di lingkungan Nahdlatul Ulama
+## 1. Sistem Pengambilan Keputusan Hukum Islam dalam Bahtsul Masail di lingkungan Nahdlatul Ulama
 
 ### A. **Kerangka Analisa Masalah**
 
@@ -52,7 +52,7 @@ Keputusan ini mencakup penggunaan metode seperti taqrir jama’i, ilhaq al-masai
 Sistem pengambilan keputusan hukum Islam dalam Bahtsul Masail di lingkungan Nahdlatul Ulama menggunakan pendekatan kolektif melalui analisis masalah, dampak, dan hukum, serta mengikuti prosedur penjawaban masalah yang disusun berdasarkan mazhab qauli dan manhaji. Keputusan yang diambil memiliki kedudukan yang sederajat dan dioperasionalkan melalui petunjuk teknis yang dirumuskan dalam Musyawarah Nasional Alim Ulama NU.
 
 
-## Implementasi Sistem Pengambilan Keputusan Hukum Islam
+## 2. Implementasi Sistem Pengambilan Keputusan Hukum Islam
 
 ### A. Kerangka Analisa Masalah
 
@@ -125,7 +125,7 @@ Sistem pengambilan keputusan hukum Islam dalam Bahtsul Masail di lingkungan Nahd
 Sistem pengambilan keputusan hukum Islam dalam Bahtsul Masail di lingkungan Nahdlatul Ulama menggunakan pendekatan kolektif melalui analisis masalah, dampak, dan hukum, serta mengikuti prosedur penjawaban masalah yang disusun berdasarkan mazhab qauli dan manhaji. Keputusan yang diambil memiliki kedudukan yang sederajat dan dioperasionalkan melalui petunjuk teknis yang dirumuskan dalam Musyawarah Nasional Alim Ulama NU.
 
 
-## Talfiq Antara Pendapat Empat Fiqih Madzhab
+## 3. Talfiq Antara Pendapat Empat Fiqih Madzhab
 
 ### Definisi Talfiq
 Talfiq adalah menggabungkan dua pendapat atau lebih dalam satu qadhiyah (satu rangkaian masalah) sehingga melahirkan pendapat baru yang tidak ada seorang Imam pun berpendapat seperti itu. Contoh talfiq adalah seseorang ber-taqlid kepada madzhab Syafi’i dalam keabsahan wudhu dengan hanya mengusap sebagian kepala, kemudian ber-taqlid kepada madzhab Hanafi dalam hal ketidakbatalannya karena menyentuh kulit perempuan yang bukan mahram.
@@ -160,7 +160,7 @@ Talfiq adalah menggabungkan dua pendapat atau lebih dalam satu qadhiyah (satu ra
 Talfiq adalah metode penggabungan pendapat dari beberapa madzhab untuk mencari solusi dalam masalah fiqh yang kompleks. Meskipun dasar hukumnya melarang, talfiq diperbolehkan dalam kondisi tertentu dengan syarat-syarat ketat untuk menghindari penyalahgunaan dan demi kemaslahatan. Implementasi talfiq dalam sistem bermadzhab NU dilakukan dengan hati-hati dan harus melalui proses yang sesuai dengan ketentuan yang telah ditetapkan untuk menghindari kesalahan dan penyesatan.
 
 
-## Al-Kutub Al-Muta'baroh
+## 4. Al-Kutub Al-Muta'baroh
 
 ### A. Mukaddimah
 Sejak Bahtsul Masail tahun 1984 di Situbondo, kriteria Al-Kutub Al-Muta'baroh dipermasalahkan dan dibahas. Kemudian dimandatkan kepada PBNU untuk menetapkan kriterianya sehingga kitab-kitab yang menjadi rujukan bagi NU menjadi jelas. Pada Muktamar NU ke-31 di Boyolali, hal yang sama juga dimandatkan pada PBNU. Oleh karena itu, Musyawarah Nasional Alim Ulama Nahdlatul Ulama 2006 memandang perlu untuk membahas dan menetapkan kriteria Al-Kutub Al-Muta'baroh.
@@ -217,7 +217,7 @@ Kemu'tabarahan suatu kitab didasarkan atas:
 Al-Kutub Al-Muta'baroh adalah kitab-kitab rujukan utama dalam fiqh dari empat madzhab besar Islam yang diakui dan digunakan dalam penetapan hukum di lingkungan Nahdlatul Ulama. Kitab-kitab ini dipilih berdasarkan kredibilitas penulis, validitas isi, dan pengakuan dari komunitas madzhabnya.
 
 
-## Format Penetapan Bahtsul Masail
+## 5. Format Penetapan Bahtsul Masail
 
 ### A. Penjelasan Umum
 
@@ -254,7 +254,7 @@ Itsbatul ahkam dalam NU selama ini tidak dimaksudkan sebagai aktivitas menetapka
 Format penetapan Bahtsul Masail di lingkungan Nahdlatul Ulama melibatkan proses pemahaman masalah, pencarian dalil, penerapan dalil, dan menetapkan hukum berdasarkan prinsip-prinsip yang telah disepakati. Prosedur ini dirancang untuk memastikan keputusan yang diambil adalah sah dan relevan dengan kondisi masyarakat, serta mampu diimplementasikan secara efektif untuk mencapai kemaslahatan.
 
 
-## Metode Istinbath Al-Ahkam dalam Nahdlatul Ulama
+## 6. Metode Istinbath Al-Ahkam dalam Nahdlatul Ulama
 
 ### Definisi Istinbath Jama’i
 Istinbath jama’i adalah upaya kolektif untuk mengeluarkan hukum syara’ dari dalilnya dengan menggunakan qawa’id ushuliyah (kaidah-kaidah ushul fiqh). Hal ini dilakukan secara bersama oleh para ahli agar keputusan yang diambil memiliki legitimasi yang kuat dan dapat diterima oleh berbagai kalangan.
