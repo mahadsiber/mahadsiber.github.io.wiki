@@ -14,13 +14,13 @@
 ### A. **Kerangka Analisa Masalah**
 
 1. **Analisis Masalah:**
-   - Memahami sebab mengapa terjadi kasus dengan meninjau dari berbagai faktor seperti ekonomi, politik, budaya, sosial, dan faktor lainnya【48:7†source】.
+   - Memahami sebab mengapa terjadi kasus dengan meninjau dari berbagai faktor seperti ekonomi, politik, budaya, sosial, dan faktor lainnya.
 
 2. **Analisis Dampak:**
-   - Menilai dampak positif dan negatif yang ditimbulkan oleh suatu kasus dari berbagai aspek seperti sosial ekonomi, sosial budaya, sosial politik, dan aspek lainnya【48:9†source】.
+   - Menilai dampak positif dan negatif yang ditimbulkan oleh suatu kasus dari berbagai aspek seperti sosial ekonomi, sosial budaya, sosial politik, dan aspek lainnya.
 
 3. **Analisis Hukum:**
-   - Menilai dampak hukum dari bahtsul masail setelah mempertimbangkan latar belakang dan dampaknya di segala bidang, serta mempertimbangkan hukum Islam dan hukum yuridis formal【48:4†source】【48:9†source】:
+   - Menilai dampak hukum dari bahtsul masail setelah mempertimbangkan latar belakang dan dampaknya di segala bidang, serta mempertimbangkan hukum Islam dan hukum yuridis formal:
      - Status hukum (al-Ahkam al-Khamsah)
      - Dasar dari ajaran Ahlussunnah wal Jamaah
      - Hukum Positif
@@ -28,25 +28,25 @@
 ### B. **Prosedur Penjawaban Masalah**
 
 1. **Menggunakan Mazhab Qauli:**
-   - Jika jawaban bisa dicukupi oleh ibarat kitab dari kutub al-madzahib al-arba’ah dan terdapat satu pendapat, maka dipakailah pendapat tersebut【48:10†source】.
-   - Jika terdapat lebih dari satu pendapat, dilakukan taqrir jama’i untuk memilih pendapat yang lebih maslahat atau yang lebih kuat【48:4†source】.
+   - Jika jawaban bisa dicukupi oleh ibarat kitab dari kutub al-madzahib al-arba’ah dan terdapat satu pendapat, maka dipakailah pendapat tersebut.
+   - Jika terdapat lebih dari satu pendapat, dilakukan taqrir jama’i untuk memilih pendapat yang lebih maslahat atau yang lebih kuat.
 
 2. **Menggunakan Mazhab Manhaji:**
-   - Jika tidak ada pendapat yang memberikan penyelesaian, dilakukan ilhaqul-masail bi nazha’iriha secara jama’i oleh para ahlinya. Ilhaq dilakukan dengan memperhatikan mulhaq, mulhaq bih, dan wajhu al-ilhaq【48:10†source】.
+   - Jika tidak ada pendapat yang memberikan penyelesaian, dilakukan ilhaqul-masail bi nazha’iriha secara jama’i oleh para ahlinya. Ilhaq dilakukan dengan memperhatikan mulhaq, mulhaq bih, dan wajhu al-ilhaq.
 
 3. **Istinbath Jama’i:**
-   - Jika tidak mungkin dilakukan ilhaq, maka dilakukan istinbath jama’i dengan mempraktekkan qawa’id ushuliyah oleh para ahlinya【48:10†source】【48:14†source】.
+   - Jika tidak mungkin dilakukan ilhaq, maka dilakukan istinbath jama’i dengan mempraktekkan qawa’id ushuliyah oleh para ahlinya.
 
 ### C. **Hirarki dan Sifat Keputusan Bahtsul Masail**
 
 1. **Kedudukan Keputusan:**
-   - Seluruh keputusan bahtsul masail di lingkungan NU yang diambil dengan prosedur yang telah disepakati mempunyai kedudukan yang sederajat dan tidak saling membatalkan【48:14†source】.
+   - Seluruh keputusan bahtsul masail di lingkungan NU yang diambil dengan prosedur yang telah disepakati mempunyai kedudukan yang sederajat dan tidak saling membatalkan.
 
 2. **Pengesahan Keputusan:**
-   - Hasil keputusan bahtsul masail di lingkungan NU dianggap mempunyai kekuatan daya ikat lebih tinggi setelah disahkan oleh Pengurus Besar Syuriah Nahdlatul Ulama tanpa harus menunggu Munas Alim Ulama maupun Muktamar【48:14†source】.
+   - Hasil keputusan bahtsul masail di lingkungan NU dianggap mempunyai kekuatan daya ikat lebih tinggi setelah disahkan oleh Pengurus Besar Syuriah Nahdlatul Ulama tanpa harus menunggu Munas Alim Ulama maupun Muktamar.
 
 ### Implementasi Sistem
-Keputusan ini mencakup penggunaan metode seperti taqrir jama’i, ilhaq al-masail bi nazhairiha, dan istinbath jama’i untuk menghindari adanya masalah yang tidak terjawab (mauquf). Petunjuk operasional untuk implementasi metode ini dirumuskan dalam Musyawarah Nasional Alim Ulama NU【48:15†source】.
+Keputusan ini mencakup penggunaan metode seperti taqrir jama’i, ilhaq al-masail bi nazhairiha, dan istinbath jama’i untuk menghindari adanya masalah yang tidak terjawab (mauquf). Petunjuk operasional untuk implementasi metode ini dirumuskan dalam Musyawarah Nasional Alim Ulama NU.
 
 ### Kesimpulan
 Sistem pengambilan keputusan hukum Islam dalam Bahtsul Masail di lingkungan Nahdlatul Ulama menggunakan pendekatan kolektif melalui analisis masalah, dampak, dan hukum, serta mengikuti prosedur penjawaban masalah yang disusun berdasarkan mazhab qauli dan manhaji. Keputusan yang diambil memiliki kedudukan yang sederajat dan dioperasionalkan melalui petunjuk teknis yang dirumuskan dalam Musyawarah Nasional Alim Ulama NU.
