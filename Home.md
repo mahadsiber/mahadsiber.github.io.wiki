@@ -6,7 +6,7 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 Sumber Daya:
 
-1. [[Pedoman Bahtsul Masail Nahdlatul Ulama]]
+1. [[Pedoman Bahtsul Masail NU]]
 
 2. [[Panduan Komprehensif Kerangka Diskusi Objektif]]
    
