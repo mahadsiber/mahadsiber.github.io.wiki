@@ -57,7 +57,7 @@ Pra Bahtsul Masail meliputi:
 3. Koleksi Data Pemaparan, Tanya Jawab, dan Referensi
 4. Pemeriksaan Data oleh Perumus
 5. Distribusi Data ke Peserta
-6. Input Data & Training sistem AI
+6. Input Data & Enrichment sistem AI
 7. Pengujian sistem AI
 
 ### 2.1. Pemaparan Narasumber
@@ -83,7 +83,7 @@ Seluruh data yang telah terverifikasi dibagikan kepada Narasumber, Peserta, dan 
 
 ### 2.6. Input Data & Training sistem AI
 
-Seluruh data diunggah dan dilatihkan ke sistem AI.
+Seluruh data diunggah dan di-_enrich_ ke sistem AI.
 
 ### 2.7. Pengujian sistem AI
 
