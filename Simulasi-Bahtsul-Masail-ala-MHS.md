@@ -81,9 +81,9 @@ Dalam tahap pemeriksaan data ini, Peserta dan Narasumber boleh menyunting pemapa
 
 Seluruh data yang telah terverifikasi dibagikan kepada Narasumber, Peserta, dan Mushahih untuk bahan persiapan bahtsul masail.
 
-### 2.6. Input Data & Training sistem AI
+### 2.6. Input Data & Pengayaan Dokumen Sistem AI
 
-Seluruh data diunggah dan di-_enrich_ ke sistem AI.
+Seluruh data diunggah dan diindekskan ke sistem AI.
 
 ### 2.7. Pengujian sistem AI
 
