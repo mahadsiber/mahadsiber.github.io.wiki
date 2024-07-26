@@ -1,6 +1,6 @@
 # Contoh Format
 
-Contoh dokumen Markdown dengan YAML Front Matter yang mencakup metadata lengkap.
+Contoh dokumen Markdown dengan YAML Front Matter yang mencakup metadata lengkap. Berkas Markdown disimpan dengan ekstensi ``.md``.
 
 ```markdown
 ---
