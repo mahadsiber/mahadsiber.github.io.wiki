@@ -292,6 +292,95 @@ Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki in
     - Erasmus, Bertrand Russell
     - Contoh: Esai yang mempromosikan pendidikan sekuler atau hak asasi manusia.
 
+### thought_streams
+
+# Opsi Nilai Thought Streams
+
+1. **Teknologi**
+   - Aliran pemikiran yang berkaitan dengan perkembangan dan penerapan teknologi.
+   - Subtopik: Kecerdasan Buatan, Internet of Things, Robotika, Blockchain, Komputasi Kuantum.
+   - Contoh: Artikel tentang dampak 5G terhadap komunikasi masa depan.
+
+2. **Ekonomi**
+   - Pemikiran tentang produksi, distribusi, dan konsumsi barang dan jasa.
+   - Subtopik: Mikroekonomi, Makroekonomi, Ekonomi Perilaku, Ekonomi Pembangunan.
+   - Contoh: Analisis tentang pengaruh kebijakan moneter terhadap inflasi.
+
+3. **Politik**
+   - Aliran pemikiran yang berhubungan dengan pemerintahan, kebijakan publik, dan kekuasaan.
+   - Subtopik: Teori Politik, Hubungan Internasional, Kebijakan Publik, Geopolitik.
+   - Contoh: Esai tentang perubahan sistem pemilihan umum.
+
+4. **Sosial**
+   - Definisi: Pemikiran tentang interaksi manusia, struktur masyarakat, dan fenomena sosial.
+   - Subtopik: Sosiologi, Antropologi, Psikologi Sosial, Studi Gender.
+   - Contoh: Penelitian tentang dampak media sosial terhadap hubungan interpersonal.
+
+5. **Budaya**
+   - Definisi: Aliran pemikiran yang berkaitan dengan seni, tradisi, dan nilai-nilai masyarakat.
+   - Subtopik: Studi Budaya, Antropologi Budaya, Media dan Komunikasi, Seni dan Estetika.
+   - Contoh: Analisis tentang pengaruh globalisasi terhadap identitas budaya lokal.
+
+6. **Lingkungan**
+   - Definisi: Pemikiran tentang interaksi antara manusia dan alam, serta isu-isu lingkungan.
+   - Subtopik: Ekologi, Perubahan Iklim, Konservasi, Energi Terbarukan.
+   - Contoh: Laporan tentang strategi mitigasi pemanasan global.
+
+7. **Kesehatan**
+   - Definisi: Aliran pemikiran yang berfokus pada kesejahteraan fisik dan mental manusia.
+   - Subtopik: Kesehatan Masyarakat, Bioteknologi, Neurosains, Nutrisi.
+   - Contoh: Studi tentang efektivitas vaksin dalam mengendalikan pandemi.
+
+8. **Pendidikan**
+   - Definisi: Pemikiran tentang proses belajar, pengajaran, dan pengembangan pengetahuan.
+   - Subtopik: Teori Pembelajaran, Teknologi Pendidikan, Kebijakan Pendidikan, Pendidikan Inklusif.
+   - Contoh: Artikel tentang penerapan metode pembelajaran daring.
+
+9. **Hukum**
+   - Definisi: Aliran pemikiran yang berkaitan dengan sistem hukum, keadilan, dan regulasi.
+   - Subtopik: Hukum Konstitusional, Hukum Internasional, Etika Hukum, Hak Kekayaan Intelektual.
+   - Contoh: Analisis tentang implikasi hukum dari teknologi kecerdasan buatan.
+
+10. **Etika**
+    - Definisi: Pemikiran tentang prinsip-prinsip moral dan perilaku yang benar.
+    - Subtopik: Etika Bisnis, Bioetika, Etika Lingkungan, Etika Teknologi.
+    - Contoh: Diskusi tentang dilema etis dalam penggunaan teknologi pengawasan.
+
+11. **Spiritualitas**
+    - Definisi: Aliran pemikiran yang berkaitan dengan makna, tujuan, dan dimensi non-material kehidupan.
+    - Subtopik: Studi Agama, Mistisisme, Meditasi, Filosofi Spiritual.
+    - Contoh: Esai tentang peran spiritualitas dalam mengatasi stres modern.
+
+12. **Seni**
+    - Definisi: Pemikiran tentang kreasi, apresiasi, dan interpretasi karya seni.
+    - Subtopik: Sejarah Seni, Kritik Seni, Seni Digital, Seni Pertunjukan.
+    - Contoh: Analisis tentang pengaruh teknologi digital terhadap produksi seni kontemporer.
+
+13. **Ilmu Pengetahuan**
+    - Definisi: Aliran pemikiran yang berfokus pada pemahaman alam melalui observasi dan eksperimen.
+    - Subtopik: Fisika, Kimia, Biologi, Astronomi, Geologi.
+    - Contoh: Laporan tentang penemuan baru dalam fisika partikel.
+
+14. **Inovasi**
+    - Definisi: Pemikiran tentang kreasi, pengembangan, dan implementasi ide-ide baru.
+    - Subtopik: Manajemen Inovasi, Kewirausahaan, Desain Thinking, R&D.
+    - Contoh: Studi kasus tentang proses inovasi di perusahaan teknologi terkemuka.
+
+15. **Keberlanjutan**
+    - Definisi: Aliran pemikiran yang berfokus pada keseimbangan antara kebutuhan saat ini dan masa depan.
+    - Subtopik: Pembangunan Berkelanjutan, Ekonomi Sirkular, Desain Berkelanjutan, Energi Bersih.
+    - Contoh: Artikel tentang implementasi prinsip ekonomi sirkular dalam industri fashion.
+
+16. **Kemanusiaan**
+    - Definisi: Pemikiran tentang kondisi manusia, nilai-nilai universal, dan hak asasi manusia.
+    - Subtopik: Filsafat Humanisme, Studi Perdamaian, Keadilan Sosial, Hak Asasi Manusia.
+    - Contoh: Esai tentang tantangan global dalam menegakkan hak asasi manusia.
+
+17. **Futurisme**
+    - Aliran pemikiran yang mengeksplorasi kemungkinan dan prediksi tentang masa depan.
+    - Subtopik: Studi Masa Depan, Transhumanisme, Eksploitasi Luar Angkasa, Skenario Masa Depan.
+    - Contoh: Laporan tentang potensi kolonisasi Mars dalam 50 tahun mendatang.
+
 ## Editor Rekomendasi
 
 Ada banyak editor markdown gratis, seperti Typora, Marktext, dst. Tapi kita harus memakai yang menampilkan raw format untuk mencegah kesalahan dalam pemformatan teks.
