@@ -1,6 +1,9 @@
-# Contoh Format
+# Format Standar
 
-Contoh dokumen Markdown dengan YAML Front Matter yang mencakup metadata lengkap. Berkas Markdown disimpan dengan ekstensi ``.md``.
+Format standar dokumen adalah Markdown dengan YAML Front Matter berekstensi ``.md``.
+
+<details>
+  <summary>Contoh Dokumen</summary>
 
 ```markdown
 ---
@@ -39,9 +42,9 @@ related_articles:
 document_type: "Artikel Ilmiah"
 document_authors:
   - name: "Alice Johnson"
-    affiliation: "Cyber Culture Institute Kali Opak"
+    affiliation: "Kali Opak Cyber Culture Institute"
   - name: "Bob Brown"
-    affiliation: "Cyber Culture Institute Kali Opak"
+    affiliation: "Kali Opak Cyber Culture Institute"
 ---
 
 # Pengaruh Kecerdasan Buatan dalam Industri Manufaktur
@@ -75,33 +78,53 @@ Kesimpulan dari penelitian ini adalah bahwa AI memiliki potensi besar untuk meni
 1. Smith, J., & Doe, J. (2022). Artificial Intelligence in Manufacturing: A Review. *Journal of Artificial Intelligence Research*, 49(2), 102-120.
 2. Johnson, R. (2021). Machine Learning Applications in Supply Chain Optimization. *International Journal of Production Research*, 59(4), 1123-1140.
 ```
+</details>
 
-## Penjelasan Metadata
+## Metadata
+
+Metadata disusun untuk memastikan bahwa dokumen memiliki informasi yang lengkap dan terstruktur, demi memudahkan pengelolaan dan pencarian dalam basis data atau sistem AI.
 
 1. **title**: Judul dokumen. Ini adalah judul yang akan muncul di bagian atas dokumen atau di hasil pencarian.
-2. **authors**: Daftar penulis dokumen. Setiap penulis memiliki nama dan afiliasi (institusi atau organisasi tempat mereka bekerja).
-3. **journal**: Nama jurnal atau publikasi tempat dokumen diterbitkan (jika berlaku).
-4. **volume**: Nomor volume jurnal atau publikasi (jika berlaku).
-5. **issue**: Nomor edisi jurnal atau publikasi (jika berlaku).
-6. **pages**: Halaman awal dan akhir dokumen dalam jurnal atau publikasi (jika berlaku).
-7. **year**: Tahun publikasi dokumen.
-8. **doi**: Digital Object Identifier (DOI) untuk dokumen, yang memudahkan pencarian dan tautan ke dokumen tersebut.
-9. **keywords**: Kata kunci yang relevan dengan topik dokumen. Ini membantu dalam pengindeksan dan pencarian dokumen.
-10. **abstract**: Ringkasan singkat tentang isi dokumen. Ini memberikan gambaran umum tentang apa yang dibahas dalam dokumen.
-11. **sentiment**: Sentimen atau sikap umum dalam dokumen (misalnya, "Positif", "Negatif", "Netral").
-12. **ideology**: Ideologi atau pandangan politik yang mendasari dokumen (misalnya, "Progresif", "Konservatif").
-13. **philosophical_views**: Pandangan filsafat yang relevan dengan topik dokumen (misalnya, "Utilitarianisme", "Deontologi").
-14. **thought_streams**: Aliran pemikiran atau bidang yang terkait dengan dokumen (misalnya, "Teknologi", "Ekonomi").
-15. **study_fields**: Bidang studi yang terkait dengan dokumen (misalnya, "Ilmu Komputer", "Teknik Industri").
-16. **related_articles**: Daftar artikel terkait dengan judul dan DOI untuk memudahkan navigasi antar artikel.
-17. **document_type**: Tipe dokumen (misalnya, "Artikel Ilmiah", "Berita", "Video", "Audio").
-18. **document_authors**: Daftar penulis yang menyusun dokumen beserta afiliasinya, dalam hal ini "Cyber Culture Institute Kali Opak".
 
-Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki informasi yang lengkap dan terstruktur, memudahkan pengelolaan dan pencarian dalam basis data atau sistem AI.
+2. **authors**: Daftar penulis dokumen. Setiap penulis memiliki nama dan afiliasi (institusi atau organisasi tempat mereka bekerja).
+
+3. **journal**: Nama jurnal atau publikasi tempat dokumen diterbitkan (jika berlaku).
+
+4. **volume**: Nomor volume jurnal atau publikasi (jika berlaku).
+
+5. **issue**: Nomor edisi jurnal atau publikasi (jika berlaku).
+
+6. **pages**: Halaman awal dan akhir dokumen dalam jurnal atau publikasi (jika berlaku).
+
+7. **year**: Tahun publikasi dokumen.
+
+8. **doi**: Digital Object Identifier (DOI) untuk dokumen, yang memudahkan pencarian dan tautan ke dokumen tersebut.
+
+9.  **keywords**: Kata kunci yang relevan dengan topik dokumen. Ini membantu dalam pengindeksan dan pencarian dokumen.
+
+10. **abstract**: Ringkasan singkat tentang isi dokumen. Ini memberikan gambaran umum tentang apa yang dibahas dalam dokumen.
+
+11. **sentiment**: Sentimen atau sikap umum dalam dokumen (misalnya, "Positif", "Negatif", "Netral").
+
+12. **ideology**: Ideologi atau pandangan politik yang mendasari dokumen (misalnya, "Progresif", "Konservatif").
+
+13. **philosophical_views**: Pandangan filsafat yang relevan dengan topik dokumen (misalnya, "Utilitarianisme", "Deontologi").
+
+14. **thought_streams**: Aliran pemikiran atau bidang yang terkait dengan dokumen (misalnya, "Teknologi", "Ekonomi").
+
+15. **study_fields**: Bidang studi yang terkait dengan dokumen (misalnya, "Ilmu Komputer", "Teknik Industri").
+
+16. **related_articles**: Daftar artikel terkait dengan judul dan DOI untuk memudahkan navigasi antar artikel.
+
+17. **document_type**: Tipe dokumen (misalnya, "Artikel Ilmiah", "Berita", "Video", "Audio").
+
+18. **document_authors**: Daftar penulis yang menyusun dokumen beserta afiliasinya, dalam hal ini "Kali Opak Cyber Culture Institute".
 
 ## Opsi Nilai Metadata
 
-### sentiment
+### 1. sentiment
+<details>
+  <summary>sentiment values</summary>
 
 1. **Positif**
    - Dokumen mengekspresikan pandangan yang optimis, mendukung, atau menyetujui topik yang dibahas.
@@ -143,7 +166,11 @@ Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki in
     - Dokumen memicu reaksi kuat dan beragam, sering kali memicu perdebatan.
     - contoh: Opini tentang isu politik yang sangat diperdebatkan dalam masyarakat.
 
-### ideology
+</details>
+
+### 2. ideology
+<details>
+  <summary>ideology values</summary>
 
 1. **Progresif**
    - Mendukung perubahan sosial, politik, atau ekonomi untuk kemajuan masyarakat.
@@ -215,7 +242,12 @@ Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki in
     - Penekanan pada kebijakan berbasis data, efisiensi, dan solusi teknis untuk masalah sosial.
     - contoh: Proposal kebijakan yang mengandalkan analisis data besar untuk pengambilan keputusan pemerintah.
 
-### philosophical_views
+</details>
+
+### 3. philosophical_views
+
+<details>
+  <summary>philosophical_views values</summary>
 
 1. **Utilitarianisme**
    - Pandangan bahwa tindakan yang benar adalah yang menghasilkan kebahagiaan terbesar bagi jumlah terbesar.
@@ -291,10 +323,12 @@ Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki in
     - Menekankan nilai dan agensi manusia, sering kali menolak penjelasan supranatural.
     - Erasmus, Bertrand Russell
     - contoh: Esai yang mempromosikan pendidikan sekuler atau hak asasi manusia.
+</details>
 
-### thought_streams
+### 4. thought_streams
 
-# Opsi Nilai Thought Streams
+<details>
+  <summary>thought_streams values</summary>
 
 1. **Teknologi**
    - Aliran pemikiran yang berkaitan dengan perkembangan dan penerapan teknologi.
@@ -381,9 +415,12 @@ Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki in
     - substreams: Studi Masa Depan, Transhumanisme, Eksploitasi Luar Angkasa, Skenario Masa Depan.
     - contoh: Laporan tentang potensi kolonisasi Mars dalam 50 tahun mendatang.
 
-### study_fields
+</details>
 
-# Opsi Nilai Study Fields
+### 5. study_fields
+
+<details>
+  <summary>study_fields values</summary>
 
 1. Ilmu Komputer
 2. Teknik Industri
@@ -486,13 +523,17 @@ Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki in
 99. Etika
 100. Logika
 
+</details>
+
 ## Editor Rekomendasi
 
-Ada banyak editor markdown gratis, seperti Typora, Marktext, dst. Tapi kita harus memakai yang menampilkan raw format untuk mencegah kesalahan dalam pemformatan teks.
+Ada banyak editor markdown gratis, seperti Typora, Marktext, dst. Tapi kita harus memakai editor yang menampilkan raw format markdown untuk mencegah kesalahan dalam pemformatan teks.
 
 Editor yg menampilkan raw format antara lain:
 
-1. Notepad++
-2. stackedit.io
-3. telegra.ph 
+1. [stackedit.io](https://stackedit.io/)
+
+2. [telegra.ph](https://telegra.ph/) 
+
+3. [simplenote](https://simplenote.com/)
 
