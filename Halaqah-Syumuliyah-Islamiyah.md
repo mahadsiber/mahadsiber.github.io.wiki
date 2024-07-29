@@ -1,12 +1,12 @@
-Bahtsul Masail ala Ma'had Al-Hadlarah As-Siberniyah terdiri atas 4 tahapan:
-1. [Rencana](#1-Rencana-Bahtsul-Masail)
-2. [Pra Bahtsul Masail](#2-Pra-Bahtsul-Masail)
-3. [Penyelenggaraan](#3-Penyelenggaraan-Bahtsul-Masail)
-4. [Pasca Bahtsul Masail](#4-Pasca-Bahtsul-Masail)
+Halaqah Syumuliyah Islamiyah terdiri atas 4 tahapan:
+1. [Rencana](#1-Rencana-Halaqah)
+2. [Pra Halaqah](#2-Pra-Halaqah)
+3. [Penyelenggaraan HSI](#3-Penyelenggaraan-Halaqah)
+4. [Pasca Halaqah](#4-Pasca-Halaqah)
 
-## 1. Rencana Bahtsul Masail
+## 1. Rencana Halaqah
 
-Rencana Bahtsul Masail meliputi:
+Rencana Halaqah Syumuliyah Islamiyah meliputi:
 1. Penentuan Topik dan Ruang Lingkup
 2. Penentuan Ruang dan Waktu 
 3. Penentuan Mushahih, Perumus, Narasumber, Moderator, dan Notulen.
@@ -16,13 +16,13 @@ Rencana Bahtsul Masail meliputi:
 
 ### 1.1. Penentuan Topik dan Ruang Lingkup
 
-Topik bahtsul masail bisa ditentukan oleh:
+Topik halaqah bisa ditentukan oleh:
 1. Perintah Masyayikh
 2. Usulan dari Masyarakat
 3. Rekomendasi Tim Perumus dan AI
 
 Setelah topik ditentukan, selanjutnya Ruang Lingkup ditentukan oleh Tim Perumus.
-Jika diperlukan, Ruang Lingkup bisa dimodifikasi oleh Tim Perumus dalam tahap Pra Bahtsul Masail berdasarkan usulan Narasumber, Masyayikh, Peserta, atau perkembangan situasi.
+Jika diperlukan, Ruang Lingkup bisa dimodifikasi oleh Tim Perumus dalam tahap Pra Halaqah berdasarkan usulan Narasumber, Masyayikh, Peserta, atau perkembangan situasi.
 
 ### 1.2. Penentuan Ruang dan Waktu
 
@@ -32,26 +32,26 @@ Opsi Ruang meliputi:
 1. Luring / Tradisional. Artinya, seluruh partisipan bertemu langsung di ruang fisik.
 2. Hibrid. Artinya, sebagian atau seluruh Mushahih atau Narasumber atau Peserta secara daring, sedangkan seluruh tim perumus, moderator, dan notulen luring.
 
-Waktu untuk tiap bahtsul masail maksimal 6 jam, dengan setiap sesi pembahasan maksimal 2 jam. Artinya, sekali bahtsul masail maksimal 3 sesi.  
+Waktu untuk tiap halaqah maksimal 6 jam, dengan setiap sesi pembahasan maksimal 2 jam. Artinya, sekali halaqah maksimal 3 sesi.  
 
 ### 1.3. Penentuan Mushahih, Perumus, Narasumber, Moderator, dan Notulen.
 
 ### 1.4. Perumusan Tata Tertib Khusus
 
-Tata tertib khusus adalah penambahan atau modifikasi dari [tata tertib umum](#) yang telah disesuaikan dengan ruang dan waktu bahtsul masail.
+Tata tertib khusus adalah penambahan atau modifikasi dari [tata tertib umum](#) yang telah disesuaikan dengan ruang dan waktu halaqah.
 
 ### 1.5. Pengumuman dan Undangan
 
-Pengumuman dan undangan ditujukan untuk mempublikasikan rencana bahtsul masail mendatang, mengundang para partisipan, dan menjelaskan tanggal dan syarat pendaftaran peserta.
+Pengumuman dan undangan ditujukan untuk mempublikasikan rencana halaqah mendatang, mengundang para partisipan, dan menjelaskan tanggal dan syarat pendaftaran peserta.
 
 ### 1.6. Pendaftaran Peserta
 
-Pendaftaran peserta ditutup paling lambat 3 hari sebelum Pra Bahtsul Masail, untuk memberikan waktu kepada panitia melakukan verifikasi identitas peserta dan input data.   
+Pendaftaran peserta ditutup paling lambat 3 hari sebelum Pra Halaqah, untuk memberikan waktu kepada panitia melakukan verifikasi identitas peserta dan input data.   
 
 
-## 2. Pra Bahtsul Masail
+## 2. Pra Halaqah
 
-Pra Bahtsul Masail meliputi:
+Pra Halaqah meliputi:
 1. Pemaparan Narasumber
 2. Tanya Jawab
 3. Koleksi Data Pemaparan, Tanya Jawab, dan Referensi
@@ -69,7 +69,7 @@ Perumus dan Peserta dipersilakan mengajukan pertanyaan tertulis yang akan dibaca
 
 ### 2.3. Koleksi Data Pemaparan, Tanya Jawab, dan Referensi
 
-Di tahap koleksi data ini, selain mengumpulkan poin-poin pemaparan dan tanya jawab, Peserta diminta untuk menyetorkan lembar pandangan awal terkait topik beserta seluruh teks referensi yang akan mereka pergunakan dalam bahtsul masail dalam bentuk PDF atau file dokumen teks lainnya.
+Di tahap koleksi data ini, selain mengumpulkan poin-poin pemaparan dan tanya jawab, Peserta diminta untuk menyetorkan lembar pandangan awal terkait topik beserta seluruh teks referensi yang akan mereka pergunakan dalam halaqah dalam bentuk PDF atau file dokumen teks lainnya.
 
 ### 2.4. Pemeriksaan Data oleh Perumus
 
@@ -79,7 +79,7 @@ Dalam tahap pemeriksaan data ini, Peserta dan Narasumber boleh menyunting pemapa
 
 ### 2.5. Distribusi Data ke Peserta
 
-Seluruh data yang telah terverifikasi dibagikan kepada Narasumber, Peserta, dan Mushahih untuk bahan persiapan bahtsul masail.
+Seluruh data yang telah terverifikasi dibagikan kepada Narasumber, Peserta, dan Mushahih untuk bahan persiapan halaqah.
 
 ### 2.6. Input Data & Pengayaan Dokumen Sistem AI
 
@@ -90,15 +90,15 @@ Seluruh data diunggah dan diindekskan ke sistem AI.
 Pengujian dilakukan demi memastikan sistem AI berhasil mempelajari data dengan baik. 
 
 
-## 3. Penyelenggaraan Bahtsul Masail
+## 3. Penyelenggaraan Halaqah
 
-Penyelenggaraan Bahtsul Masail meliputi:
+Penyelenggaraan halaqah meliputi:
 1. Pembukaan
 2. Pembacaan Ruang Lingkup dan Tata Tertib
 3. Pembahasan Masalah
 4. Perumusan Hasil Bahasan
 5. Pentashihan
-6. Pengumuman Hasil Bahtsul Masail
+6. Pengumuman Hasil Halaqah Syumuliyah Islamiyah
 7. Penutupan
 
 ### 3.1. Pembukaan
@@ -129,13 +129,13 @@ Aturan Penyanggahan:
 
 ### 3.5. Pentashihan
 
-### 3.6. Pengumuman Hasil Bahtsul Masail
+### 3.6. Pengumuman Hasil Halaqah Syumuliyah Islamiyah
 
 ### 3.7. Penutupan
 
-## 4. Pasca Bahtsul Masail
+## 4. Pasca Halaqah
 
-Pasca Bahtsul Masail meliputi:
+Pasca Halaqah meliputi:
 
 1. Publikasi Hasil
 2. Input Data dan Training sistem AI
