@@ -1,3 +1,5 @@
+# Tata Acara Halaqah Syumuliyah Islamiyah
+
 Halaqah Syumuliyah Islamiyah terdiri atas 4 tahapan:
 1. [Rencana](#1-Rencana-Halaqah)
 2. [Pra Halaqah](#2-Pra-Halaqah)
@@ -149,3 +151,6 @@ Pasca Halaqah meliputi:
 ### 4.3. Pengujian sistem AI
 
 ### 4.4. Rekomendasi Topik Selanjutnya
+
+---
+Dokumen ini diperbarui 30 Juli 2027 / 24 Muharram 1446.

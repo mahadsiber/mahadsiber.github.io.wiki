@@ -1,4 +1,4 @@
-# Format Standar
+# Format Standar Dokumen MHS 
 
 Format standar dokumen adalah Markdown dengan YAML Front Matter berekstensi ``.md``.
 
@@ -537,3 +537,5 @@ Editor yg menampilkan raw format antara lain:
 
 3. [simplenote](https://simplenote.com/)
 
+---
+Dokumen ini diperbarui 30 Juli 2027 / 24 Muharram 1446.

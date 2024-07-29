@@ -1,3 +1,5 @@
+# MHS Single Source of Truth
+
 Demi meningkatkan efektivitas, transparansi, dan kolaborasi dalam proses diskusi objektif dalam Bahtsul Masail ala Ma'had Al-Hadlarah As-Siberniyah, maka penting disusun suatu SSOT (single source of truth). 
 
 ## Struktur SSOT
@@ -6,7 +8,7 @@ Demi meningkatkan efektivitas, transparansi, dan kolaborasi dalam proses diskusi
 
 Ringkasan informasi yang bisa diakses publik dan panduan akses bagi partisipan.
 
-### 2. Bahtsul Masail
+### 2. Halaqah Syumuliyah Islamiyah
 
 **2.1. Topik**
 Daftar topik yang terkategorisasi.
@@ -63,4 +65,5 @@ Memastikan seluruh informasi akurat, terpercaya, dan relevan bisa diakses oleh s
 
 SSOT sekompleks ini tentu memerlukan kerja dan waktu yang tidak singkat. Maka ia harus bersifat terbuka untuk pembaruan, sekaligus memiliki rekaman versi yang tetap demi menjaga riwayat perubahan, misalnya dengan sistem Git.
 
----diperbarui 3 Juli 2024 / 26 Dzulhijjah 1445
+---
+Dokumen ini diperbarui 30 Juli 2027 / 24 Muharram 1446.
