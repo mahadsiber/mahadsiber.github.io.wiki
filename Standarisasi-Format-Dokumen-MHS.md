@@ -215,6 +215,83 @@ Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki in
     - Penekanan pada kebijakan berbasis data, efisiensi, dan solusi teknis untuk masalah sosial.
     - Contoh: Proposal kebijakan yang mengandalkan analisis data besar untuk pengambilan keputusan pemerintah.
 
+### philosophical_views
+
+1. **Utilitarianisme**
+   - Pandangan bahwa tindakan yang benar adalah yang menghasilkan kebahagiaan terbesar bagi jumlah terbesar.
+   - Jeremy Bentham, John Stuart Mill
+   - Contoh: Analisis kebijakan publik yang berfokus pada hasil dan manfaat bagi mayoritas.
+
+2. **Deontologi**
+   - Pandangan bahwa moralitas tindakan ditentukan oleh kepatuhan pada aturan atau kewajiban moral.
+   - Immanuel Kant
+   - Contoh: Diskusi etika yang menekankan pentingnya prinsip universal seperti kejujuran atau keadilan.
+
+3. **Virtue Ethics**
+   - Fokus pada karakter moral individu daripada aturan atau konsekuensi.
+   - Aristoteles, Alasdair MacIntyre
+   - Contoh: Esai tentang pentingnya mengembangkan sifat-sifat seperti keberanian atau kebijaksanaan.
+
+4. **Eksistensialisme**
+   - Menekankan kebebasan individu, tanggung jawab, dan penciptaan makna dalam dunia yang absurd.
+   - Jean-Paul Sartre, Albert Camus
+   - Contoh: Analisis literatur yang membahas tema keterasingan dan pencarian makna.
+
+5. **Empirisme**
+   - Pandangan bahwa pengetahuan berasal dari pengalaman indrawi dan observasi.
+   - John Locke, David Hume
+   - Contoh: Artikel ilmiah yang menekankan pentingnya bukti empiris dalam penelitian.
+
+6. **Rasionalisme**
+   - Keyakinan bahwa penalaran dan logika adalah sumber utama pengetahuan.
+   - René Descartes, Gottfried Leibniz
+   - Contoh: Esai filosofis yang menggunakan argumen a priori untuk membuktikan suatu poin.
+
+7. **Pragmatisme**
+   - Fokus pada konsekuensi praktis dari ide dan tindakan.
+   - Charles Sanders Peirce, William James
+   - Contoh: Analisis kebijakan yang menekankan hasil praktis daripada teori abstrak.
+
+8. **Fenomenologi**
+   - Studi tentang struktur pengalaman dan kesadaran dari sudut pandang orang pertama.
+   - Edmund Husserl, Maurice Merleau-Ponty
+   - Contoh: Penelitian psikologi yang berfokus pada pengalaman subjektif individu.
+
+9. **Nihilisme**
+   - Pandangan bahwa kehidupan tidak memiliki makna intrinsik, tujuan, atau nilai.
+   - Friedrich Nietzsche (meskipun interpretasinya kompleks)
+   - Contoh: Kritik terhadap sistem nilai tradisional atau institusi sosial.
+
+10. **Stoicisme**
+    - Menekankan pengendalian emosi, penerimaan takdir, dan hidup sesuai dengan alasan.
+    - Seneca, Marcus Aurelius
+    - Contoh: Panduan self-help yang mengajarkan ketabahan dalam menghadapi kesulitan.
+
+11. **Relativisme Moral**
+    - Pandangan bahwa kebenaran moral bersifat relatif terhadap budaya atau individu.
+    - Ruth Benedict, Gilbert Harman
+    - Contoh: Analisis antropologi yang membandingkan praktik etika di berbagai budaya.
+
+12. **Determinisme**
+    - Keyakinan bahwa semua peristiwa ditentukan oleh peristiwa sebelumnya dan hukum alam.
+    - Baruch Spinoza, Paul Henri Thiry d'Holbach
+    - Contoh: Diskusi ilmiah tentang kausalitas dalam fisika atau neurobiologi.
+
+13. **Libertarianisme (Filosofis)**
+    - Pandangan bahwa individu memiliki kehendak bebas dan bertanggung jawab atas tindakan mereka.
+    - Robert Kane, Roderick Chisholm
+    - Contoh: Argumen etis yang menekankan tanggung jawab individu.
+
+14. **Postmodernisme**
+    - Skeptisisme terhadap narasi besar dan kebenaran universal, menekankan relativisme dan konstruksi sosial.
+    - Jean-François Lyotard, Jacques Derrida
+    - Contoh: Kritik sastra yang mempertanyakan asumsi dasar tentang makna dan otoritas.
+
+15. **Humanisme**
+    - Menekankan nilai dan agensi manusia, sering kali menolak penjelasan supranatural.
+    - Erasmus, Bertrand Russell
+    - Contoh: Esai yang mempromosikan pendidikan sekuler atau hak asasi manusia.
+
 ## Editor Rekomendasi
 
 Ada banyak editor markdown gratis, seperti Typora, Marktext, dst. Tapi kita harus memakai yang menampilkan raw format untuk mencegah kesalahan dalam pemformatan teks.
