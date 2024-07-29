@@ -99,6 +99,50 @@ Kesimpulan dari penelitian ini adalah bahwa AI memiliki potensi besar untuk meni
 
 Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki informasi yang lengkap dan terstruktur, memudahkan pengelolaan dan pencarian dalam basis data atau sistem AI.
 
+## Penjelasan Opsi Nilai Metadata
+
+### Opsi Nilai Sentiment
+
+1. **Positif**
+   - Dokumen mengekspresikan pandangan yang optimis, mendukung, atau menyetujui topik yang dibahas.
+   - Contoh: Artikel yang memuji manfaat teknologi baru dalam meningkatkan kualitas hidup.
+
+2. **Negatif**
+   - Dokumen mengekspresikan pandangan yang pesimis, kritis, atau menentang topik yang dibahas.
+   - Contoh: Laporan yang mengkritisi dampak negatif media sosial terhadap kesehatan mental remaja.
+
+3. **Netral**
+   - Dokumen menyajikan informasi atau analisis tanpa bias yang jelas, berusaha untuk objektif.
+   - Contoh: Laporan ilmiah yang memaparkan hasil penelitian tanpa memberikan penilaian subjektif.
+
+4. **Campuran**
+   - Dokumen berisi kombinasi pandangan positif dan negatif, menyajikan berbagai sudut pandang.
+   - Contoh: Artikel yang membahas pro dan kontra kebijakan ekonomi baru, menyajikan argumen dari kedua sisi.
+
+5. **Ambigu**
+   - Sentiment dalam dokumen sulit ditentukan atau dapat diinterpretasikan dengan berbagai cara.
+   - Contoh: Esai satir yang menggunakan ironi, di mana makna sebenarnya tidak langsung jelas.
+
+6. **Faktual**
+   - Dokumen fokus pada penyajian fakta dan data tanpa menunjukkan sentiment tertentu.
+   - Contoh: Laporan statistik tentang pertumbuhan ekonomi suatu negara.
+
+7. **Skeptis**
+   - Dokumen menunjukkan keraguan atau ketidakpercayaan terhadap klaim atau ide yang dibahas.
+   - Contoh: Artikel yang mempertanyakan klaim tentang obat baru yang diklaim dapat menyembuhkan berbagai penyakit.
+
+8. **Optimis**
+   - Dokumen menunjukkan harapan dan keyakinan positif tentang masa depan atau hasil dari suatu situasi.
+   - Contoh: Artikel tentang potensi energi terbarukan dalam mengatasi krisis iklim.
+
+9. **Pesimis**
+   - Dokumen menunjukkan kekhawatiran atau pandangan negatif tentang masa depan atau hasil dari suatu situasi.
+   - Contoh: Analisis yang memprediksi dampak negatif jangka panjang dari otomatisasi terhadap lapangan kerja.
+
+10. **Kontroversial**
+    - Dokumen memicu reaksi kuat dan beragam, sering kali memicu perdebatan.
+    - Contoh: Opini tentang isu politik yang sangat diperdebatkan dalam masyarakat.
+
 ## Editor Rekomendasi
 
 Ada banyak editor markdown gratis, seperti Typora, Marktext, dst. Tapi kita harus memakai yang menampilkan raw format untuk mencegah kesalahan dalam pemformatan teks.
