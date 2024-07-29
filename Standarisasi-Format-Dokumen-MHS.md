@@ -76,7 +76,7 @@ Kesimpulan dari penelitian ini adalah bahwa AI memiliki potensi besar untuk meni
 2. Johnson, R. (2021). Machine Learning Applications in Supply Chain Optimization. *International Journal of Production Research*, 59(4), 1123-1140.
 ```
 
-### Penjelasan Metadata
+## Penjelasan Metadata
 
 1. **title**: Judul dokumen. Ini adalah judul yang akan muncul di bagian atas dokumen atau di hasil pencarian.
 2. **authors**: Daftar penulis dokumen. Setiap penulis memiliki nama dan afiliasi (institusi atau organisasi tempat mereka bekerja).
@@ -99,9 +99,9 @@ Kesimpulan dari penelitian ini adalah bahwa AI memiliki potensi besar untuk meni
 
 Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki informasi yang lengkap dan terstruktur, memudahkan pengelolaan dan pencarian dalam basis data atau sistem AI.
 
-## Penjelasan Opsi Nilai Metadata
+## Opsi Nilai Metadata
 
-### Opsi Nilai Sentiment
+### sentiment
 
 1. **Positif**
    - Dokumen mengekspresikan pandangan yang optimis, mendukung, atau menyetujui topik yang dibahas.
@@ -142,6 +142,78 @@ Dengan menggunakan metadata ini, Anda dapat memastikan bahwa dokumen memiliki in
 10. **Kontroversial**
     - Dokumen memicu reaksi kuat dan beragam, sering kali memicu perdebatan.
     - Contoh: Opini tentang isu politik yang sangat diperdebatkan dalam masyarakat.
+
+### ideology
+
+1. **Progresif**
+   - Definisi: Mendukung perubahan sosial, politik, atau ekonomi untuk kemajuan masyarakat.
+   - Ciri: Fokus pada reformasi, kesetaraan, dan perubahan sistemik.
+   - Contoh: Dokumen yang mendukung kebijakan lingkungan yang agresif atau reformasi sistem kesehatan.
+
+2. **Konservatif**
+   - Definisi: Cenderung mempertahankan nilai-nilai tradisional dan menentang perubahan radikal.
+   - Ciri: Penekanan pada stabilitas, tradisi, dan perubahan bertahap.
+   - Contoh: Artikel yang mengadvokasi kebijakan ekonomi pasar bebas atau nilai-nilai keluarga tradisional.
+
+3. **Liberal**
+   - Definisi: Mendukung kebebasan individu, demokrasi, dan perubahan sosial moderat.
+   - Ciri: Penekanan pada hak-hak sipil, kebebasan pribadi, dan peran pemerintah dalam kesejahteraan sosial.
+   - Contoh: Dokumen yang membahas pentingnya kebebasan pers atau hak-hak minoritas.
+
+4. **Libertarian**
+   - Definisi: Menekankan kebebasan individu dan pembatasan kekuasaan pemerintah.
+   - Ciri: Fokus pada pasar bebas, pengurangan regulasi, dan perlindungan kebebasan pribadi.
+   - Contoh: Esai yang mengkritik kebijakan pemerintah yang dianggap terlalu intervensionis.
+
+5. **Sosialis**
+   - Definisi: Mendukung kepemilikan kolektif atau kontrol negara atas produksi dan distribusi.
+   - Ciri: Penekanan pada kesetaraan ekonomi, kesejahteraan sosial, dan redistribusi kekayaan.
+   - Contoh: Artikel yang mengadvokasi sistem kesehatan universal atau pendidikan gratis.
+
+6. **Komunis**
+   - Definisi: Mendukung penghapusan kelas sosial dan kepemilikan pribadi atas alat produksi.
+   - Ciri: Fokus pada revolusi proletariat dan pembentukan masyarakat tanpa kelas.
+   - Contoh: Dokumen yang menganalisis teori Marxis atau sejarah gerakan komunis.
+
+7. **Anarkis**
+   - Definisi: Menentang otoritas negara dan mendukung organisasi masyarakat tanpa pemerintah.
+   - Ciri: Penekanan pada organisasi sukarela dan penghapusan hierarki.
+   - Contoh: Esai yang membahas konsep masyarakat tanpa negara atau kritik terhadap institusi pemerintah.
+
+8. **Kapitalis**
+   - Definisi: Mendukung kepemilikan pribadi atas alat produksi dan sistem ekonomi berbasis pasar.
+   - Ciri: Penekanan pada persaingan bebas, hak milik pribadi, dan peran minimal pemerintah dalam ekonomi.
+   - Contoh: Analisis yang mendukung deregulasi industri atau pengurangan pajak untuk bisnis.
+
+9. **Environmentalis**
+   - Definisi: Fokus pada perlindungan lingkungan dan keberlanjutan ekologis.
+   - Ciri: Penekanan pada konservasi, energi terbarukan, dan kebijakan ramah lingkungan.
+   - Contoh: Laporan tentang dampak perubahan iklim atau strategi untuk mengurangi polusi.
+
+10. **Nasionalis**
+    - Definisi: Menekankan identitas dan kepentingan nasional di atas kepentingan global atau individual.
+    - Ciri: Fokus pada kedaulatan negara, proteksionisme ekonomi, dan kebanggaan nasional.
+    - Contoh: Artikel yang mendukung kebijakan imigrasi ketat atau promosi budaya nasional.
+
+11. **Globalis**
+    - Definisi: Mendukung integrasi ekonomi dan politik internasional.
+    - Ciri: Penekanan pada kerjasama internasional, perdagangan bebas, dan institusi global.
+    - Contoh: Dokumen yang membahas manfaat perjanjian perdagangan internasional atau organisasi seperti PBB.
+
+12. **Centris**
+    - Definisi: Mengambil posisi moderat antara ideologi kiri dan kanan.
+    - Ciri: Penekanan pada kompromi, pragmatisme, dan kebijakan berbasis bukti.
+    - Contoh: Analisis yang menyarankan pendekatan seimbang dalam kebijakan ekonomi atau sosial.
+
+13. **Populis**
+    - Definisi: Menekankan kepentingan "rakyat biasa" melawan "elit" yang berkuasa.
+    - Ciri: Retorika anti-establishment, simplikasi isu kompleks, dan seruan langsung kepada massa.
+    - Contoh: Pidato politik yang mengkritik "elit" atau menjanjikan perubahan radikal untuk "rakyat".
+
+14. **Teknokrat**
+    - Definisi: Mendukung pemerintahan oleh ahli teknis dan ilmuwan.
+    - Ciri: Penekanan pada kebijakan berbasis data, efisiensi, dan solusi teknis untuk masalah sosial.
+    - Contoh: Proposal kebijakan yang mengandalkan analisis data besar untuk pengambilan keputusan pemerintah.
 
 ## Editor Rekomendasi
 
