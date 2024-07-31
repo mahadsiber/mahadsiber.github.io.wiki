@@ -80,6 +80,77 @@ Kesimpulan dari penelitian ini adalah bahwa AI memiliki potensi besar untuk meni
 ```
 </details>
 
+<details>
+  <summary>Templat Dokumen</summary>
+
+```markdown
+---
+title: ""
+authors:
+  - name: ""
+    affiliation: ""
+  - name: ""
+    affiliation: ""
+journal: ""
+volume: 
+issue: 
+pages: ""
+year: 
+doi: ""
+keywords:
+  - ""
+abstract: ""
+sentiment: ""
+ideology: ""
+philosophical_views: ""
+thought_streams:
+  - ""
+study_fields:
+  - ""
+related_articles:
+  - title: ""
+    doi: ""
+document_type: ""
+document_authors:
+  - name: ""
+    affiliation: ""
+  - name: ""
+    affiliation: ""
+---
+
+# Judul
+
+## Abstrak
+
+Abstrak.
+
+## 1. Pendahuluan
+
+Pendahuluan.
+
+## 2. Metodologi
+
+Metodologi.
+
+## 3. Hasil
+
+Hasil.
+
+## 4. Diskusi
+
+Diskusi.
+
+## 5. Kesimpulan
+
+Kesimpulan.
+
+## Referensi
+
+1. APA style
+2. APA style
+```
+</details>
+
 ## Metadata
 
 Metadata disusun untuk memastikan bahwa dokumen memiliki informasi yang lengkap dan terstruktur, demi memudahkan pengelolaan dan pencarian dalam basis data atau sistem AI.
