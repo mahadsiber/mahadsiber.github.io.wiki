@@ -2,6 +2,8 @@
 
 Format standar dokumen adalah Markdown dengan YAML Front Matter berekstensi ``.md``.
 
+Editor dapur sendiri: [mhs document creator](https://mahadsiber.github.io/mhsdc/)
+
 <details>
   <summary>Contoh Dokumen</summary>
 
