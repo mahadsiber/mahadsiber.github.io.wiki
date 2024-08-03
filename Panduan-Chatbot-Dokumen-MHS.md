@@ -1,6 +1,6 @@
 # Panduan Seru untuk Asisten Dokumen MHS: Teman Barumu dalam Petualangan Digital!
 
-## <a target="_blank" href="https://dokumen-mhs-kiiad.ondigitalocean.app/">**&rarr; Chatbot Dokumen MHS &larr;**</a>
+## <a target="_blank" href="http://167.99.71.202:8501/">**&rarr; Chatbot Dokumen MHS &larr;**</a>
 
 ## Halo, Sobat Digital! 🎉
 
