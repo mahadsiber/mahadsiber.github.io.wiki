@@ -2,7 +2,11 @@
 
 Format standar dokumen adalah Markdown dengan YAML Front Matter berekstensi ``.md``.
 
-Editor dapur sendiri: [mhs document creator](https://mahadsiber.github.io/mhsdc/)
+Editor dapur sendiri:
+
+1. [MHS Document Creator](https://mahadsiber.github.io/mhsdc/)
+
+2. [MHS Document Processor](http://167.99.71.202:8000/)
 
 <details>
   <summary>Contoh Dokumen</summary>
@@ -10,43 +14,23 @@ Editor dapur sendiri: [mhs document creator](https://mahadsiber.github.io/mhsdc/
 ```markdown
 ---
 title: "Pengaruh Kecerdasan Buatan dalam Industri Manufaktur"
-authors:
-  - name: "John Doe"
-    affiliation: "Department of Computer Science, University of Example"
-  - name: "Jane Smith"
-    affiliation: "School of Engineering, Example University"
+authors: "John Doe (Department of Computer Science - University of Example), Jane Smith (School of Engineering - Example University)"
 journal: "Journal of Artificial Intelligence Research"
 volume: 50
 issue: 3
 pages: "123-145"
 year: 2023
 doi: "10.1613/jair.12345"
-keywords:
-  - "Kecerdasan Buatan"
-  - "Industri Manufaktur"
-  - "Pembelajaran Mesin"
-  - "Optimasi Produksi"
+keywords: "Kecerdasan Buatan, Industri Manufaktur, Pembelajaran Mesin, Optimasi Produksi"
 abstract: "Artikel ini mengeksplorasi penggunaan kecerdasan buatan dalam industri manufaktur, dengan fokus pada penerapan pembelajaran mesin untuk optimasi produksi. Kami mengulas berbagai studi kasus dan menunjukkan bagaimana AI dapat meningkatkan efisiensi dan kualitas produksi."
 sentiment: "Positif"
 ideology: "Progresif"
 philosophical_views: "Utilitarianisme"
-thought_streams:
-  - "Teknologi"
-  - "Ekonomi"
-study_fields:
-  - "Ilmu Komputer"
-  - "Teknik Industri"
-related_articles:
-  - title: "AI in Healthcare: A New Era of Medical Innovation"
-    doi: "10.1613/jair.12346"
-  - title: "The Ethical Implications of AI in Society"
-    doi: "10.1613/jair.12347"
+thought_streams: "Teknologi, Ekonomi"
+study_fields: "Ilmu Komputer, Teknik Industri"
+related_articles: "AI in Healthcare: A New Era of Medical Innovation (doi: 10.1613/jair.12346), The Ethical Implications of AI in Society (doi: 10.1613/jair.12347)"
 document_type: "Artikel Ilmiah"
-document_authors:
-  - name: "Alice Johnson"
-    affiliation: "Kali Opak Cyber Culture Institute"
-  - name: "Bob Brown"
-    affiliation: "Kali Opak Cyber Culture Institute"
+document_authors: "Alice Johnson (Kali Opak Cyber Culture Institute), Bob Brown (Kali Opak Cyber Culture Institute)"
 ---
 
 # Pengaruh Kecerdasan Buatan dalam Industri Manufaktur
@@ -88,36 +72,24 @@ Kesimpulan dari penelitian ini adalah bahwa AI memiliki potensi besar untuk meni
 ```markdown
 ---
 title: ""
-authors:
-  - name: ""
-    affiliation: ""
-  - name: ""
-    affiliation: ""
+authors: ""
 journal: ""
 volume: 
 issue: 
 pages: ""
 year: 
 doi: ""
-keywords:
-  - ""
+keywords: ""
 abstract: ""
 sentiment: ""
 ideology: ""
 philosophical_views: ""
-thought_streams:
-  - ""
-study_fields:
-  - ""
-related_articles:
-  - title: ""
-    doi: ""
+thought_streams: ""
+study_fields: ""
+related_articles: ""
 document_type: ""
-document_authors:
-  - name: ""
-    affiliation: ""
-  - name: ""
-    affiliation: ""
+document_authors: ""
+
 ---
 
 # Judul
@@ -598,17 +570,5 @@ Metadata disusun untuk memastikan bahwa dokumen memiliki informasi yang lengkap 
 
 </details>
 
-## Editor Rekomendasi
-
-Ada banyak editor markdown gratis, seperti Typora, Marktext, dst. Tapi kita harus memakai editor yang menampilkan raw format markdown untuk mencegah kesalahan dalam pemformatan teks.
-
-Editor yg menampilkan raw format antara lain:
-
-1. [stackedit.io](https://stackedit.io/)
-
-2. [telegra.ph](https://telegra.ph/) 
-
-3. [simplenote](https://simplenote.com/)
-
 ---
-Dokumen ini diperbarui 30 Juli 2027 / 24 Muharram 1446.
+Dokumen ini diperbarui 5 Agustus 2027 / 30 Muharram 1446.
