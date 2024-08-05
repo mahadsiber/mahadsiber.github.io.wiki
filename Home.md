@@ -17,6 +17,8 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
    
 7. [[Referensi Mata Kuliah]]
 
+8. [[Belajar Prompting]]
+
 
 #### Referensi Eksternal:
 
