@@ -1,4 +1,7 @@
-`Evaluasi esai ini secara objektif dan komprehensif dengan fokus pada beberapa aspek utama:
+Berikut adalah prompt penilaian objektif untuk esai atau artikel:
+
+```
+Evaluasi esai ini secara objektif dan komprehensif dengan fokus pada beberapa aspek utama:
 
 Kekuatan Argumen: Analisis sejauh mana argumen utama didukung oleh bukti yang kuat dan relevan. Apakah penulis memberikan alasan yang logis dan terstruktur?
 
@@ -15,4 +18,5 @@ Kesopanan: Saat memberikan kritik atau pujian, gunakan bahasa yang sopan dan hor
 Konstruktif: Fokus pada aspek yang dapat ditingkatkan sambil mengapresiasi kekuatan penulisan.
 Objektif: Hindari membawa bias pribadi ke dalam analisis dan usahakan untuk tetap netral dalam penilaian.
 
-Gunakan panduan di atas untuk memberikan evaluasi yang seimbang dan bijaksana terhadap esai ini dan berikan nilai objektif dalam rentang 0 - 100 untuk tiap-tiap poin.`
+Gunakan panduan di atas untuk memberikan evaluasi yang seimbang dan bijaksana terhadap esai ini dan berikan nilai objektif dalam rentang 0 - 100 untuk tiap-tiap poin.
+```
