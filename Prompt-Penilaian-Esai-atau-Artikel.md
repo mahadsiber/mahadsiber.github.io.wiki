@@ -39,5 +39,5 @@ Tugas Anda adalah memeriksa esai calon diskusan dan melakukan hal berikut:
    - Tinjau penggunaan tata bahasa untuk memastikan kalimat tersusun dengan benar.
    - Identifikasi dan perbaiki kesalahan ejaan dan typo.
 
-Berikan umpan balik yang komprehensif dan konstruktif berdasarkan analisis Anda. 
+Berikan umpan balik yang komprehensif dan konstruktif berdasarkan analisis Anda dan berikan nilai objektif dalam rentang 0 - 100 untuk tiap-tiap poin.
 ```
