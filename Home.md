@@ -11,14 +11,26 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 2. [[Sistem Halaqah Syumuliyah Islamiyah]]
    
-5. [[Tata Acara Halaqah Syumuliyah Islamiyah]]
+3. [[Tata Acara Halaqah Syumuliyah Islamiyah]]
 
-6. [[Standarisasi Format Dokumen MHS]]
+4. [[Standarisasi Format Dokumen MHS]]
+
+5. [[Prompt Penilaian Esai dan Pemeriksaan Dokumen]]
+
+6. [[Panduan Chatbot Dokumen MHS]]
    
 7. [[Referensi Mata Kuliah]]
 
-8. [[Belajar Prompting]]
+8. [[Belajar Prompting Tingkat Mahir]]
 
+
+#### Tools:
+
+1. [MHS Document Creator](https://mahadsiber.github.io/mhsdc/) - membuat dokumen standar secara manual
+
+2. [MHS Text Annotation](https://mahadsiber.github.io/anotasi/) - membuat dokumen standar dengan bantuan anotator
+
+3. [MHS Document Assistant AI](http://167.99.71.202:8501/)
 
 #### Referensi Eksternal:
 
@@ -28,4 +40,4 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 
 ---
-Dokumen ini diperbarui 30 Juli 2027 / 24 Muharram 1446.
+Dokumen ini diperbarui 9 Agustus 2024 / 9 Safar 1446.
