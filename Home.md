@@ -30,7 +30,7 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 2. [MHS Text Annotation](https://mahadsiber.github.io/anotasi/) - membuat dokumen standar dengan bantuan anotator
 
-3. [MHS Document Assistant AI](http://167.99.71.202:8501/)
+3. [MHS Document AI](http://mahadsiber.my.id:8051/)
 
 #### Referensi Eksternal:
 
@@ -40,4 +40,4 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 
 ---
-Dokumen ini diperbarui 9 Agustus 2024 / 9 Safar 1446.
+Dokumen ini diperbarui 13 Agustus 2024.
