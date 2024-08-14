@@ -13,6 +13,8 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
    
 3. [[Tata Acara Halaqah Syumuliyah Islamiyah]]
 
+4. [[Panduan HSI Submission Form]]
+
 4. [[Standarisasi Format Dokumen MHS]]
 
 5. [[Prompt Penilaian Esai dan Pemeriksaan Dokumen]]
@@ -43,4 +45,4 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 
 ---
-Dokumen ini diperbarui 13 Agustus 2024.
+Dokumen ini diperbarui 15 Agustus 2024.
