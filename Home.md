@@ -15,15 +15,15 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 4. [[Panduan HSI Submission Form]]
 
-4. [[Standarisasi Format Dokumen MHS]]
+5. [[Standarisasi Format Dokumen MHS]]
 
-5. [[Prompt Penilaian Esai dan Pemeriksaan Dokumen]]
+6. [[Prompt Penilaian Esai dan Pemeriksaan Dokumen]]
 
-6. [[Panduan Chatbot Dokumen MHS]]
+7. [[Panduan Chatbot Dokumen MHS]]
    
-7. [[Referensi Mata Kuliah]]
+8. [[Referensi Mata Kuliah]]
 
-8. [[Belajar Prompting]]
+9. [[Belajar Prompting]]
 
 
 #### Tools:
