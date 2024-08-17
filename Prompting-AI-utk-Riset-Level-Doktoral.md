@@ -1,4 +1,4 @@
-# Prompting AI utk Riset Level Doktoral
+# Prompting AI untuk Riset Level Doktoral
 
 Untuk riset level doktoral, prompting AI dirancang untuk memancing pemikiran kritis, analisis mendalam, dan interpretasi kompleks dari berbagai data atau fenomena.
 
