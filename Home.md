@@ -1,16 +1,17 @@
-**Ma'had Al-Hadlarah As-Siberniyah** adalah lembaga kajian dan pendidikan Islami yang berfungsi sebagai ruang bersama kerja-kerja analisis, rekomendasi, dan advokasi kebijakan, etika, dan tata kelola teknologi baru (_emerging tech_).
+# Ma'had Al-Hadlarah As-Siberniyah
+
+Ma'had Al-Hadlarah As-Siberniyah adalah lembaga kajian dan pendidikan Islami yang berfungsi sebagai ruang bersama kerja-kerja analisis, rekomendasi, dan advokasi kebijakan, etika, dan tata kelola teknologi baru (_emerging tech_).
 
 Alamat: [Pondok Pesantren Kali Opak Piyungan Yogyakarta](https://maps.app.goo.gl/h9FK69uaM7BX7JWa9)
 
 Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
-
-#### Sumber Daya:
+## Sumber Daya
 
 1. [[SSOT MHS]]
 
 2. [[Sistem Halaqah Syumuliyah Islamiyah]]
-   
+
 3. [[Tata Acara Halaqah Syumuliyah Islamiyah]]
 
 4. [[Panduan HSI Submission Form]]
@@ -20,15 +21,16 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 6. [[Prompt Penilaian Esai dan Pemeriksaan Dokumen]]
 
 7. [[Panduan Chatbot Dokumen MHS]]
-   
+
 8. [[Referensi Mata Kuliah]]
 
-9. [[Belajar Prompting]]
+9. [[Teori Teknologi Emergen]]
 
-10. [[Prompting AI utk Riset Level Doktoral]] 
+10. [[Belajar Prompting]]
 
+11. [[Prompting AI utk Riset Level Doktoral]]
 
-#### Tools:
+## Tools
 
 1. [MHS Document Creator](https://mahadsiber.github.io/mhsdc/) - membuat dokumen standar secara manual
 
@@ -40,13 +42,12 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 5. [MHS Research Assistant](http://mahadsiber.my.id:7777/) - chatbot riset
 
-
-#### Referensi Eksternal:
+## Referensi Eksternal
 
 1. [[Pedoman Bahtsul Masail NU]]
 
 2. [[Panduan Komprehensif Kerangka Diskusi Objektif]]
 
-
 ---
-Dokumen ini diperbarui 18 Agustus 2024.
+
+Dokumen ini diperbarui 19 Agustus 2024.
