@@ -25,6 +25,8 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 9. [[Belajar Prompting]]
 
+10. [[Prompting AI utk Riset Level Doktoral]] 
+
 
 #### Tools:
 
@@ -34,7 +36,9 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 3. [MHS Document AI](http://mahadsiber.my.id:8051/) - chatbot dokumen
 
-4. [HSI Platform](http://mahadsiber.my.id:8053/) - platform diskusi objektif tertulis
+4. [HSI Platform](https://halaqah.mahadsiber.my.id) - platform diskusi objektif tertulis
+
+5. [MHS Research Assistant](http://mahadsiber.my.id:7777/) - chatbot riset
 
 
 #### Referensi Eksternal:
@@ -45,4 +49,4 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 
 ---
-Dokumen ini diperbarui 15 Agustus 2024.
+Dokumen ini diperbarui 18 Agustus 2024.
