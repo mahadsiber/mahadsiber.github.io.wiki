@@ -130,13 +130,17 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 
 * Ide: Perkembangan teknologi menentukan perubahan sosial dan struktur ekonomi masyarakat.
 
+* Penjelasan: Teori ini menyatakan bahwa perkembangan teknologi adalah faktor utama yang mendorong perubahan sosial dan ekonomi dalam masyarakat. Marx berpendapat bahwa inovasi teknologi, terutama dalam alat-alat produksi, secara fundamental mengubah cara masyarakat bekerja dan berinteraksi. Dalam konteks teknologi emergen, teori ini menunjukkan bahwa munculnya teknologi baru akan secara langsung mempengaruhi struktur sosial, ekonomi, dan politik masyarakat.
+
 ### 2.2. "Theory of the Leisure Class" (Teori Kelas Santai)
 
-* Pencetus: Thorstein Veblen
+* Pencetus: Thorstein Veble
 
 * Tahun: 1898
 
 * Ide: Konsumsi berlebihan dan penggunaan teknologi sebagai simbol status sosial.
+
+* Penjelasan: Veblen mengamati bahwa kelas atas menggunakan konsumsi berlebihan dan teknologi sebagai simbol status sosial. Dalam konteks teknologi emergen, teori ini relevan karena menjelaskan bagaimana adopsi awal teknologi baru sering kali didorong oleh keinginan untuk menunjukkan status sosial, bukan hanya karena kegunaan praktisnya.
 
 ### 2.3. "Social Exchange Theory" (Teori Pertukaran Sosial)
 
@@ -146,6 +150,8 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 
 * Ide: Interaksi sosial didasarkan pada pertukaran sumber daya material dan non-material.
 
+* Penjelasan: Teori ini menjelaskan bahwa interaksi sosial didasarkan pada pertukaran sumber daya, baik material maupun non-material. Dalam konteks teknologi emergen, teori ini dapat menjelaskan bagaimana individu dan organisasi memutuskan untuk mengadopsi teknologi baru berdasarkan analisis biaya dan manfaat, serta bagaimana teknologi baru dapat mengubah dinamika pertukaran sosial.
+
 ### 2.4. "Socio-technical Systems Theory" (Teori Sistem Sosio-teknis)
 
 * Pencetus: Eric Trist dan Fred Emery
@@ -153,6 +159,8 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 * Tahun: 1960
 
 * Ide: Optimalisasi kinerja organisasi memerlukan integrasi antara sistem sosial dan teknologi.
+  
+* Penjelasan: Teori ini menekankan pentingnya integrasi antara sistem sosial dan teknologi untuk mengoptimalkan kinerja organisasi. Dalam konteks teknologi emergen, teori ini menunjukkan bahwa keberhasilan implementasi teknologi baru tidak hanya tergantung pada kecanggihan teknologinya, tetapi juga pada bagaimana teknologi tersebut diintegrasikan dengan sistem sosial dan organisasi yang ada.
 
 ### 2.5. "Media Ecology" (Ekologi Media)
 
@@ -161,6 +169,8 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 * Tahun: 1964
 
 * Ide: Media komunikasi membentuk persepsi dan organisasi masyarakat.
+
+* Penjelasan: McLuhan berpendapat bahwa media komunikasi membentuk persepsi dan organisasi masyarakat. Teori ini sangat relevan dalam konteks teknologi emergen, terutama dalam era digital, di mana teknologi komunikasi baru secara signifikan mengubah cara kita memperoleh informasi, berkomunikasi, dan berinteraksi dalam masyarakat.
 
 ## 3. Periode Modern Awal (1970-1990an)
 
@@ -172,6 +182,8 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 
 * Ide: Transisi dari ekonomi berbasis manufaktur ke ekonomi berbasis jasa dan informasi.
 
+* Penjelasan: Dalam konteks teknologi emergen, konsep masyarakat pasca-industri Bell sangat relevan. Transisi ke ekonomi berbasis jasa dan informasi telah dipercepat oleh kemunculan teknologi digital, kecerdasan buatan, dan otomatisasi. Teknologi-teknologi ini mengubah sifat pekerjaan, menciptakan industri baru berbasis pengetahuan, dan meningkatkan pentingnya modal intelektual. Kita melihat pergeseran dari produksi barang fisik ke penciptaan dan manipulasi informasi dan data, dengan teknologi emergen seperti big data, cloud computing, dan Internet of Things (IoT) menjadi pendorong utama perubahan ini.
+
 ### 3.2. "Actor-Network Theory" (ANT) (Teori Aktor-Jaringan)
 
 * Pencetus: Bruno Latour, Michel Callon, John Law
@@ -179,6 +191,8 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 * Tahun: 1980an
 
 * Ide: Jaringan kompleks antara manusia dan non-manusia dalam pembentukan fenomena sosial dan teknologi.
+
+* Penjelasan: ANT menawarkan kerangka kerja yang berharga untuk memahami teknologi emergen dengan menekankan interkoneksi kompleks antara elemen manusia dan non-manusia. Dalam era teknologi seperti IoT, kecerdasan buatan, dan robotika, batas antara manusia dan mesin semakin kabur. ANT membantu kita memahami bagaimana teknologi-teknologi ini tidak hanya menjadi alat pasif, tetapi juga aktor aktif yang membentuk interaksi sosial, proses pengambilan keputusan, dan bahkan struktur organisasi. Pendekatan ini sangat berguna dalam menganalisis dampak dan implikasi etis dari teknologi emergen dalam konteks sosio-teknis yang lebih luas.
 
 ### 3.3. "Reflection-in-Action" (Refleksi-dalam-Tindakan)
 
@@ -188,6 +202,8 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 
 * Ide: Praktisi profesional belajar melalui refleksi atas pengalaman mereka saat bertindak.
 
+* Penjelasan: Konsep Schön tentang refleksi-dalam-tindakan sangat penting dalam pengembangan dan implementasi teknologi emergen. Dengan cepatnya perkembangan teknologi seperti kecerdasan buatan, blockchain, atau nanoteknologi, para praktisi harus terus-menerus belajar dan beradaptasi. Pendekatan reflektif ini memungkinkan pengembang, desainer, dan pengguna teknologi untuk secara kritis mengevaluasi keputusan mereka saat bekerja, menyesuaikan strategi mereka secara real-time, dan mengintegrasikan wawasan baru ke dalam praktik mereka. Ini sangat penting dalam menangani tantangan etis dan praktis yang muncul dari teknologi baru dan cepat berkembang.
+
 ### 3.4. "Critical Theory of Technology" (Teori Kritis Teknologi)
 
 * Pencetus: Andrew Feenberg
@@ -196,6 +212,8 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 
 * Ide: Teknologi tidak netral dan dipengaruhi oleh nilai-nilai sosial dan politik.
 
+* Penjelasan: Teori Feenberg sangat relevan dalam memahami teknologi emergen, yang sering dipresentasikan sebagai solusi netral untuk masalah sosial. Pendekatan kritis ini mengingatkan kita bahwa pengembangan dan penerapan teknologi seperti kecerdasan buatan, teknologi blockchain, atau rekayasa genetika dipengaruhi oleh, dan pada gilirannya mempengaruhi, struktur kekuasaan yang ada dan nilai-nilai sosial. Ini mendorong kita untuk mempertimbangkan siapa yang mendapat manfaat dari teknologi tertentu, siapa yang mungkin dirugikan, dan bagaimana desain dan implementasinya dapat mencerminkan dan memperkuat ketidaksetaraan yang ada atau menciptakan yang baru.
+
 ### 3.5. "Innovation Systems" (Sistem Inovasi)
 
 * Pencetus: Jan Fagerberg, David C. Mowery, Richard R. Nelson
@@ -203,6 +221,8 @@ Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 * Tahun: 1995
 
 * Ide: Inovasi teknologi adalah hasil interaksi kompleks antara berbagai aktor dan institusi.
+
+* Penjelasan: Konsep sistem inovasi sangat relevan dalam memahami perkembangan teknologi emergen. Ini menekankan bahwa inovasi teknologi tidak terjadi dalam isolasi, tetapi merupakan hasil dari interaksi kompleks antara berbagai aktor termasuk perusahaan, universitas, lembaga penelitian, pembuat kebijakan, dan pengguna. Dalam konteks teknologi emergen seperti kecerdasan buatan, nanoteknologi, atau bioteknologi, pendekatan sistem inovasi membantu menjelaskan mengapa beberapa negara atau wilayah lebih sukses dalam mengembangkan dan mengadopsi teknologi tertentu. Ini juga menyoroti pentingnya kebijakan yang mendukung, investasi dalam penelitian dan pengembangan, dan kolaborasi lintas sektor dalam mendorong kemajuan teknologi.
 
 ## 4. Periode Modern Akhir (1990an-2010an)
 
