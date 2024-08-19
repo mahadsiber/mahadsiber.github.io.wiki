@@ -55,250 +55,328 @@ Mata kuliah ini akan dijalankan selama satu semester dengan jadwal pertemuan min
 
 Berikut adalah rencana umum pertemuan dan topik-topik yang akan dibahas:
 
-* Minggu 1-2: Pengenalan dan Teori Klasik
-  
-  * Pengantar mata kuliah dan struktur teori-teori teknologi klasik.
-  
-  * Teori Evolusi Teknologi, Determinisme Teknologi, Ekologi Media.
+* Minggu 1-2: Pengenalan dan Teori Klasik (1850-1960an)
 
-* Minggu 3-4: Teori Modern Awal
+  * Pengantar mata kuliah dan struktur teori-teori teknologi.
+  * Determinisme Teknologi (Karl Marx, 1850an)
+  * Theory of the Leisure Class (Thorstein Veblen, 1898)
+  * Social Exchange Theory (George Homans, 1958)
+  * Socio-technical Systems Theory (Eric Trist dan Fred Emery, 1960)
+  * Media Ecology (Marshall McLuhan, 1964)
 
-  * Infrastruktur Global, Aktor-Jaringan, Kritis Teknologi.
+* Minggu 3-4: Teori Modern Awal (1970-1980an)
 
-  * Tata Kelola Teknologi, Teknologi Responsif.
+  * Post-Industrial Society (Daniel Bell, 1973)
+  * Autonomous Technology (Langdon Winner, 1977)
+  * Software Psychology (Ben Shneiderman, 1980)
+  * Actor-Network Theory (Bruno Latour, Michel Callon, John Law, 1980an)
+  * Reflection-in-Action (Donald Schön, 1983)
 
-* Minggu 5-6: Teori Modern Akhir
+* Minggu 5-6: Teori Modern Lanjut (1980an-1990an)
 
-  * Ekonomi Jaringan, Teknologi dan Masyarakat, Pasar Dua Sisi.
+  * The Psychology of Everyday Things (Donald Norman, 1988)
+  * Critical Theory of Technology (Andrew Feenberg, 1991)
+  * The Electronic Eye (David Lyon, 1994)
+  * Innovation Systems (Jan Fagerberg, David C. Mowery, Richard R. Nelson, 1995)
+  * Network Society (Manuel Castells, 1996)
 
-  * Teknologi Fleksibel, Panopticon Digital, Ekonomi Platform, Teknologi dan Identitas.
+* Minggu 7-8: Teori Akhir Abad 20 dan Awal Abad 21 (1999-2008)
 
-* Minggu 7-8: Teori Kontemporer
+  * Information Rules (Carl Shapiro dan Hal Varian, 1999)
+  * Two-Sided Markets (Jean-Charles Rochet dan Jean Tirole, 2003)
+  * Machine Consciousness (Owen Holland, 2003)
+  * Transhumanism (Nick Bostrom, 2005)
+  * Innovation Ecosystems (Ron Adner, 2006)
+  * Artificial General Intelligence (AGI) (Ben Goertzel, 2007)
+  * Bitcoin: A Peer-to-Peer Electronic Cash System (Satoshi Nakamoto, 2008)
 
-  * Blockchain dan Desentralisasi, Revolusi Industri 4.0, Kapitalisme Pengawasan.
+* Minggu 9-10: Teori Kontemporer Awal (2008-2015)
 
-  * Kerentanan Teknologi, Kecerdasan Buatan Umum, Teknologi Autonomi, Kesadaran Mesin.
+  * Sustainability by Design (John Ehrenfeld, 2008)
+  * Alone Together (Sherry Turkle, 2011)
+  * The Relevance of Algorithms (Tarleton Gillespie, 2014)
+  * Big Other (Shoshana Zuboff, 2015)
+  * The Fourth Industrial Revolution (Klaus Schwab, 2015)
 
-* Minggu 9-10: Topik Khusus dan Diskusi
+* Minggu 11-12: Teori Kontemporer Terkini (2016-sekarang)
 
-  * Pengawasan dan Privasi, Interaksi Manusia-Komputer.
+  * Data-Driven Decision-Making (Erik Brynjolfsson, 2016)
+  * Platform Revolution (Marshall W. Van Alstyne, Geoffrey G. Parker, Sangeet Paul Choudary, 2016)
+  * Surveillance Capitalism (Shoshana Zuboff, 2019)
+  * Automated Media (Mark Andrejevic, 2020)
 
-  * Teknologi Peningkatan Manusia, Ekosistem Inovasi, Desain Teknologi, Keberlanjutan.
+* Minggu 13: Diskusi dan Analisis
 
-  * Algoritma Sosial dan isu-isu kontemporer.
+  * Implikasi teori-teori terhadap kebijakan teknologi
+  * Relevansi teori dalam konteks masa depan teknologi emergen
+  * Diskusi tentang tren terbaru dalam teori teknologi
 
-* Minggu 11-12: Diskusi dan Analisis Akhir
+* Minggu 14: Kesimpulan dan Evaluasi
 
-  * Implikasi teori-teori terhadap kebijakan teknologi.
-
-  * Relevansi teori dalam konteks masa depan teknologi emergen.
-
-* Minggu 13-14: Kesimpulan dan Evaluasi
-
-  * Rangkuman materi, diskusi akhir.
-
-  * Persiapan untuk ujian akhir dan penyerahan proyek akhir.
+  * Rangkuman materi dan diskusi akhir
+  * Persiapan untuk ujian akhir dan penyerahan proyek akhir
   
 ### 1.4. Referensi
 
-* Marx, K. (1964). Theories of surplus value. Lawrence & Wishart.
+* in progress
 
-* McLuhan, M. (1964). Understanding media: The extensions of man. McGraw-Hill.
+## 2. Periode Klasik (1850-1960an)
 
-* Nakamoto, S. (2013). Bitcoin: A peer-to-peer electronic cash system. Retrieved from <https://bitcoin.org/bitcoin.pdf>
+### 2.1. "Technological Determinism" (Determinisme Teknologi)
 
-* Latour, B., Callon, M., & Law, J. (1980s). Technology and society: Studies in sociology of science and technology. Sage Publications.
+* Pencetus: Karl Marx
 
-* Veblen, T. (1898). The theory of the leisure class: An economic study of institutions. Macmillan.
+* Tahun: 1850an
 
-## 2. Periode Klasik (1890-1960an)
+* Ide: Perkembangan teknologi menentukan perubahan sosial dan struktur ekonomi masyarakat.
 
-### 2.1. Teori Evolusi Teknologi
+### 2.2. "Theory of the Leisure Class" (Teori Kelas Santai)
 
-* Pencetus dan tahun: Thorstein Veblen, 1898
-* Konsep dan dampak
-* Referensi: Veblen, T. (1898). The theory of the leisure class: An economic study of institutions. Macmillan.
+* Pencetus: Thorstein Veblen
 
-### 2.2. Teori Determinisme Teknologi
+* Tahun: 1898
 
-* Pencetus dan tahun: Karl Marx, 1960-an
-* Konsep dan penerapan
-* Referensi: Marx, K. (1964). Theories of surplus value. Lawrence & Wishart
+* Ide: Konsumsi berlebihan dan penggunaan teknologi sebagai simbol status sosial.
 
-### 2.3. Teori Ekologi Media
+### 2.3. "Social Exchange Theory" (Teori Pertukaran Sosial)
 
-* Pencetus dan tahun: Marshall McLuhan, 1964
-* Konsep dan relevansi
-* Referensi: McLuhan, M. (1964). Understanding media: The extensions of man. McGraw-Hill.
+* Pencetus: George Homans
 
-### 2.4. Teori Pertukaran Sosial
+* Tahun: 1958
 
-* Pencetus dan tahun: George Homans, 1961
-* Konsep dan aplikasi
-* Referensi: Homans, G. C. (1961). Social behavior: Its elementary forms. Harcourt Brace.
+* Ide: Interaksi sosial didasarkan pada pertukaran sumber daya material dan non-material.
 
-### 2.5. Teori Sosioteknologi
+### 2.4. "Socio-technical Systems Theory" (Teori Sistem Sosio-teknis)
 
-* Pencetus dan tahun: Eric Trist dan Fred Emery, 1960-an
-* Konsep dan pengaruh
-* Referensi: Trist, E., & Emery, F. E. (1960). Socio-technical systems. In C. W. Churchman & M. B. Verhulst (Eds.), Management science (pp. 122-148). Pergamon Press.
+* Pencetus: Eric Trist dan Fred Emery
+
+* Tahun: 1960
+
+* Ide: Optimalisasi kinerja organisasi memerlukan integrasi antara sistem sosial dan teknologi.
+
+### 2.5. "Media Ecology" (Ekologi Media)
+
+* Pencetus: Marshall McLuhan
+
+* Tahun: 1964
+
+* Ide: Media komunikasi membentuk persepsi dan organisasi masyarakat.
 
 ## 3. Periode Modern Awal (1970-1990an)
 
-### 3.1. Teori Infrastruktur Global
+### 3.1. "Post-Industrial Society" (Masyarakat Pasca-Industri)
 
-* Pencetus dan tahun: Brian Larkin, 1960-an
-* Konsep dan dampak
-* Referensi: Larkin, B. (2013). The politics and poetics of infrastructure. Annual Review of Anthropology, 42(1), 327-343. <https://doi.org/10.1146/annurev-anthro-092412-155522>
+* Pencetus: Daniel Bell
 
-### 3.2. Teori Aktor-Jaringan
+* Tahun: 1973
 
-* Pencetus dan tahun: Bruno Latour, Michel Callon, John Law, 1980-an
-* Konsep dan aplikasi
-* Referensi: Callon, M., Law, J., & Latour, B. (1986). Mapping the dynamics of science and technology: Sociology of science in the real world. Macmillan.
+* Ide: Transisi dari ekonomi berbasis manufaktur ke ekonomi berbasis jasa dan informasi.
 
-### 3.3. Teori Kritis Teknologi
+### 3.2. "Actor-Network Theory" (ANT) (Teori Aktor-Jaringan)
 
-* Pencetus dan tahun: Andrew Feenberg, 1991
-* Konsep dan penerapan
-* Referensi: Feenberg, A. (1991). Critical theory and technology. Oxford University Press.
+* Pencetus: Bruno Latour, Michel Callon, John Law
 
-### 3.4. Teori Tata Kelola Teknologi
+* Tahun: 1980an
 
-* Pencetus dan tahun: Jan Fagerberg, David C. Mowery, Richard R. Nelson, 1995
-* Konsep dan relevansi
-* Referensi: Fagerberg, J., Mowery, D. C., & Nelson, R. R. (Eds.). (1995). The Oxford handbook of innovation. Oxford University Press.
+* Ide: Jaringan kompleks antara manusia dan non-manusia dalam pembentukan fenomena sosial dan teknologi.
 
-### 3.5. Teori Teknologi Responsif
+### 3.3. "Reflection-in-Action" (Refleksi-dalam-Tindakan)
 
-* Pencetus dan tahun: Donald Schön, 1990-an
-* Konsep dan pengaruh
-* Referensi: Schön, D. A. (1990). The reflective practitioner: How professionals think in action. Basic Books.
+* Pencetus: Donald Schön
+
+* Tahun: 1983
+
+* Ide: Praktisi profesional belajar melalui refleksi atas pengalaman mereka saat bertindak.
+
+### 3.4. "Critical Theory of Technology" (Teori Kritis Teknologi)
+
+* Pencetus: Andrew Feenberg
+
+* Tahun: 1991
+
+* Ide: Teknologi tidak netral dan dipengaruhi oleh nilai-nilai sosial dan politik.
+
+### 3.5. "Innovation Systems" (Sistem Inovasi)
+
+* Pencetus: Jan Fagerberg, David C. Mowery, Richard R. Nelson
+
+* Tahun: 1995
+
+* Ide: Inovasi teknologi adalah hasil interaksi kompleks antara berbagai aktor dan institusi.
 
 ## 4. Periode Modern Akhir (1990an-2010an)
 
-### 4.1. Teori Ekonomi Jaringan
+### 4.1. "Network Society" (Masyarakat Jaringan)
 
-* Pencetus dan tahun: Carl Shapiro dan Hal Varian, 1999
-* Konsep dan penerapan
-* Referensi: Shapiro, C., & Varian, H. R. (1999). Information rules: A strategic guide to the network economy. Harvard Business Review Press.
+* Pencetus: Manuel Castells
 
-### 4.2. Teori Teknologi dan Masyarakat
+* Tahun: 1996
 
-* Pencetus dan tahun: Manuel Castells, 1996
-* Konsep dan relevansi
-* Referensi: Castells, M. (1996). The rise of the network society: The information age: Economy, society, and culture (Vol. I). Wiley-Blackwell.
+* Ide: Struktur sosial dan ekonomi diorganisir seputar jaringan informasi dan komunikasi.
 
-### 4.3. Teori Pasar Dua Sisi
+### 4.2. "Information Rules" (Aturan Informasi)
 
-* Pencetus dan tahun: Jean-Charles Rochet dan Jean Tirole, 2003
-* Konsep dan dampak
-* Referensi: Rochet, J.-C., & Tirole, J. (2003). Platform competition in two-sided markets. Journal of the European Economic Association, 1(4), 990-1029. <https://doi.org/10.1162/154247603322493212>
+* Pencetus: Carl Shapiro dan Hal Varian
 
-### 4.4. Teori Teknologi Fleksibel
+* Tahun: 1999
 
-* Pencetus dan tahun: Erik Brynjolfsson, 2000-an
-* Konsep dan pengaruh
-* Referensi: Brynjolfsson, E., & McElheran, K. (2016). The digital economy: Business models and strategies. MIT Sloan Management Review.
+* Ide: Prinsip ekonomi tradisional tetap berlaku dalam ekonomi informasi digital.
 
-### 4.5. Teori Panopticon Digital
+### 4.3. "Two-Sided Markets" (Pasar Dua Sisi)
 
-* Pencetus dan tahun: Shoshana Zuboff, 2004
-* Konsep dan aplikasi
-* Referensi: Zuboff, S. (2004). The age of the smart machine: The future of work and power. Basic Books.
+* Pencetus: Jean-Charles Rochet dan Jean Tirole
 
-### 4.6. Teori Ekonomi Platform
+* Tahun: 2003
 
-* Pencetus dan tahun: Marshall W. Van Alstyne, Geoffrey G. Parker, Sangeet Paul Choudary, 2010
-* Konsep dan relevansi
-* Referensi: Van Alstyne, M. W., Parker, G. G., & Choudary, S. P. (2016). Pipelines, platforms, and the new rules of strategy. Harvard Business Review, 94(3), 54-62.
+* Ide: Platform yang melayani dua kelompok pengguna berbeda dengan efek jaringan di antara keduanya.
 
-### 4.7. Teori Teknologi dan Identitas
+### 4.4. "Big Other" (Yang Lain yang Besar)
 
-* Pencetus dan tahun: Sherry Turkle, 2012
-* Konsep dan dampak
-* Referensi: Turkle, S. (2012). Alone together: Why we expect more from technology and less from each other. Basic Books.
+* Pencetus: Shoshana Zuboff
+
+* Tahun: 2015
+
+* Ide: Munculnya rezim pengawasan baru berbasis data dalam kapitalisme digital.
+
+### 4.5. "Data-Driven Decision-Making" (Pengambilan Keputusan Berbasis Data)
+
+* Pencetus: Erik Brynjolfsson
+
+* Tahun: 2016
+
+* Ide: Peningkatan kinerja organisasi melalui penggunaan data dan analitik dalam pengambilan keputusan.
+
+### 4.6. "Platform Revolution" (Revolusi Platform)
+
+* Pencetus: Marshall W. Van Alstyne, Geoffrey G. Parker, Sangeet Paul Choudary
+
+* Tahun: 2016
+
+* Ide: Platform digital mengubah dinamika industri dan menciptakan nilai melalui interaksi produsen dan konsumen.
+
+### 4.7. "Alone Together" (Sendiri Bersama)
+
+* Pencetus: Sherry Turkle
+
+* Tahun: 2011
+
+* Ide: Teknologi digital mengubah hubungan interpersonal dan konsep keintiman.
 
 ## 5. Periode Kontemporer (2010an-sekarang)
 
-### 5.1. Teori Blockchain dan Desentralisasi
+### 5.1. "Bitcoin: A Peer-to-Peer Electronic Cash System" (Bitcoin: Sistem Uang Elektronik Peer-to-Peer)
 
-* Pencetus dan tahun: Satoshi Nakamoto, 2013
-* Konsep dan penerapan
-* Referensi: Nakamoto, S. (2013). Bitcoin: A peer-to-peer electronic cash system. Retrieved from <https://bitcoin.org/bitcoin.pdf>
+* Pencetus: Satoshi Nakamoto
 
-### 5.2. Teori Revolusi Industri 4.0
+* Tahun: 2008
 
-* Pencetus dan tahun: Klaus Schwab, 2015
-* Konsep dan relevansi
-* Referensi: Schwab, K. (2015). The fourth industrial revolution. Crown Business.
+* Ide: Sistem mata uang digital terdesentralisasi berbasis teknologi blockchain.
 
-### 5.3. Teori Kapitalisme Pengawasan
+### 5.2. "The Fourth Industrial Revolution" (Revolusi Industri Keempat)
 
-* Pencetus dan tahun: Shoshana Zuboff, 2019
-* Konsep dan dampak
-* Referensi: Zuboff, S. (2019). The age of surveillance capitalism: The fight for a human future at the new frontier of power. PublicAffairs.
+* Pencetus: Klaus Schwab
 
-### 5.4. Teori Kerentanan Teknologi
+* Tahun: 2015
 
-* Pencetus dan tahun: Mark Andrejevic, 2020
-* Konsep dan aplikasi
-* Referensi: Andrejevic, M. (2020). Automated media: Analyzing the algorithmic turn. Routledge.
+* Ide: Peleburan batas antara dunia fisik, digital, dan biologis melalui teknologi baru.
 
-### 5.5. Teori Kecerdasan Buatan Umum
+### 5.3. "Surveillance Capitalism" (Kapitalisme Pengawasan)
 
-* Pencetus dan tahun: Ben Goertzel, 2020
-* Konsep dan relevansi
-* Referensi: Goertzel, B. (2020). Artificial general intelligence: A comprehensive guide. Springer.
+* Pencetus: Shoshana Zuboff
 
-### 5.6. Teori Teknologi Autonomi
+* Tahun: 2019
 
-* Pencetus dan tahun: Langdon Winner, 2015
-* Konsep dan pengaruh
-* Referensi: Winner, L. (2015). The whale and the reactor: A search for limits in an age of high technology. University of Chicago Press.
+* Ide: Model ekonomi baru berbasis ekstraksi dan monetisasi data pribadi.
 
-### 5.7. Teori Kesadaran Mesin
+### 5.4. "Automated Media" (Media Terotomatisasi)
 
-* Pencetus dan tahun: Owen Holland, 2020
-* Konsep dan dampak
-* Referensi: Holland, O. (2020). The machine consciousness problem. MIT Press.
+* Pencetus: Mark Andrejevic
+
+* Tahun: 2020
+
+* Ide: Peran algoritma dan otomatisasi dalam produksi dan distribusi konten media.
+
+### 5.5. "Artificial General Intelligence" (AGI) (Kecerdasan Buatan Umum)
+
+* Pencetus: Ben Goertzel
+
+* Tahun: 2007
+
+* Ide: Pengembangan sistem AI yang mampu melakukan tugas intelektual seperti manusia.
+
+### 5.6. "Autonomous Technology" (Teknologi Otonom)
+
+* Pencetus: Langdon Winner
+
+* Tahun: 1977
+
+* Ide: Teknologi memiliki dinamika perkembangan sendiri di luar kendali manusia.
+
+### 5.7. "Machine Consciousness" (Kesadaran Mesin)
+
+* Pencetus: Owen Holland
+
+* Tahun: 2003
+
+* Ide: Kemungkinan dan implikasi pengembangan kesadaran pada sistem buatan.
 
 ## 6. Topik Khusus dalam Teknologi Emergen
 
-### 6.1. Teori Pengawasan dan Privasi
+### 6.1. "The Electronic Eye" (Mata Elektronik)
 
-* Pencetus dan tahun: David Lyon, 2000
-* Referensi: Lyon, D. (2000). Surveillance society: Monitoring everyday life. Open University Press.
+* Pencetus: David Lyon
 
-### 6.2. Teori Interaksi Manusia-Komputer
+* Tahun: 1994
 
-* Pencetus dan tahun: Ben Shneiderman, 2007
-* Referensi: Shneiderman, B. (2007). Designing the user interface: Strategies for effective human-computer interaction (4th ed.). Addison-Wesley.
+* Ide: Perkembangan dan dampak teknologi pengawasan dalam masyarakat modern.
 
-### 6.3. Teori Teknologi Peningkatan Manusia
+### 6.2. "Software Psychology" (Psikologi Perangkat Lunak)
 
-* Pencetus dan tahun: Nick Bostrom, 2005
-* Referensi: Bostrom, N. (2005). Increased intelligence: Human enhancement and the future of intelligence. In R. Kurzweil (Ed.), The Singularity is Near: When Humans Transcend Biology (pp. 245-270). Viking.
+* Pencetus: Ben Shneiderman
 
-### 6.4. Teori Ekosistem Inovasi
+* Tahun: 1980
 
-* Pencetus dan tahun: Ron Adner, 2012
-* Referensi: Adner, R. (2012). The wide lens: A new strategy for innovation. Portfolio.
+* Ide: Studi tentang interaksi manusia dengan komputer dan desain antarmuka.
 
-### 6.5. Teori Desain Teknologi
+### 6.3. "Transhumanism" (Transhumanisme)
 
-* Pencetus dan tahun: Donald Norman, 2021
-* Referensi: Norman, D. A. (2021). The design of everyday things: Revised and expanded edition. Basic Books.
+* Pencetus: Nick Bostrom
 
-### 6.6. Teori Teknologi dan Keberlanjutan
+* Tahun: 2005
 
-* Pencetus dan tahun: John Ehrenfeld, 2020
-* Referensi: Ehrenfeld, J. R. (2020). Sustainability by design: A subversive strategy for transforming our consumer culture. Yale University Press.
+* Ide: Penggunaan teknologi untuk meningkatkan kemampuan fisik dan kognitif manusia.
 
-### 6.7. Teori Algoritma Sosial
+### 6.4. "Innovation Ecosystems" (Ekosistem Inovasi)
 
-* Pencetus dan tahun: Tarleton Gillespie, 2023
-* Referensi: Gillespie, T. (2023). The algorithms of oppression: How search engines reinforce racism. NYU Press.
+* Pencetus: Ron Adner
+
+* Tahun: 2006
+
+* Ide: Jaringan kompleks aktor dan faktor yang mendukung atau menghambat inovasi.
+
+### 6.5. "The Psychology of Everyday Things" (Psikologi Benda Sehari-hari)
+
+* Pencetus: Donald Norman
+
+* Tahun: 1988
+
+* Ide: Prinsip desain yang berfokus pada kebutuhan dan kemampuan kognitif pengguna.
+
+### 6.6. "Sustainability by Design" (Keberlanjutan melalui Desain)
+
+* Pencetus: John Ehrenfeld
+
+* Tahun: 2008
+
+* Ide: Integrasi prinsip keberlanjutan dalam desain produk dan sistem.
+
+### 6.7. "The Relevance of Algorithms" (Relevansi Algoritma)
+
+* Pencetus: Tarleton Gillespie
+
+* Tahun: 2014
+
+* Ide: Peran dan dampak algoritma dalam membentuk informasi dan pengalaman online.
 
 ## 7. Diskusi dan Analisis
 
@@ -382,15 +460,7 @@ Diskusikan strategi untuk mengatasi tantangan ini, seperti:
 
 ### 7.4. Referensi
 
-* Benkler, Y. (2006). The wealth of networks: How social production transforms markets and freedom. Yale University Press.
-
-* Brynjolfsson, E., & McAfee, A. (2014). The second machine age: Work, progress, and prosperity in a time of brilliant technologies. W. W. Norton & Company.
-
-* O'Neil, C. (2016). Weapons of math destruction: How big data increases inequality and threatens democracy. Crown Publishing Group.
-
-* Schwab, K. (2016). The fourth industrial revolution. Crown Business.
-
-* Zuboff, S. (2019). The age of surveillance capitalism: The fight for a human future at the new frontier of power. PublicAffairs.
+* in progress
 
 ## 8. Kesimpulan
 
@@ -402,15 +472,7 @@ Pada akhir mata kuliah ini, kita telah membahas berbagai teori yang membentuk pe
 
 Berikut adalah ringkasan dari teori-teori utama yang telah dibahas:
 
-* Teori Evolusi Teknologi (Veblen, 1898): Menjelaskan bagaimana teknologi berkembang melalui proses seleksi sosial dan ekonomi.
-
-* Teori Determinisme Teknologi (Marx, 1960-an): Menggarisbawahi hubungan kausal antara teknologi dan perubahan sosial, serta dampaknya terhadap struktur masyarakat.
-
-* Teori Ekologi Media (McLuhan, 1964): Memperkenalkan konsep bahwa media dan teknologi membentuk persepsi dan pengalaman manusia.
-
-* Teori Aktor-Jaringan (Latour et al., 1980-an): Menyoroti peran jaringan sosial dan material dalam mempengaruhi perkembangan teknologi.
-
-* Teori Blockchain dan Desentralisasi (Nakamoto, 2013): Menggambarkan bagaimana teknologi blockchain dapat merevolusi sistem keuangan dan data.
+* in progress
 
 #### 8.1.2. Kesimpulan
 
@@ -470,15 +532,7 @@ Berikan rekomendasi konkret untuk praktik teknologi dan pengembangan kebijakan b
 
 ### 8.4. Referensi
 
-* Arthur, W. B. (2014). The nature of technology: What it is and how it evolves. Free Press.
-
-* Castells, M. (2010). The rise of the network society: The information age: Economy, society, and culture (Vol. I). Wiley-Blackwell.
-
-* Heath, C., & Hill, R. (2010). Theories of technology: Implications for policy and practice. Cambridge University Press.
-
-* Piketty, T. (2014). Capital in the twenty-first century. Harvard University Press.
-
-* Susskind, R., & Susskind, D. (2015). The future of the professions: How technology will transform the work of human experts. Oxford University Press.
+* in progress
 
 ---
 
