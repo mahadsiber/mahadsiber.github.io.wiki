@@ -26,9 +26,11 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 9. [[Teori Teknologi Emergen]]
 
-10. [[Belajar Prompting]]
+10. [[Lanskap Teknologi Emergen]]
 
-11. [[Prompting AI utk Riset Level Doktoral]]
+11. [[Belajar Prompting]]
+
+12. [[Prompting AI utk Riset Level Doktoral]]
 
 ## Tools
 
@@ -50,4 +52,4 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 ---
 
-Dokumen ini diperbarui 19 Agustus 2024.
+Dokumen ini diperbarui 25 Agustus 2024.
