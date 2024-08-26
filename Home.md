@@ -32,6 +32,8 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
     2. [Blockchain](https://github.com/mahadsiber/mahadsiber.github.io/wiki/Blockchain-%E2%80%90-Seri-Teknologi-Emergen-02)
 
+    3. [Internet of Things](https://github.com/mahadsiber/mahadsiber.github.io/wiki/Internet-of-Things-Seri-Teknologi-Emergen-03)
+
 11. [[Belajar Prompting]]
 
 12. [[Prompting AI utk Riset Level Doktoral]]
@@ -56,4 +58,4 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 
 ---
 
-Dokumen ini diperbarui 26 Agustus 2024.
+Dokumen ini diperbarui 27 Agustus 2024.
