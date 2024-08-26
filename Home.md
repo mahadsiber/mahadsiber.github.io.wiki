@@ -29,7 +29,7 @@ Publikasi: [Medium MHS](https://medium.com/mahad-al-hadlarah-as-siberniyah)
 10. [[Lanskap Teknologi Emergen]]
 
     1. [Kecerdasan Artifisial](https://github.com/mahadsiber/mahadsiber.github.io/wiki/Kecerdasan-Artifisial-%E2%80%90-Seri-Teknologi-Emergen-01)
-    
+
     2. [Blockchain](https://github.com/mahadsiber/mahadsiber.github.io/wiki/Blockchain-%E2%80%90-Seri-Teknologi-Emergen-02)
 
 11. [[Belajar Prompting]]
