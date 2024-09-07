@@ -1,0 +1,20 @@
+DEFINE TABLE EkspresiKultural SCHEMAFULL;
+
+DEFINE FIELD id ON EkspresiKultural TYPE string ASSERT $value != NONE;
+DEFINE FIELD namaBentukEkspresi ON EkspresiKultural TYPE string ASSERT $value != NONE;
+DEFINE FIELD jenis ON EkspresiKultural TYPE string;
+DEFINE FIELD periodePerkembangan ON EkspresiKultural TYPE string;
+DEFINE FIELD wilayahUtama ON EkspresiKultural TYPE array;
+DEFINE FIELD karakteristikKhas ON EkspresiKultural TYPE string;
+DEFINE FIELD fungsiSosialReligius ON EkspresiKultural TYPE string;
+DEFINE FIELD tokohSenimanUtama ON EkspresiKultural TYPE array;
+DEFINE FIELD teknikProduksi ON EkspresiKultural TYPE string;
+DEFINE FIELD materialYangDigunakan ON EkspresiKultural TYPE array;
+DEFINE FIELD simbolismeUtama ON EkspresiKultural TYPE string;
+DEFINE FIELD variasiRegional ON EkspresiKultural TYPE string;
+DEFINE FIELD pengaruhEksternal ON EkspresiKultural TYPE string;
+DEFINE FIELD transformasiSeiringWaktu ON EkspresiKultural TYPE string;
+DEFINE FIELD nilaiEkonomiKomersial ON EkspresiKultural TYPE string;
+DEFINE FIELD statusPelestarian ON EkspresiKultural TYPE string;
+DEFINE FIELD apresiasiKontemporer ON EkspresiKultural TYPE string;
+DEFINE FIELD urlGaleriDigital ON EkspresiKultural TYPE string;

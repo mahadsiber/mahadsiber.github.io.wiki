@@ -1,0 +1,20 @@
+DEFINE TABLE Lokasi SCHEMAFULL;
+
+DEFINE FIELD id ON Lokasi TYPE string ASSERT $value != NONE;
+DEFINE FIELD namaTempat ON Lokasi TYPE string ASSERT $value != NONE;
+DEFINE FIELD namaAlternatifHistoris ON Lokasi TYPE array;
+DEFINE FIELD jenis ON Lokasi TYPE string;
+DEFINE FIELD koordinatGeografis ON Lokasi TYPE string;
+DEFINE FIELD populasiHistoris ON Lokasi TYPE int;
+DEFINE FIELD populasiSaatIni ON Lokasi TYPE int;
+DEFINE FIELD bahasaUtama ON Lokasi TYPE array;
+DEFINE FIELD agamaDominan ON Lokasi TYPE array;
+DEFINE FIELD signifikansiDalamStudiIslam ON Lokasi TYPE string;
+DEFINE FIELD periodeKeemasan ON Lokasi TYPE string;
+DEFINE FIELD pusatKeilmuanUtama ON Lokasi TYPE array;
+DEFINE FIELD artefakSitusPenting ON Lokasi TYPE array;
+DEFINE FIELD peristiwaSejarahSignifikan ON Lokasi TYPE array;
+DEFINE FIELD hubunganDenganLokasiLain ON Lokasi TYPE string;
+DEFINE FIELD statusPolitikSaatIni ON Lokasi TYPE string;
+DEFINE FIELD kondisiSosioEkonomi ON Lokasi TYPE string;
+DEFINE FIELD urlPetaDigital ON Lokasi TYPE string;

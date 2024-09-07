@@ -1,0 +1,25 @@
+DEFINE TABLE Institusi SCHEMAFULL;
+
+DEFINE FIELD id ON Institusi TYPE string ASSERT $value != NONE;
+DEFINE FIELD nama ON Institusi TYPE string ASSERT $value != NONE;
+DEFINE FIELD namaAlternatif ON Institusi TYPE array;
+DEFINE FIELD jenis ON Institusi TYPE string;
+DEFINE FIELD tahunBerdiri ON Institusi TYPE int;
+DEFINE FIELD lokasi ON Institusi TYPE string;
+DEFINE FIELD pendiri ON Institusi TYPE string;
+DEFINE FIELD pemimpinSaatIni ON Institusi TYPE string;
+DEFINE FIELD afiliasi ON Institusi TYPE string;
+DEFINE FIELD metodePengajaranUtama ON Institusi TYPE array;
+DEFINE FIELD kurikulum ON Institusi TYPE string;
+DEFINE FIELD jumlahSiswa ON Institusi TYPE int;
+DEFINE FIELD jumlahPengajar ON Institusi TYPE int;
+DEFINE FIELD fasilitasUtama ON Institusi TYPE array;
+DEFINE FIELD karyaUtamaYangDiajarkan ON Institusi TYPE array;
+DEFINE FIELD prestasiDanReputasi ON Institusi TYPE string;
+DEFINE FIELD jaringanAlumni ON Institusi TYPE string;
+DEFINE FIELD statusAkreditasi ON Institusi TYPE string;
+DEFINE FIELD sumberPendanaan ON Institusi TYPE array;
+DEFINE FIELD kontribusiSosial ON Institusi TYPE string;
+DEFINE FIELD urlWebsiteResmi ON Institusi TYPE string;
+DEFINE FIELD urlProfilMediaSosial ON Institusi TYPE array;
+DEFINE FIELD emailResmi ON Institusi TYPE string;

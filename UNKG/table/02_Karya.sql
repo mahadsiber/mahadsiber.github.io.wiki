@@ -1,0 +1,26 @@
+DEFINE TABLE Karya SCHEMAFULL;
+
+DEFINE FIELD id ON Karya TYPE string ASSERT $value != NONE;
+DEFINE FIELD judul ON Karya TYPE string ASSERT $value != NONE;
+DEFINE FIELD judulAlternatif ON Karya TYPE array;
+DEFINE FIELD tahunPenulisan ON Karya TYPE int;
+DEFINE FIELD tahunPublikasiPertama ON Karya TYPE int;
+DEFINE FIELD bahasaAsli ON Karya TYPE string;
+DEFINE FIELD bahasaTerjemahan ON Karya TYPE array;
+DEFINE FIELD jenisKarya ON Karya TYPE string;
+DEFINE FIELD bidangKeilmuanUtama ON Karya TYPE string;
+DEFINE FIELD bidangKeilmuanTerkait ON Karya TYPE array;
+DEFINE FIELD status ON Karya TYPE string;
+DEFINE FIELD ringkasanIsi ON Karya TYPE string;
+DEFINE FIELD metodologiYangDigunakan ON Karya TYPE string;
+DEFINE FIELD sumberUtamaYangDirujuk ON Karya TYPE array;
+DEFINE FIELD pengaruhPadaKaryaLain ON Karya TYPE string;
+DEFINE FIELD kontroversi ON Karya TYPE string;
+DEFINE FIELD edisiDanCetakan ON Karya TYPE string;
+DEFINE FIELD lokasiManuskripAsli ON Karya TYPE string;
+DEFINE FIELD penerbit ON Karya TYPE string;
+DEFINE FIELD jumlahHalaman ON Karya TYPE int;
+DEFINE FIELD urlUnduh ON Karya TYPE string;
+DEFINE FIELD formatDigitalTersedia ON Karya TYPE array;
+DEFINE FIELD jumlahSitasiOnline ON Karya TYPE int;
+DEFINE FIELD doi ON Karya TYPE string;
