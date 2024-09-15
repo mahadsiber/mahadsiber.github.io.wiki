@@ -1,7 +1,6 @@
 /* Normal Tables */
 
 DEFINE TABLE Tokoh SCHEMAFULL TYPE normal;
-DEFINE FIELD id ON Tokoh TYPE string ASSERT $value != NONE;
 DEFINE FIELD nama_lengkap ON Tokoh TYPE string;
 DEFINE FIELD nama_populer ON Tokoh TYPE string;
 DEFINE FIELD nama_lain ON Tokoh TYPE array;
@@ -35,7 +34,6 @@ DEFINE FIELD sumber_biografi ON Tokoh TYPE array;
 DEFINE FIELD terakhir_diperbarui ON Tokoh TYPE datetime;
 
 DEFINE TABLE Karya SCHEMAFULL TYPE normal;
-DEFINE FIELD id ON Karya TYPE string ASSERT $value != NONE;
 DEFINE FIELD judul ON Karya TYPE string;
 DEFINE FIELD judul_alternatif ON Karya TYPE array;
 DEFINE FIELD tahun_penulisan ON Karya TYPE int;
@@ -64,7 +62,6 @@ DEFINE FIELD sumber_informasi ON Karya TYPE array;
 DEFINE FIELD terakhir_diperbarui ON Karya TYPE datetime;
 
 DEFINE TABLE Institusi SCHEMAFULL TYPE normal;
-DEFINE FIELD id ON Institusi TYPE string ASSERT $value != NONE;
 DEFINE FIELD nama ON Institusi TYPE string;
 DEFINE FIELD nama_lain ON Institusi TYPE array;
 DEFINE FIELD jenis_institusi ON Institusi TYPE string;
@@ -89,7 +86,6 @@ DEFINE FIELD sumber_informasi ON Institusi TYPE array;
 DEFINE FIELD terakhir_diperbarui ON Institusi TYPE datetime;
 
 DEFINE TABLE Lokasi SCHEMAFULL TYPE normal;
-DEFINE FIELD id ON Lokasi TYPE string ASSERT $value != NONE;
 DEFINE FIELD nama ON Lokasi TYPE string;
 DEFINE FIELD nama_lain ON Lokasi TYPE array;
 DEFINE FIELD jenis_lokasi ON Lokasi TYPE string;
@@ -113,7 +109,6 @@ DEFINE FIELD sumber_informasi ON Lokasi TYPE array;
 DEFINE FIELD terakhir_diperbarui ON Lokasi TYPE datetime;
 
 DEFINE TABLE PemikiranKeilmuan SCHEMAFULL TYPE normal;
-DEFINE FIELD id ON PemikiranKeilmuan TYPE string ASSERT $value != NONE;
 DEFINE FIELD nama ON PemikiranKeilmuan TYPE string;
 DEFINE FIELD deskripsi ON PemikiranKeilmuan TYPE string;
 DEFINE FIELD kategori ON PemikiranKeilmuan TYPE string;
@@ -135,7 +130,6 @@ DEFINE FIELD sumber_informasi ON PemikiranKeilmuan TYPE array;
 DEFINE FIELD terakhir_diperbarui ON PemikiranKeilmuan TYPE datetime;
 
 DEFINE TABLE EkspresiKultural SCHEMAFULL TYPE normal;
-DEFINE FIELD id ON EkspresiKultural TYPE string ASSERT $value != NONE;
 DEFINE FIELD nama ON EkspresiKultural TYPE string;
 DEFINE FIELD jenis_ekspresi ON EkspresiKultural TYPE string;
 DEFINE FIELD deskripsi ON EkspresiKultural TYPE string;
@@ -158,7 +152,6 @@ DEFINE FIELD sumber_informasi ON EkspresiKultural TYPE array;
 DEFINE FIELD terakhir_diperbarui ON EkspresiKultural TYPE datetime;
 
 DEFINE TABLE KonteksSosial SCHEMAFULL TYPE normal;
-DEFINE FIELD id ON KonteksSosial TYPE string ASSERT $value != NONE;
 DEFINE FIELD nama ON KonteksSosial TYPE string;
 DEFINE FIELD jenis_konteks ON KonteksSosial TYPE string;
 DEFINE FIELD periode_waktu ON KonteksSosial TYPE string;
