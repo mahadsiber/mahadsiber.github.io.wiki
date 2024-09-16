@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokoh dan Karya</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 20px;
+        }
+        .card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin: 10px;
+            padding: 20px;
+            width: 300px;
+        }
+        .card h2 {
+            margin-top: 0;
+        }
+        .card p {
+            margin: 10px 0;
+        }
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .card ul li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="tokoh-container"></div>
+    <div class="container" id="karya-container"></div>
+
+    <script>
+        const endpoint = "http://mahadsiber.my.id:8000/rpc";
+        const namespace = "unkg";
+        const database = "unkg";
+        const username = "mhsunkgviewer";
+        const password = "viewerunkgmahadsiber";
+
+        async function fetchData(table) {
+            const response = await fetch(endpoint, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': 'Basic ' + btoa(`${username}:${password}`),
+                },
+                body: JSON.stringify({
+                    method: 'select',
+                    params: {
+                        table: table,
+                        namespace: namespace,
+                        database: database,
+                    },
+                }),
+            });
+            const data = await response.json();
+            return data.result;
+        }
+
+        function createTokohCard(tokoh, relasiKarya, relasiTokoh) {
+            const card = document.createElement('div');
+            card.className = 'card';
+
+            card.innerHTML = `
+                <h2>${tokoh.nama_populer}</h2>
+                <p><strong>Nama Lengkap:</strong> ${tokoh.nama_lengkap}</p>
+                <p><strong>Gelar:</strong> ${tokoh.gelar.join(', ')}</p>
+                <p><strong>Bidang Keahlian:</strong> ${tokoh.bidang_keahlian.join(', ')}</p>
+                <p><strong>Kontribusi Utama:</strong> ${tokoh.kontribusi_utama}</p>
+                <p><strong>Karya:</strong></p>
+                <ul>
+                    ${relasiKarya.map(karya => `<li>${karya.judul}</li>`).join('')}
+                </ul>
+                <p><strong>Relasi Tokoh:</strong></p>
+                <ul>
+                    ${relasiTokoh.map(relasi => `<li>${relasi.jenis_relasi} ${relasi.tokoh_id_2.split(':')[1]}</li>`).join('')}
+                </ul>
+            `;
+
+            return card;
+        }
+
+        function createKaryaCard(karya, relasiTokoh) {
+            const card = document.createElement('div');
+            card.className = 'card';
+
+            card.innerHTML = `
+                <h2>${karya.judul}</h2>
+                <p><strong>Penulis:</strong> ${relasiTokoh.tokoh_id.split(':')[1]}</p>
+                <p><strong>Tema:</strong> ${karya.tema_utama.join(', ')}</p>
+                <p><strong>Jenis Karya:</strong> ${karya.jenis_karya}</p>
+            `;
+
+            return card;
+        }
+
+        async function loadData() {
+            const tokohContainer = document.getElementById('tokoh-container');
+            const karyaContainer = document.getElementById('karya-container');
+
+            const tokohData = await fetchData('Tokoh');
+            const karyaData = await fetchData('Karya');
+            const relasiTokohKaryaData = await fetchData('RelasiTokohKarya');
+            const relasiTokohTokohData = await fetchData('RelasiTokohTokoh');
+
+            tokohData.forEach(tokoh => {
+                const relasiKarya = relasiTokohKaryaData.filter(relasi => relasi.tokoh_id === tokoh.id && relasi.jenis_relasi === 'penulis_dari');
+                const relasiTokoh = relasiTokohTokohData.filter(relasi => relasi.tokoh_id_1 === tokoh.id);
+                const card = createTokohCard(tokoh, relasiKarya, relasiTokoh);
+                tokohContainer.appendChild(card);
+            });
+
+            karyaData.forEach(karya => {
+                const relasiTokoh = relasiTokohKaryaData.find(relasi => relasi.karya_id === karya.id && relasi.jenis_relasi === 'ditulis_oleh');
+                const card = createKaryaCard(karya, relasiTokoh);
+                karyaContainer.appendChild(card);
+            });
+        }
+
+        loadData();
+    </script>
+</body>
+</html>
